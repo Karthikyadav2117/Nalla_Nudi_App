@@ -1,0 +1,34 @@
+<resources>
+    <style name="Theme.NallaNudi" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/nn_primary</item>
+        <item name="colorOnPrimary">@color/nn_on_primary</item>
+        <item name="colorPrimaryContainer">@color/nn_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/nn_on_primary_container</item>
+
+        <item name="colorSecondary">@color/nn_secondary</item>
+        <item name="colorOnSecondary">@color/nn_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/nn_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/nn_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/nn_tertiary</item>
+        <item name="colorOnTertiary">@color/nn_on_tertiary</item>
+        <item name="colorSurface">@color/nn_surface</item>
+        <item name="colorOnSurface">@color/nn_on_surface</item>
+        <item name="colorOutline">@color/nn_outline</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@style/NallaNudiWindowAnimation</item>
+    </style>
+
+    <style name="Theme.NallaNudi.Splash" parent="Theme.NallaNudi">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+    </style>
+
+    <style name="NallaNudiWindowAnimation">
+        <item name="android:activityOpenEnterAnimation">@anim/activity_open_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/activity_open_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/activity_close_enter</item>
+        <item name="android:activityCloseExitAnimation">@anim/activity_close_exit</item>
+    </style>
+</resources>

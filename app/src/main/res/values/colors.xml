@@ -1,0 +1,21 @@
+<resources>
+    <color name="nn_primary">#0E7490</color>
+    <color name="nn_on_primary">#FFFFFF</color>
+    <color name="nn_primary_container">#CDEFFF</color>
+    <color name="nn_on_primary_container">#032733</color>
+
+    <color name="nn_secondary">#1D7A5A</color>
+    <color name="nn_on_secondary">#FFFFFF</color>
+    <color name="nn_secondary_container">#C7F2E2</color>
+    <color name="nn_on_secondary_container">#0A2C1F</color>
+
+    <color name="nn_tertiary">#D97706</color>
+    <color name="nn_on_tertiary">#FFFFFF</color>
+    <color name="nn_surface">#F7FAFC</color>
+    <color name="nn_surface_variant">#E6EEF2</color>
+    <color name="nn_on_surface">#101820</color>
+    <color name="nn_outline">#8AA0AC</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

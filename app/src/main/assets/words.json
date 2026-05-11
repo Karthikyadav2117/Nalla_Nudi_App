@@ -1,0 +1,5185 @@
+[
+  {
+    "id": 1,
+    "englishWord": "Velocity",
+    "kannadaWord": "ವೇಗ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ದಿಕ್ಕಿನಲ್ಲಿ ಚಲಿಸುವ ವಸ್ತುವಿನ ಚಲನೆಯ ದರ",
+    "subject": "Science"
+  },
+  {
+    "id": 2,
+    "englishWord": "Acceleration",
+    "kannadaWord": "ವೇಗೋತ್ಕರ್ಷ",
+    "explanation": "ಸಮಯದೊಂದಿಗೆ ವಸ್ತುವಿನ ವೇಗದಲ್ಲಿನ ಬದಲಾವಣೆಯ ದರ",
+    "subject": "Science"
+  },
+  {
+    "id": 3,
+    "englishWord": "Molecule",
+    "kannadaWord": "ಅಣು",
+    "explanation": "ರಾಸಾಯನಿಕ ಬಂಧಗಳಿಂದ ಒಟ್ಟಿಗೆ ಸೇರಿರುವ ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಪರಮಾಣುಗಳ ಗುಂಪು",
+    "subject": "Science"
+  },
+  {
+    "id": 4,
+    "englishWord": "Cell",
+    "kannadaWord": "ಜೀವಕೋಶ",
+    "explanation": "ಎಲ್ಲಾ ಜೀವಿಗಳ ಮೂಲಭೂತ ರಚನಾತ್ಮಕ ಮತ್ತು ಕ್ರಿಯಾತ್ಮಕ ಘಟಕ",
+    "subject": "Science"
+  },
+  {
+    "id": 5,
+    "englishWord": "Element",
+    "kannadaWord": "ಮೂಲವಸ್ತು",
+    "explanation": "ಒಂದೇ ರೀತಿಯ ಪರಮಾಣುಗಳಿಂದ ಮಾಡಲ್ಪಟ್ಟ ಶುದ್ಧ ವಸ್ತು",
+    "subject": "Science"
+  },
+  {
+    "id": 6,
+    "englishWord": "Friction",
+    "kannadaWord": "ಘರ್ಷಣೆ",
+    "explanation": "ಎರಡು ಮೇಲ್ಮೈಗಳ ನಡುವಿನ ಸಾಪೇಕ್ಷ ಚಲನೆಯನ್ನು ವಿರೋಧಿಸುವ ಶಕ್ತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 7,
+    "englishWord": "Momentum",
+    "kannadaWord": "ಆವೇಗ",
+    "explanation": "ಚಲಿಸುತ್ತಿರುವ ವಸ್ತುವಿನ ದ್ರವ್ಯರಾಶಿ ಮತ್ತು ವೇಗದ ಗುಣಲಬ್ಧ",
+    "subject": "Science"
+  },
+  {
+    "id": 8,
+    "englishWord": "Catalyst",
+    "kannadaWord": "ವೇಗವರ್ಧಕ",
+    "explanation": "ತಾನು ಬದಲಾಗದೆ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯ ವೇಗವನ್ನು ಹೆಚ್ಚಿಸುವ ವಸ್ತು",
+    "subject": "Science"
+  },
+  {
+    "id": 9,
+    "englishWord": "Genetics",
+    "kannadaWord": "ತಳಿಶಾಸ್ತ್ರ",
+    "explanation": "ಜೀವಿಗಳಲ್ಲಿ ಅನುವಂಶೀಯತೆ ಮತ್ತು ಜೀನ್‌ಗಳ ಅಧ್ಯಯನ",
+    "subject": "Science"
+  },
+  {
+    "id": 10,
+    "englishWord": "Evolution",
+    "kannadaWord": "ವಿಕಾಸ",
+    "explanation": "ಜೀವಿಗಳ ಪೀಳಿಗೆಗಳಲ್ಲಿ ಕಾಲಕ್ರಮೇಣ ಆಗುವ ನಿರಂತರ ಬದಲಾವಣೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 11,
+    "englishWord": "Geometry",
+    "kannadaWord": "ರೇಖಾಗಣಿತ",
+    "explanation": "ಬಿಂದುಗಳು, ರೇಖೆಗಳು ಮತ್ತು ಆಕಾರಗಳ ಲಕ್ಷಣಗಳನ್ನು ಅಧ್ಯಯನ ಮಾಡುವ ಗಣಿತದ ವಿಭಾಗ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 12,
+    "englishWord": "Calculus",
+    "kannadaWord": "ಕಲನಶಾಸ್ತ್ರ",
+    "explanation": "ಬದಲಾವಣೆಯ ದರಗಳು ಮತ್ತು ವಕ್ರರೇಖೆಗಳ ಅಡಿಯಲ್ಲಿನ ವಿಸ್ತೀರ್ಣಗಳ ಅಧ್ಯಯನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 13,
+    "englishWord": "Probability",
+    "kannadaWord": "ಸಂಭವನೀಯತೆ",
+    "explanation": "ಒಂದು ನಿರ್ದಿಷ್ಟ ಘಟನೆ ನಡೆಯುವ ಸಾಧ್ಯತೆಯನ್ನು ಅಳೆಯುವ ಗಣಿತಶಾಸ್ತ್ರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 14,
+    "englishWord": "Statistics",
+    "kannadaWord": "ಸಂಖ್ಯಾಶಾಸ್ತ್ರ",
+    "explanation": "ದತ್ತಾಂಶಗಳ ಸಂಗ್ರಹ, ವಿಶ್ಲೇಷಣೆ ಮತ್ತು ವ್ಯಾಖ್ಯಾನದ ಅಧ್ಯಯನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 15,
+    "englishWord": "Matrix",
+    "kannadaWord": "ಮಾತೃಕೆ",
+    "explanation": "ಅಡ್ಡಸಾಲು ಮತ್ತು ಕಂಬಸಾಲುಗಳಲ್ಲಿ ಸಂಖ್ಯೆಗಳ ಆಯತಾಕಾರದ ಜೋಡಣೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 16,
+    "englishWord": "Polynomial",
+    "kannadaWord": "ಬಹುಪದೋಕ್ತಿ",
+    "explanation": "ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಬೀಜಗಣಿತದ ಪದಗಳನ್ನು ಒಳಗೊಂಡಿರುವ ಅಭಿವ್ಯಕ್ತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 17,
+    "englishWord": "Theorem",
+    "kannadaWord": "ಪ್ರಮೇಯ",
+    "explanation": "ತಾರ್ಕಿಕ ಆಧಾರಗಳ ಮೂಲಕ ಸತ್ಯವೆಂದು ಸಾಬೀತುಪಡಿಸಬಹುದಾದ ಗಣಿತದ ಹೇಳಿಕೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 18,
+    "englishWord": "Radius",
+    "kannadaWord": "ತ್ರಿಜ್ಯ",
+    "explanation": "ವೃತ್ತದ ಕೇಂದ್ರದಿಂದ ಅದರ ಪರಿಧಿಗೆ ಇರುವ ನೇರ ಅಂತರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 19,
+    "englishWord": "Diameter",
+    "kannadaWord": "ವ್ಯಾಸ",
+    "explanation": "ವೃತ್ತದ ಕೇಂದ್ರದ ಮೂಲಕ ಹಾದುಹೋಗುವ ಮತ್ತು ಪರಿಧಿಯ ಎರಡು ಬಿಂದುಗಳನ್ನು ಸೇರಿಸುವ ರೇಖೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 20,
+    "englishWord": "Integer",
+    "kannadaWord": "ಪೂರ್ಣಾಂಕ",
+    "explanation": "ಭಿನ್ನರಾಶಿ ಅಥವಾ ದಶಮಾಂಶಗಳಿಲ್ಲದ ಧನಾತ್ಮಕ ಅಥವಾ ಋಣಾತ್ಮಕ ಸಂಪೂರ್ಣ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 21,
+    "englishWord": "Liability",
+    "kannadaWord": "ಹೊಣೆಗಾರಿಕೆ",
+    "explanation": "ಒಂದು ಕಂಪನಿ ಅಥವಾ ವ್ಯಕ್ತಿ ಭವಿಷ್ಯದಲ್ಲಿ ತೀರಿಸಬೇಕಾದ ಆರ್ಥಿಕ ಸಾಲ ಅಥವಾ ಬಾಧ್ಯತೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 22,
+    "englishWord": "Equity",
+    "kannadaWord": "ಷೇರುಬಂಡವಾಳ",
+    "explanation": "ಎಲ್ಲಾ ಸಾಲಗಳನ್ನು ತೀರಿಸಿದ ನಂತರ ಕಂಪನಿಯಲ್ಲಿ ಮಾಲೀಕರಿಗೆ ಉಳಿಯುವ ಆಸ್ತಿಯ ಮೌಲ್ಯ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 23,
+    "englishWord": "Revenue",
+    "kannadaWord": "ಆದಾಯ",
+    "explanation": "ವ್ಯವಹಾರದ ಸಾಮಾನ್ಯ ಕಾರ್ಯಾಚರಣೆಗಳಿಂದ ಬರುವ ಒಟ್ಟು ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 24,
+    "englishWord": "Profit",
+    "kannadaWord": "ಲಾಭ",
+    "explanation": "ಒಟ್ಟು ಆದಾಯದಿಂದ ಎಲ್ಲಾ ವ್ಯವಹಾರ ವೆಚ್ಚಗಳನ್ನು ಕಳೆದ ನಂತರ ಉಳಿಯುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 25,
+    "englishWord": "Loss",
+    "kannadaWord": "ನಷ್ಟ",
+    "explanation": "ಆದಾಯಕ್ಕಿಂತ ವ್ಯವಹಾರದ ವೆಚ್ಚಗಳು ಹೆಚ್ಚಾದಾಗ ಉಂಟಾಗುವ ಆರ್ಥಿಕ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 26,
+    "englishWord": "Audit",
+    "kannadaWord": "ಲೆಕ್ಕಪರಿಶೋಧನೆ",
+    "explanation": "ಸಂಸ್ಥೆಯ ಹಣಕಾಸಿನ ದಾಖಲೆಗಳ ನಿಖರತೆಯನ್ನು ಪರಿಶೀಲಿಸುವ ಅಧಿಕೃತ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 27,
+    "englishWord": "Monopoly",
+    "kannadaWord": "ಏಕಸ್ವಾಮ್ಯ",
+    "explanation": "ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಸರಕು ಅಥವಾ ಸೇವೆಗೆ ಒಬ್ಬನೇ ಮಾರಾಟಗಾರನಿರುವ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 28,
+    "englishWord": "Tariff",
+    "kannadaWord": "ಸುಂಕ",
+    "explanation": "ಒಂದು ದೇಶವು ಆಮದು ಅಥವಾ ರಫ್ತು ಮಾಡುವ ಸರಕುಗಳ ಮೇಲೆ ವಿಧಿಸುವ ತೆರಿಗೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 29,
+    "englishWord": "Capital",
+    "kannadaWord": "ಬಂಡವಾಳ",
+    "explanation": "ವ್ಯವಹಾರವನ್ನು ಪ್ರಾರಂಭಿಸಲು ಅಥವಾ ನಡೆಸಲು ಹೂಡಿಕೆ ಮಾಡುವ ಹಣ ಅಥವಾ ಆಸ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 30,
+    "englishWord": "Dividend",
+    "kannadaWord": "ಲಾಭಾಂಶ",
+    "explanation": "ಕಂಪನಿಯು ತನ್ನ ಲಾಭದಲ್ಲಿ ಷೇರುದಾರರಿಗೆ ನಿಯಮಿತವಾಗಿ ಹಂಚುವ ಹಣದ ಪಾಲು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 31,
+    "englishWord": "Algorithm",
+    "kannadaWord": "ಕ್ರಮಾವಳಿ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಗಣಕೀಕೃತ ಸಮಸ್ಯೆಯನ್ನು ಪರಿಹರಿಸಲು ಅನುಸರಿಸುವ ಹಂತ-ಹಂತದ ತಾರ್ಕಿಕ ವಿಧಾನ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 32,
+    "englishWord": "Database",
+    "kannadaWord": "ದತ್ತಸಂಚಯ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಸುಲಭವಾಗಿ ಪಡೆಯಲು ಮತ್ತು ನಿರ್ವಹಿಸಲು ಮಾಹಿತಿಯ ವ್ಯವಸ್ಥಿತ ಸಂಗ್ರಹ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 33,
+    "englishWord": "Hardware",
+    "kannadaWord": "ಯಂತ್ರಾಂಶ",
+    "explanation": "ಮಾನಿಟರ್, ಕೀಬೋರ್ಡ್, ಸಿಪಿಯು ನಂತಹ ಕಂಪ್ಯೂಟರ್‌ನ ಭೌತಿಕ ಭಾಗಗಳು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 34,
+    "englishWord": "Software",
+    "kannadaWord": "ತಂತ್ರಾಂಶ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ನಿರ್ದಿಷ್ಟ ಕಾರ್ಯಗಳನ್ನು ಮಾಡಲು ಸೂಚನೆಗಳನ್ನು ನೀಡುವ ಪ್ರೋಗ್ರಾಂಗಳ ಸಮೂಹ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 35,
+    "englishWord": "Variable",
+    "kannadaWord": "ಚರಾಂಶ",
+    "explanation": "ಪ್ರೋಗ್ರಾಮಿಂಗ್‌ನಲ್ಲಿ ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು ಬಳಸುವ, ಬದಲಾಗಬಹುದಾದ ಮೌಲ್ಯದ ಹೆಸರು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 36,
+    "englishWord": "Function",
+    "kannadaWord": "ಕ್ರಿಯಾವಿಧಿ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಕಾರ್ಯವನ್ನು ನಿರ್ವಹಿಸಲು ಪ್ರೋಗ್ರಾಂನಲ್ಲಿ ಬಳಸುವ ಮರುಬಳಕೆ ಮಾಡಬಹುದಾದ ಕೋಡ್‌ನ ಭಾಗ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 37,
+    "englishWord": "Network",
+    "kannadaWord": "ಜಾಲಬಂಧ",
+    "explanation": "ಡೇಟಾವನ್ನು ಹಂಚಿಕೊಳ್ಳಲು ಪರಸ್ಪರ ಸಂಪರ್ಕ ಹೊಂದಿರುವ ಕಂಪ್ಯೂಟರ್‌ಗಳ ವ್ಯವಸ್ಥೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 38,
+    "englishWord": "Encryption",
+    "kannadaWord": "ಗೂಢಲಿಪೀಕರಣ",
+    "explanation": "ಮಾಹಿತಿಯನ್ನು ಅನಧಿಕೃತ ಪ್ರವೇಶದಿಂದ ರಕ್ಷಿಸಲು ಸಂಕೇತ ಭಾಷೆಗೆ ಪರಿವರ್ತಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 39,
+    "englishWord": "Bandwidth",
+    "kannadaWord": "ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್",
+    "explanation": "ನೆಟ್‌ವರ್ಕ್ ಮೂಲಕ ನಿಗದಿತ ಸಮಯದಲ್ಲಿ ವರ್ಗಾಯಿಸಬಹುದಾದ ಡೇಟಾದ ಗರಿಷ್ಠ ಪ್ರಮಾಣ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 40,
+    "englishWord": "Server",
+    "kannadaWord": "ಪರಿಚಾರಕ",
+    "explanation": "ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿರುವ ಇತರ ಕಂಪ್ಯೂಟರ್‌ಗಳಿಗೆ (ಕ್ಲೈಂಟ್‌ಗಳಿಗೆ) ಡೇಟಾ ಮತ್ತು ಸೇವೆಗಳನ್ನು ಒದಗಿಸುವ ಮುಖ್ಯ ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 41,
+    "englishWord": "Inertia",
+    "kannadaWord": "ಜಡತ್ವ",
+    "explanation": "ವಸ್ತುವೊಂದು ತನ್ನ ವಿಶ್ರಾಂತಿ ಅಥವಾ ಚಲನೆಯ ಸ್ಥಿತಿಯನ್ನು ಬದಲಾಯಿಸುವುದನ್ನು ವಿರೋಧಿಸುವ ಗುಣ",
+    "subject": "Science"
+  },
+  {
+    "id": 42,
+    "englishWord": "Refraction",
+    "kannadaWord": "ವಕ್ರೀಭವನ",
+    "explanation": "ಬೆಳಕು ಒಂದು ಮಾಧ್ಯಮದಿಂದ ಮತ್ತೊಂದು ಮಾಧ್ಯಮಕ್ಕೆ ಚಲಿಸುವಾಗ ತನ್ನ ದಿಕ್ಕನ್ನು ಬದಲಾಯಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 43,
+    "englishWord": "Reflection",
+    "kannadaWord": "ಪ್ರತಿಫಲನ",
+    "explanation": "ಬೆಳಕು ಅಥವಾ ಶಬ್ದವು ಮೇಲ್ಮೈಗೆ ಬಡಿದು ಹಿಂದಿರುಗುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 44,
+    "englishWord": "Isotope",
+    "kannadaWord": "ಸಮಸ್ಥಾನಿ",
+    "explanation": "ಒಂದೇ ಪರಮಾಣು ಸಂಖ್ಯೆ ಆದರೆ ವಿಭಿನ್ನ ದ್ರವ್ಯರಾಶಿ ಸಂಖ್ಯೆ ಹೊಂದಿರುವ ಮೂಲವಸ್ತುವಿನ ವಿಭಿನ್ನ ರೂಪಗಳು",
+    "subject": "Science"
+  },
+  {
+    "id": 45,
+    "englishWord": "Chromosome",
+    "kannadaWord": "ವರ್ಣತಂತು",
+    "explanation": "ಜೀವಕೋಶದ ನ್ಯೂಕ್ಲಿಯಸ್‌ನಲ್ಲಿರುವ ಅನುವಂಶೀಯ ಮಾಹಿತಿಯನ್ನು (ಡಿಎನ್‌ಎ) ಹೊಂದಿರುವ ರಚನೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 46,
+    "englishWord": "Bacteria",
+    "kannadaWord": "ಬ್ಯಾಕ್ಟೀರಿಯಾ",
+    "explanation": "ಏಕಕೋಶೀಯ ಸೂಕ್ಷ್ಮಜೀವಿಗಳು, ಇವುಗಳಲ್ಲಿ ಕೆಲವು ರೋಗಗಳಿಗೆ ಕಾರಣವಾಗುತ್ತವೆ ಮತ್ತು ಕೆಲವು ಉಪಯುಕ್ತವಾಗಿವೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 47,
+    "englishWord": "Virus",
+    "kannadaWord": "ವೈರಸ್",
+    "explanation": "ಜೀವಕೋಶದ ಒಳಗೆ ಮಾತ್ರ ಗುಣಿಸುವ ಅತಿ ಸಣ್ಣ ಸಾಂಕ್ರಾಮಿಕ ಏಜೆಂಟ್",
+    "subject": "Science"
+  },
+  {
+    "id": 48,
+    "englishWord": "Quantum",
+    "kannadaWord": "ಕ್ವಾಂಟಮ್",
+    "explanation": "ಭೌತಶಾಸ್ತ್ರದಲ್ಲಿ ಶಕ್ತಿಯ ಅತಿ ಸಣ್ಣ, ವಿಭಜಿಸಲಾಗದ ಘಟಕ",
+    "subject": "Science"
+  },
+  {
+    "id": 49,
+    "englishWord": "Vacuum",
+    "kannadaWord": "ನಿರ್ವಾತ",
+    "explanation": "ಯಾವುದೇ ವಸ್ತು ಅಥವಾ ಗಾಳಿ ಇಲ್ಲದ ಸಂಪೂರ್ಣ ಖಾಲಿ ಜಾಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 50,
+    "englishWord": "Magnetism",
+    "kannadaWord": "ಕಾಂತತ್ವ",
+    "explanation": "ಆಯಸ್ಕಾಂತಗಳು ಕಬ್ಬಿಣದಂತಹ ವಸ್ತುಗಳನ್ನು ಆಕರ್ಷಿಸುವ ಭೌತಿಕ ವಿದ್ಯಮಾನ",
+    "subject": "Science"
+  },
+  {
+    "id": 51,
+    "englishWord": "Fraction",
+    "kannadaWord": "ಭಿನ್ನರಾಶಿ",
+    "explanation": "ಒಂದು ಸಂಪೂರ್ಣ ವಸ್ತುವಿನ ಭಾಗವನ್ನು ಪ್ರತಿನಿಧಿಸುವ ಗಣಿತದ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 52,
+    "englishWord": "Decimal",
+    "kannadaWord": "ದಶಮಾಂಶ",
+    "explanation": "ಹತ್ತರ ಆಧಾರದ ಮೇಲೆ ಸಂಖ್ಯೆಗಳನ್ನು ಬರೆಯುವ ಮತ್ತು ಲೆಕ್ಕಾಚಾರ ಮಾಡುವ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 53,
+    "englishWord": "Ratio",
+    "kannadaWord": "ಅನುಪಾತ",
+    "explanation": "ಎರಡು ಪ್ರಮಾಣಗಳ ನಡುವಿನ ಸಂಬಂಧವನ್ನು ತೋರಿಸುವ ಗಣಿತದ ಹೋಲಿಕೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 54,
+    "englishWord": "Proportion",
+    "kannadaWord": "ಸಮಾನುಪಾತ",
+    "explanation": "ಎರಡು ಅನುಪಾತಗಳು ಸಮಾನವಾಗಿವೆ ಎಂದು ಹೇಳುವ ಗಣಿತದ ಸಮೀಕರಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 55,
+    "englishWord": "Coordinate",
+    "kannadaWord": "ನಿರ್ದೇಶಾಂಕ",
+    "explanation": "ನಕ್ಷೆಯಲ್ಲಿ ಅಥವಾ ಗ್ರಾಫ್‌ನಲ್ಲಿ ಬಿಂದುವಿನ ನಿಖರವಾದ ಸ್ಥಾನವನ್ನು ಸೂಚಿಸುವ ಸಂಖ್ಯೆಗಳ ಗುಂಪು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 56,
+    "englishWord": "Vector",
+    "kannadaWord": "ಸದಿಶ",
+    "explanation": "ಪರಿಮಾಣ (ಅಳತೆ) ಮತ್ತು ದಿಕ್ಕು ಎರಡನ್ನೂ ಹೊಂದಿರುವ ಪ್ರಮಾಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 57,
+    "englishWord": "Tangent",
+    "kannadaWord": "ಸ್ಪರ್ಶಕ",
+    "explanation": "ವೃತ್ತ ಅಥವಾ ವಕ್ರರೇಖೆಯನ್ನು ಕೇವಲ ಒಂದು ಬಿಂದುವಿನಲ್ಲಿ ಮಾತ್ರ ಸ್ಪರ್ಶಿಸುವ ನೇರ ರೇಖೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 58,
+    "englishWord": "Polygon",
+    "kannadaWord": "ಬಹುಭುಜಾಕೃತಿ",
+    "explanation": "ಮೂರು ಅಥವಾ ಹೆಚ್ಚು ಸರಳ ರೇಖೆಗಳಿಂದ ಆವೃತವಾದ ಮುಚ್ಚಿದ ಸಮತಲ ಆಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 59,
+    "englishWord": "Cylinder",
+    "kannadaWord": "ಸ್ತಂಭಾಕೃತಿ",
+    "explanation": "ಎರಡು ಸಮಾನಾಂತರ ವೃತ್ತಾಕಾರದ ನೆಲೆಗಳನ್ನು ಹೊಂದಿರುವ ಘನಾಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 60,
+    "englishWord": "Sphere",
+    "kannadaWord": "ಗೋಳ",
+    "explanation": "ಚೆಂಡಿನ ಆಕಾರದಲ್ಲಿರುವ ಸಂಪೂರ್ಣ ದುಂಡಗಿನ ಮೂರು ಆಯಾಮದ ಆಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 61,
+    "englishWord": "Currency",
+    "kannadaWord": "ಕರೆನ್ಸಿ",
+    "explanation": "ಒಂದು ದೇಶದಲ್ಲಿ ವಿನಿಮಯದ ಮಾಧ್ಯಮವಾಗಿ ಬಳಸುವ ಹಣದ ಅಧಿಕೃತ ವ್ಯವಸ್ಥೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 62,
+    "englishWord": "Interest",
+    "kannadaWord": "ಬಡ್ಡಿ",
+    "explanation": "ಸಾಲ ಪಡೆದ ಹಣವನ್ನು ಬಳಸಿದ್ದಕ್ಕಾಗಿ ಸಾಲಗಾರನು ಪಾವತಿಸುವ ಹೆಚ್ಚುವರಿ ಶುಲ್ಕ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 63,
+    "englishWord": "Investment",
+    "kannadaWord": "ಹೂಡಿಕೆ",
+    "explanation": "ಭವಿಷ್ಯದಲ್ಲಿ ಲಾಭ ಗಳಿಸುವ ಉದ್ದೇಶದಿಂದ ಹಣ ಅಥವಾ ಸಂಪನ್ಮೂಲಗಳನ್ನು ತೊಡಗಿಸುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 64,
+    "englishWord": "Mortgage",
+    "kannadaWord": "ಅಡಮಾನ",
+    "explanation": "ಭೂಮಿ ಅಥವಾ ಆಸ್ತಿಯನ್ನು ಭದ್ರತೆಯಾಗಿ ನೀಡಿ ಬ್ಯಾಂಕ್‌ನಿಂದ ಪಡೆಯುವ ಸಾಲ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 65,
+    "englishWord": "Bankruptcy",
+    "kannadaWord": "ದಿವಾಳಿತನ",
+    "explanation": "ವ್ಯಕ್ತಿ ಅಥವಾ ಸಂಸ್ಥೆಯು ತನ್ನ ಸಾಲಗಳನ್ನು ತೀರಿಸಲಾಗದ ಕಾನೂನುಬದ್ಧ ಆರ್ಥಿಕ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 66,
+    "englishWord": "Deflation",
+    "kannadaWord": "ಹಣದುಬ್ಬರವಿಳಿತ",
+    "explanation": "ವಸ್ತುಗಳು ಮತ್ತು ಸೇವೆಗಳ ಸಾಮಾನ್ಯ ಬೆಲೆ ಮಟ್ಟದಲ್ಲಿನ ನಿರಂತರ ಇಳಿಕೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 67,
+    "englishWord": "Subsidy",
+    "kannadaWord": "ಸಹಾಯಧನ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ವಸ್ತುಗಳ ಬೆಲೆಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸರ್ಕಾರವು ನೀಡುವ ಆರ್ಥಿಕ ನೆರವು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 68,
+    "englishWord": "Trade",
+    "kannadaWord": "ವ್ಯಾಪಾರ",
+    "explanation": "ಲಾಭದ ಉದ್ದೇಶಕ್ಕಾಗಿ ಸರಕು ಮತ್ತು ಸೇವೆಗಳನ್ನು ಖರೀದಿಸುವ ಅಥವಾ ಮಾರಾಟ ಮಾಡುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 69,
+    "englishWord": "Ledger",
+    "kannadaWord": "ಖಾತಾಪುಸ್ತಕ",
+    "explanation": "ಕಂಪನಿಯ ಎಲ್ಲಾ ಆರ್ಥಿಕ ವಹಿವಾಟುಗಳನ್ನು ವರ್ಗೀಕರಿಸಿ ದಾಖಲಿಸುವ ಮುಖ್ಯ ಪುಸ್ತಕ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 70,
+    "englishWord": "Broker",
+    "kannadaWord": "ದಲ್ಲಾಳಿ",
+    "explanation": "ಖರೀದಿದಾರರು ಮತ್ತು ಮಾರಾಟಗಾರರ ನಡುವೆ ವ್ಯವಹಾರವನ್ನು ಕುದುರಿಸುವ ಮಧ್ಯವರ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 71,
+    "englishWord": "Operating System",
+    "kannadaWord": "ಕಾರ್ಯಾಚರಣಾ ವ್ಯವಸ್ಥೆ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಹಾರ್ಡ್‌ವೇರ್ ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್ ಸಂಪನ್ಮೂಲಗಳನ್ನು ನಿರ್ವಹಿಸುವ ಮುಖ್ಯ ಪ್ರೋಗ್ರಾಂ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 72,
+    "englishWord": "Pixel",
+    "kannadaWord": "ಪಿಕ್ಸೆಲ್",
+    "explanation": "ಡಿಜಿಟಲ್ ಚಿತ್ರವನ್ನು ಅಥವಾ ಪರದೆಯ ಮೇಲಿನ ದೃಶ್ಯವನ್ನು ರೂಪಿಸುವ ಅತಿ ಸಣ್ಣ ಚುಕ್ಕೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 73,
+    "englishWord": "Compiler",
+    "kannadaWord": "ಸಂಕಲನಕಾರ",
+    "explanation": "ಉನ್ನತ ಮಟ್ಟದ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯನ್ನು ಕಂಪ್ಯೂಟರ್ ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ ಯಂತ್ರ ಭಾಷೆಗೆ ಭಾಷಾಂತರಿಸುವ ತಂತ್ರಾಂಶ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 74,
+    "englishWord": "Cache",
+    "kannadaWord": "ಕ್ಯಾಶ್",
+    "explanation": "ಡೇಟಾವನ್ನು ವೇಗವಾಗಿ ಪ್ರವೇಶಿಸಲು ಬಳಸುವ ಅತ್ಯಂತ ವೇಗದ ಮತ್ತು ಸಣ್ಣ ಕಂಪ್ಯೂಟರ್ ಮೆಮೊರಿ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 75,
+    "englishWord": "Router",
+    "kannadaWord": "ಮಾರ್ಗನಿರ್ದೇಶಕ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ನೆಟ್‌ವರ್ಕ್‌ಗಳ ನಡುವೆ ಡೇಟಾ ಪ್ಯಾಕೆಟ್‌ಗಳನ್ನು ಸರಿಯಾದ ದಾರಿಯಲ್ಲಿ ರವಾನಿಸುವ ಸಾಧನ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 76,
+    "englishWord": "Cloud Computing",
+    "kannadaWord": "ಮೇಘ ಗಣಕ",
+    "explanation": "ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಸರ್ವರ್‌ಗಳು, ಸ್ಟೋರೇಜ್ ಮತ್ತು ಡೇಟಾಬೇಸ್ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುವ ವ್ಯವಸ್ಥೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 77,
+    "englishWord": "Malware",
+    "kannadaWord": "ಹಾನಿಕಾರಕ ತಂತ್ರಾಂಶ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಸಿಸ್ಟಮ್‌ಗಳಿಗೆ ಹಾನಿ ಮಾಡಲು ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಲಾದ ಸಾಫ್ಟ್‌ವೇರ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 78,
+    "englishWord": "Firewall",
+    "kannadaWord": "ತಡೆಗೋಡೆ",
+    "explanation": "ನೆಟ್‌ವರ್ಕ್ ಭದ್ರತಾ ವ್ಯವಸ್ಥೆಯಾಗಿದ್ದು, ನಿಯಮಗಳ ಆಧಾರದ ಮೇಲೆ ಒಳಬರುವ ಮತ್ತು ಹೊರಹೋಗುವ ಡೇಟಾವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 79,
+    "englishWord": "Binary",
+    "kannadaWord": "ದ್ವಿಮಾನ",
+    "explanation": "ಕೇವಲ 0 ಮತ್ತು 1 ಎಂಬ ಎರಡು ಅಂಕೆಗಳನ್ನು ಬಳಸುವ ಗಣಿತ ಅಥವಾ ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 80,
+    "englishWord": "Debugging",
+    "kannadaWord": "ದೋಷನಿವಾರಣೆ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಪ್ರೋಗ್ರಾಂನಲ್ಲಿರುವ ತಪ್ಪುಗಳನ್ನು ಹುಡುಕಿ ಸರಿಪಡಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 81,
+    "englishWord": "Density",
+    "kannadaWord": "ಸಾಂದ್ರತೆ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಗಾತ್ರದಲ್ಲಿರುವ ವಸ್ತುವಿನ ದ್ರವ್ಯರಾಶಿಯ ಪ್ರಮಾಣ",
+    "subject": "Science"
+  },
+  {
+    "id": 82,
+    "englishWord": "Orbit",
+    "kannadaWord": "ಕಕ್ಷೆ",
+    "explanation": "ಒಂದು ಕಾಯವು ಮತ್ತೊಂದು ಕಾಯದ ಸುತ್ತ ತಿರುಗುವ ಮಾರ್ಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 83,
+    "englishWord": "Fossil",
+    "kannadaWord": "ಪಳೆಯುಳಿಕೆ",
+    "explanation": "ಪ್ರಾಚೀನ ಕಾಲದ ಸಸ್ಯ ಅಥವಾ ಪ್ರಾಣಿಯ ಕಲ್ಲಿನಂತಾದ ಅವಶೇಷ",
+    "subject": "Science"
+  },
+  {
+    "id": 84,
+    "englishWord": "Ecosystem",
+    "kannadaWord": "ಪರಿಸರ ವ್ಯವಸ್ಥೆ",
+    "explanation": "ಜೀವಿಗಳು ಮತ್ತು ಅವುಗಳ ಸುತ್ತಲಿನ ನಿರ್ಜೀವ ಪರಿಸರದ ಪರಸ್ಪರ ಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 85,
+    "englishWord": "Humidity",
+    "kannadaWord": "ಆರ್ದ್ರತೆ",
+    "explanation": "ಗಾಳಿಯಲ್ಲಿರುವ ನೀರಿನ ಆವಿಯ ಪ್ರಮಾಣ",
+    "subject": "Science"
+  },
+  {
+    "id": 86,
+    "englishWord": "Mutation",
+    "kannadaWord": "ರೂಪಾಂತರ",
+    "explanation": "ಜೀವಕೋಶದ ಡಿಎನ್‌ಎಯಲ್ಲಿ ಉಂಟಾಗುವ ಹಠಾತ್ ಬದಲಾವಣೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 87,
+    "englishWord": "Plasma",
+    "kannadaWord": "ಪ್ಲಾಸ್ಮಾ",
+    "explanation": "ಅಯಾನೀಕೃತ ಅನಿಲವನ್ನು ಒಳಗೊಂಡಿರುವ ವಸ್ತುವಿನ ನಾಲ್ಕನೇ ಸ್ಥಿತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 88,
+    "englishWord": "Radiation",
+    "kannadaWord": "ವಿಕಿರಣ",
+    "explanation": "ತರಂಗಗಳು ಅಥವಾ ಕಣಗಳ ರೂಪದಲ್ಲಿ ಶಕ್ತಿಯ ಪ್ರಸರಣ",
+    "subject": "Science"
+  },
+  {
+    "id": 89,
+    "englishWord": "Symbiosis",
+    "kannadaWord": "ಸಹಜೀವನ",
+    "explanation": "ಎರಡು ವಿಭಿನ್ನ ಜೀವಿಗಳ ನಡುವಿನ ನಿಕಟ ಮತ್ತು ಪರಸ್ಪರ ಲಾಭದಾಯಕ ಸಂಬಂಧ",
+    "subject": "Science"
+  },
+  {
+    "id": 90,
+    "englishWord": "Tissue",
+    "kannadaWord": "ಅಂಗಾಂಶ",
+    "explanation": "ಒಂದೇ ರೀತಿಯ ಕಾರ್ಯವನ್ನು ನಿರ್ವಹಿಸುವ ಜೀವಕೋಶಗಳ ಗುಂಪು",
+    "subject": "Science"
+  },
+  {
+    "id": 91,
+    "englishWord": "Perimeter",
+    "kannadaWord": "ಸುತ್ತಳತೆ",
+    "explanation": "ಮುಚ್ಚಿದ ಆಕೃತಿಯ ಹೊರ ಅಂಚಿನ ಒಟ್ಟು ಉದ್ದ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 92,
+    "englishWord": "Area",
+    "kannadaWord": "ವಿಸ್ತೀರ್ಣ",
+    "explanation": "ಎರಡು ಆಯಾಮದ ಆಕೃತಿಯು ಆಕ್ರಮಿಸುವ ಮೇಲ್ಮೈಯ ಅಳತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 93,
+    "englishWord": "Volume",
+    "kannadaWord": "ಗಾತ್ರ",
+    "explanation": "ಮೂರು ಆಯಾಮದ ವಸ್ತುವು ಆಕ್ರಮಿಸುವ ಜಾಗದ ಅಳತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 94,
+    "englishWord": "Symmetry",
+    "kannadaWord": "ಸಮರೂಪತೆ",
+    "explanation": "ಒಂದು ವಸ್ತುವನ್ನು ಎರಡು ಸಮಾನ ಭಾಗಗಳಾಗಿ ವಿಭಜಿಸುವ ಗುಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 95,
+    "englishWord": "Asymptote",
+    "kannadaWord": "ಅನಂತಸ್ಪರ್ಶಕ",
+    "explanation": "ವಕ್ರರೇಖೆಯನ್ನು ಅನಂತದಲ್ಲಿ ಸ್ಪರ್ಶಿಸುವಂತೆ ತೋರುವ ನೇರ ರೇಖೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 96,
+    "englishWord": "Vertex",
+    "kannadaWord": "ಶೃಂಗ",
+    "explanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚು ರೇಖೆಗಳು ಸಂಧಿಸುವ ಬಿಂದು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 97,
+    "englishWord": "Median",
+    "kannadaWord": "ಮಧ್ಯಾಂಕ",
+    "explanation": "ದತ್ತಾಂಶಗಳ ಗುಂಪನ್ನು ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿದಾಗ ಮಧ್ಯದಲ್ಲಿ ಬರುವ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 98,
+    "englishWord": "Factorial",
+    "kannadaWord": "ಕ್ರಮಗುಣಿತ",
+    "explanation": "ಒಂದು ಸಂಖ್ಯೆ ಮತ್ತು ಅದಕ್ಕಿಂತ ಕೆಳಗಿನ ಎಲ್ಲಾ ಧನಾತ್ಮಕ ಪೂರ್ಣಾಂಕಗಳ ಗುಣಲಬ್ಧ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 99,
+    "englishWord": "Gradient",
+    "kannadaWord": "ಇಳಿಜಾರು",
+    "explanation": "ರೇಖೆಯು ಎಷ್ಟು ಕಡಿದಾಗಿದೆ ಎಂಬುದನ್ನು ಅಳೆಯುವ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 100,
+    "englishWord": "Logarithm",
+    "kannadaWord": "ಲಘುಗಣಕ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಸಂಖ್ಯೆಯನ್ನು ಪಡೆಯಲು ಆಧಾರ ಸಂಖ್ಯೆಯನ್ನು ಎಷ್ಟು ಬಾರಿ ಗುಣಿಸಬೇಕು ಎಂದು ತಿಳಿಸುವ ಘಾತ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 101,
+    "englishWord": "Turnover",
+    "kannadaWord": "ವಹಿವಾಟು",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಅವಧಿಯಲ್ಲಿ ವ್ಯವಹಾರವು ಗಳಿಸಿದ ಒಟ್ಟು ಆದಾಯ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 102,
+    "englishWord": "Wholesale",
+    "kannadaWord": "ಸಗಟು",
+    "explanation": "ವ್ಯಾಪಾರಿಗಳಿಗೆ ಹೆಚ್ಚಿನ ಪ್ರಮಾಣದಲ್ಲಿ ಸರಕುಗಳನ್ನು ಮಾರಾಟ ಮಾಡುವ ವ್ಯವಸ್ಥೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 103,
+    "englishWord": "Retail",
+    "kannadaWord": "ಚಿಲ್ಲರೆ",
+    "explanation": "ಗ್ರಾಹಕರಿಗೆ ನೇರವಾಗಿ ಸಣ್ಣ ಪ್ರಮಾಣದಲ್ಲಿ ಸರಕುಗಳನ್ನು ಮಾರಾಟ ಮಾಡುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 104,
+    "englishWord": "Collateral",
+    "kannadaWord": "ಆಧಾರ",
+    "explanation": "ಸಾಲ ಪಡೆಯಲು ಭದ್ರತೆಯಾಗಿ ನೀಡುವ ಆಸ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 105,
+    "englishWord": "Liquidity",
+    "kannadaWord": "ದ್ರವ್ಯತೆ",
+    "explanation": "ಆಸ್ತಿಯನ್ನು ಎಷ್ಟು ಸುಲಭವಾಗಿ ನಗದು ಆಗಿ ಪರಿವರ್ತಿಸಬಹುದು ಎಂಬ ಅಳತೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 106,
+    "englishWord": "Depreciation",
+    "kannadaWord": "ಸವಕಳಿ",
+    "explanation": "ಕಾಲಕ್ರಮೇಣ ಆಸ್ತಿಯ ಮೌಲ್ಯದಲ್ಲಿ ಉಂಟಾಗುವ ಕಡಿತ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 107,
+    "englishWord": "Microeconomics",
+    "kannadaWord": "ಸೂಕ್ಷ್ಮ ಅರ್ಥಶಾಸ್ತ್ರ",
+    "explanation": "ವ್ಯಕ್ತಿಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳ ಆರ್ಥಿಕ ನಿರ್ಧಾರಗಳ ಅಧ್ಯಯನ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 108,
+    "englishWord": "Macroeconomics",
+    "kannadaWord": "ಸಮಗ್ರ ಅರ್ಥಶಾಸ್ತ್ರ",
+    "explanation": "ಸಂಪೂರ್ಣ ಆರ್ಥಿಕತೆಯ ವರ್ತನೆ ಮತ್ತು ಕಾರ್ಯಕ್ಷಮತೆಯ ಅಧ್ಯಯನ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 109,
+    "englishWord": "Cartel",
+    "kannadaWord": "ಕಾರ್ಟೆಲ್",
+    "explanation": "ಬೆಲೆಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಒಗ್ಗೂಡುವ ಸ್ವತಂತ್ರ ವ್ಯವಹಾರಗಳ ಗುಂಪು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 110,
+    "englishWord": "Export",
+    "kannadaWord": "ರಫ್ತು",
+    "explanation": "ಒಂದು ದೇಶದ ಸರಕು ಅಥವಾ ಸೇವೆಗಳನ್ನು ಬೇರೆ ದೇಶಕ್ಕೆ ಮಾರಾಟ ಮಾಡುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 111,
+    "englishWord": "Protocol",
+    "kannadaWord": "ಪ್ರೋಟೋಕಾಲ್",
+    "explanation": "ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಡೇಟಾ ವಿನಿಮಯವನ್ನು ನಿಯಂತ್ರಿಸುವ ನಿಯಮಗಳ ಗುಂಪು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 112,
+    "englishWord": "Syntax",
+    "kannadaWord": "ವಾಕ್ಯರಚನೆ",
+    "explanation": "ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಲ್ಲಿ ಕೋಡ್ ಬರೆಯಲು ಅನುಸರಿಸಬೇಕಾದ ವ್ಯಾಕರಣ ನಿಯಮಗಳು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 113,
+    "englishWord": "Latency",
+    "kannadaWord": "ವಿಳಂಬ",
+    "explanation": "ಡೇಟಾವನ್ನು ಕಳುಹಿಸಿದ ನಂತರ ಅದು ತಲುಪಲು ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 114,
+    "englishWord": "Virtualization",
+    "kannadaWord": "ವರ್ಚುವಲೈಸೇಶನ್",
+    "explanation": "ಹಾರ್ಡ್‌ವೇರ್, ಸ್ಟೋರೇಜ್ ಅಥವಾ ನೆಟ್‌ವರ್ಕ್‌ನ ಭ್ರಮಾತ್ಮಕ ಆವೃತ್ತಿಯನ್ನು ರಚಿಸುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 115,
+    "englishWord": "Loop",
+    "kannadaWord": "ಪುನರಾವರ್ತನೆ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಷರತ್ತು ಪೂರೈಸುವವರೆಗೆ ಕೋಡ್‌ನ ಒಂದು ಭಾಗವನ್ನು ಮತ್ತೆ ಮತ್ತೆ ಚಲಾಯಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 116,
+    "englishWord": "Node",
+    "kannadaWord": "ಸಂಪರ್ಕ ಬಿಂದು",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿರುವ ಯಾವುದೇ ಸಾಧನ ಅಥವಾ ಕಂಪ್ಯೂಟರ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 117,
+    "englishWord": "API",
+    "kannadaWord": "ಎಪಿಐ",
+    "explanation": "ಎರಡು ಸಾಫ್ಟ್‌ವೇರ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಪರಸ್ಪರ ಸಂವಹನ ನಡೆಸಲು ಅನುವು ಮಾಡಿಕೊಡುವ ವ್ಯವಸ್ಥೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 118,
+    "englishWord": "Phishing",
+    "kannadaWord": "ಫಿಶಿಂಗ್",
+    "explanation": "ನಕಲಿ ಸಂದೇಶಗಳ ಮೂಲಕ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಕದಿಯುವ ಸೈಬರ್ ದಾಳಿ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 119,
+    "englishWord": "Repository",
+    "kannadaWord": "ಸಂಗ್ರಹಾಗಾರ",
+    "explanation": "ಸಾಫ್ಟ್‌ವೇರ್ ಪ್ರಾಜೆಕ್ಟ್‌ನ ಕೋಡ್ ಮತ್ತು ಸಂಬಂಧಿತ ಫೈಲ್‌ಗಳನ್ನು ಸಂಗ್ರಹಿಸುವ ಸ್ಥಳ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 120,
+    "englishWord": "Framework",
+    "kannadaWord": "ಚೌಕಟ್ಟು",
+    "explanation": "ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಲು ಬಳಸುವ ಪೂರ್ವ-ನಿರ್ಮಿತ ಸಾಫ್ಟ್‌ವೇರ್ ಅಡಿಪಾಯ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 121,
+    "englishWord": "Velocity",
+    "kannadaWord": "ವೇಗ",
+    "explanation": "ಒಂದು ವಸ್ತುವಿನ ಚಲನೆಯ ದಿಕ್ಕು ಮತ್ತು ವೇಗವನ್ನು ಸೂಚಿಸುವ ಪ್ರಮಾಣ",
+    "subject": "Science"
+  },
+  {
+    "id": 122,
+    "englishWord": "Molecule",
+    "kannadaWord": "ಅಣುಸಮೂಹ",
+    "explanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚು ಅಣುಗಳು ಸೇರಿ ನಿರ್ಮಾಣವಾದ ಘಟಕ",
+    "subject": "Science"
+  },
+  {
+    "id": 123,
+    "englishWord": "Force",
+    "kannadaWord": "ಬಲ",
+    "explanation": "ವಸ್ತುವಿನ ಸ್ಥಿತಿ ಅಥವಾ ಚಲನೆಯನ್ನು ಬದಲಾಯಿಸುವ ಶಕ್ತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 124,
+    "englishWord": "Energy",
+    "kannadaWord": "ಶಕ್ತಿ",
+    "explanation": "ಕೆಲಸ ಮಾಡಲು ಅಗತ್ಯವಾದ ಸಾಮರ್ಥ್ಯ",
+    "subject": "Science"
+  },
+  {
+    "id": 125,
+    "englishWord": "Density",
+    "kannadaWord": "ಘನತೆ",
+    "explanation": "ಒಂದು ವಸ್ತುವಿನ ದ್ರವ್ಯರಾಶಿ ಮತ್ತು ಆಯತನದ ಅನುಪಾತ",
+    "subject": "Science"
+  },
+  {
+    "id": 126,
+    "englishWord": "Magnetism",
+    "kannadaWord": "ಚುಂಬಕತ್ವ",
+    "explanation": "ಚುಂಬಕದ ಆಕರ್ಷಣ ಅಥವಾ ವಿಕರ್ಷಣ ಗುಣ",
+    "subject": "Science"
+  },
+  {
+    "id": 127,
+    "englishWord": "Evaporation",
+    "kannadaWord": "ಆವಿಯಾಗುವಿಕೆ",
+    "explanation": "ದ್ರವವು ಆವಿಯಾಗಿ ಬದಲಾಗುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 128,
+    "englishWord": "Condensation",
+    "kannadaWord": "ಘನೀಭವನ",
+    "explanation": "ಆವಿಯು ದ್ರವವಾಗಿ ಬದಲಾಗುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 129,
+    "englishWord": "Respiration",
+    "kannadaWord": "ಉಸಿರಾಟ",
+    "explanation": "ಜೀವಿಗಳು ಶಕ್ತಿಯನ್ನು ಉತ್ಪಾದಿಸಲು ನಡೆಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 130,
+    "englishWord": "Friction",
+    "kannadaWord": "ಘರ್ಷಣೆ",
+    "explanation": "ಎರಡು ವಸ್ತುಗಳ ನಡುವೆ ಉಂಟಾಗುವ ವಿರೋಧ ಶಕ್ತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 131,
+    "englishWord": "Geometry",
+    "kannadaWord": "ರೇಖಾಗಣಿತ",
+    "explanation": "ಆಕಾರಗಳು ಮತ್ತು ಅಳತೆಗಳ ಅಧ್ಯಯನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 132,
+    "englishWord": "Probability",
+    "kannadaWord": "ಸಂಭಾವ್ಯತೆ",
+    "explanation": "ಒಂದು ಘಟನೆ ಸಂಭವಿಸುವ ಸಾಧ್ಯತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 133,
+    "englishWord": "Statistics",
+    "kannadaWord": "ಸಾಂಖ್ಯಿಕ",
+    "explanation": "ಡೇಟಾ ಸಂಗ್ರಹಣೆ ಮತ್ತು ವಿಶ್ಲೇಷಣೆಯ ಅಧ್ಯಯನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 134,
+    "englishWord": "Fraction",
+    "kannadaWord": "ಭಿನ್ನರಾಶಿ",
+    "explanation": "ಒಂದು ಸಂಪೂರ್ಣದ ಭಾಗವನ್ನು ಸೂಚಿಸುವ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 135,
+    "englishWord": "Integer",
+    "kannadaWord": "ಪೂರ್ಣಾಂಕ",
+    "explanation": "ಧನಾತ್ಮಕ ಅಥವಾ ಋಣಾತ್ಮಕ ಪೂರ್ಣ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 136,
+    "englishWord": "Ratio",
+    "kannadaWord": "ಅನುಪಾತ",
+    "explanation": "ಎರಡು ಪ್ರಮಾಣಗಳ ಹೋಲಿಕೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 137,
+    "englishWord": "Percentage",
+    "kannadaWord": "ಶೇಕಡಾವಾರು",
+    "explanation": "100ರಲ್ಲಿ ಒಂದು ಭಾಗದ ಪ್ರಮಾಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 138,
+    "englishWord": "Perimeter",
+    "kannadaWord": "ಪರಿಧಿ",
+    "explanation": "ಒಂದು ಆಕಾರದ ಸುತ್ತಲಿನ ಒಟ್ಟು ಉದ್ದ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 139,
+    "englishWord": "Volume",
+    "kannadaWord": "ಆಯತನ",
+    "explanation": "ಒಂದು ವಸ್ತು ಹಿಡಿದಿರುವ ಸ್ಥಳದ ಪ್ರಮಾಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 140,
+    "englishWord": "Decimal",
+    "kannadaWord": "ದಶಮಾಂಶ",
+    "explanation": "ದಶಮಾನ ಪದ್ಧತಿಯಲ್ಲಿ ವ್ಯಕ್ತವಾಗುವ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 141,
+    "englishWord": "Budget",
+    "kannadaWord": "ಬಜೆಟ್",
+    "explanation": "ಆದಾಯ ಮತ್ತು ವೆಚ್ಚದ ಯೋಜನೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 142,
+    "englishWord": "Revenue",
+    "kannadaWord": "ಆದಾಯ",
+    "explanation": "ವ್ಯಾಪಾರದಿಂದ ದೊರೆಯುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 143,
+    "englishWord": "Liability",
+    "kannadaWord": "ಬಾಧ್ಯತೆ",
+    "explanation": "ಪಾವತಿಸಬೇಕಾದ ಸಾಲ ಅಥವಾ ಹೊಣೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 144,
+    "englishWord": "Profit",
+    "kannadaWord": "ಲಾಭ",
+    "explanation": "ಆದಾಯ ವೆಚ್ಚಕ್ಕಿಂತ ಹೆಚ್ಚು ಇರುವ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 145,
+    "englishWord": "Loss",
+    "kannadaWord": "ನಷ್ಟ",
+    "explanation": "ವೆಚ್ಚ ಆದಾಯಕ್ಕಿಂತ ಹೆಚ್ಚು ಇರುವ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 146,
+    "englishWord": "Capital",
+    "kannadaWord": "ಮುಡಿಕೆ",
+    "explanation": "ವ್ಯಾಪಾರ ಆರಂಭಿಸಲು ಬಳಸುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 147,
+    "englishWord": "Investment",
+    "kannadaWord": "ಹೂಡಿಕೆ",
+    "explanation": "ಭವಿಷ್ಯದ ಲಾಭಕ್ಕಾಗಿ ಹಣ ಬಳಸುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 148,
+    "englishWord": "Tax",
+    "kannadaWord": "ತೆರಿಗೆ",
+    "explanation": "ಸರ್ಕಾರಕ್ಕೆ ಪಾವತಿಸಬೇಕಾದ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 149,
+    "englishWord": "Interest",
+    "kannadaWord": "ಬಡ್ಡಿ",
+    "explanation": "ಹಣವನ್ನು ಸಾಲವಾಗಿ ನೀಡಿದಾಗ ದೊರೆಯುವ ಹೆಚ್ಚುವರಿ ಮೊತ್ತ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 150,
+    "englishWord": "Economy",
+    "kannadaWord": "ಆರ್ಥಿಕತೆ",
+    "explanation": "ಒಂದು ದೇಶದ ಹಣಕಾಸು ಮತ್ತು ವ್ಯಾಪಾರ ವ್ಯವಸ್ಥೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 151,
+    "englishWord": "Neuron",
+    "kannadaWord": "ನರಕೋಶ",
+    "explanation": "ಮೆದುಳು ಮತ್ತು ನರಮಂಡಲದ ಮೂಲ ಘಟಕ",
+    "subject": "Science"
+  },
+  {
+    "id": 152,
+    "englishWord": "Osmosis",
+    "kannadaWord": "ಓಸ್ಮೋಸಿಸ್",
+    "explanation": "ದ್ರವದ ಚಲನೆಯ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 153,
+    "englishWord": "Catalyst",
+    "kannadaWord": "ಪ್ರೇರಕ",
+    "explanation": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯನ್ನು ವೇಗಗೊಳಿಸುವ ಪದಾರ್ಥ",
+    "subject": "Science"
+  },
+  {
+    "id": 154,
+    "englishWord": "Equation",
+    "kannadaWord": "ಸಮೀಕರಣ",
+    "explanation": "ಎರಡು ಮೌಲ್ಯಗಳು ಸಮಾನವಾಗಿರುವ ಗಣಿತ ವಾಕ್ಯ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 155,
+    "englishWord": "Algorithm",
+    "kannadaWord": "ಅಲ್ಗಾರಿದಮ್",
+    "explanation": "ಸಮಸ್ಯೆ ಪರಿಹಾರಕ್ಕೆ ಕ್ರಮಬದ್ಧ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 156,
+    "englishWord": "Dividend",
+    "kannadaWord": "ಲಾಭಾಂಶ",
+    "explanation": "ಹೂಡಿಕೆದಾರರಿಗೆ ನೀಡುವ ಲಾಭದ ಹಂಚಿಕೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 157,
+    "englishWord": "Balance Sheet",
+    "kannadaWord": "ತಾಳೆಪತ್ರ",
+    "explanation": "ವ್ಯಾಪಾರದ ಆರ್ಥಿಕ ಸ್ಥಿತಿಯನ್ನು ತೋರಿಸುವ ವರದಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 158,
+    "englishWord": "Symmetry",
+    "kannadaWord": "ಸಮಮಿತಿ",
+    "explanation": "ಆಕಾರದ ಎರಡೂ ಭಾಗಗಳು ಒಂದೇ ರೀತಿಯಾಗಿ ಇರುವ ಗುಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 159,
+    "englishWord": "Electricity",
+    "kannadaWord": "ವಿದ್ಯುತ್",
+    "explanation": "ವಿದ್ಯುತ್ ಚಾರ್ಜ್‌ಗಳ ಹರಿವು",
+    "subject": "Science"
+  },
+  {
+    "id": 160,
+    "englishWord": "Audit",
+    "kannadaWord": "ಲೆಕ್ಕಪರಿಶೋಧನೆ",
+    "explanation": "ಹಣಕಾಸು ದಾಖಲೆಗಳ ಪರಿಶೀಲನೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 161,
+    "englishWord": "Thermodynamics",
+    "kannadaWord": "ಉಷ್ಣಬಲ ವಿಜ್ಞಾನ",
+    "explanation": "ಶಾಖ ಮತ್ತು ಇತರ ಶಕ್ತಿಯ ರೂಪಗಳ ನಡುವಿನ ಸಂಬಂಧದ ಅಧ್ಯಯನ",
+    "subject": "Science"
+  },
+  {
+    "id": 162,
+    "englishWord": "Viscosity",
+    "kannadaWord": "ಸ್ನಿಗ್ಧತೆ",
+    "explanation": "ದ್ರವಗಳ ಹರಿಯುವಿಕೆಗೆ ಇರುವ ಪ್ರತಿರೋಧದ ಗುಣ",
+    "subject": "Science"
+  },
+  {
+    "id": 163,
+    "englishWord": "Kinetic Energy",
+    "kannadaWord": "ಚಲನ ಶಕ್ತಿ",
+    "explanation": "ವಸ್ತುವಿನ ಚಲನೆಯಿಂದ ಉಂಟಾಗುವ ಶಕ್ತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 164,
+    "englishWord": "Potential Energy",
+    "kannadaWord": "ಪ್ರಚ್ಛನ್ನ ಶಕ್ತಿ",
+    "explanation": "ವಸ್ತುವಿನ ಸ್ಥಾನ ಅಥವಾ ಸ್ಥಿತಿಯಿಂದ ಉಂಟಾಗುವ ಶಕ್ತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 165,
+    "englishWord": "Wavelength",
+    "kannadaWord": "ತರಂಗಾಂತರ",
+    "explanation": "ಎರಡು ಅನುಕ್ರಮ ಅಲೆಗಳ ನಡುವಿನ ಭೌತಿಕ ಅಂತರ",
+    "subject": "Science"
+  },
+  {
+    "id": 166,
+    "englishWord": "Frequency",
+    "kannadaWord": "ಆವರ್ತನ",
+    "explanation": "ಒಂದು ಸೆಕೆಂಡಿನಲ್ಲಿ ಉಂಟಾಗುವ ಅಲೆಗಳ ಅಥವಾ ಕಂಪನಗಳ ಸಂಖ್ಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 167,
+    "englishWord": "Enzyme",
+    "kannadaWord": "ಕಿಣ್ವ",
+    "explanation": "ಜೈವಿಕ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಗಳನ್ನು ವೇಗಗೊಳಿಸುವ ಪ್ರೋಟೀನ್ ಅಣು",
+    "subject": "Science"
+  },
+  {
+    "id": 168,
+    "englishWord": "Chlorophyll",
+    "kannadaWord": "ಪತ್ರಹರಿತ್ತು",
+    "explanation": "ಸಸ್ಯಗಳಿಗೆ ಹಸಿರು ಬಣ್ಣ ನೀಡುವ ಮತ್ತು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಗೆ ಸಹಾಯ ಮಾಡುವ ವರ್ಣದ್ರವ್ಯ",
+    "subject": "Science"
+  },
+  {
+    "id": 169,
+    "englishWord": "Osmosis",
+    "kannadaWord": "ಪರಾಸರಣ",
+    "explanation": "ಅರೆಪಾರದರ್ಶಕ ಪೊರೆಯ ಮೂಲಕ ದ್ರಾವಕದ ಚಲನೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 170,
+    "englishWord": "Pathogen",
+    "kannadaWord": "ರೋಗಕಾರಕ",
+    "explanation": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಅಥವಾ ವೈರಸ್‌ನಂತಹ ರೋಗವನ್ನು ಉಂಟುಮಾಡುವ ಸೂಕ್ಷ್ಮಾಣುಜೀವಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 171,
+    "englishWord": "Derivative",
+    "kannadaWord": "ವಿಕಲಜ",
+    "explanation": "ಒಂದು ಚರಾಂಶಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಇನ್ನೊಂದು ಚರಾಂಶದ ಬದಲಾವಣೆಯ ದರವನ್ನು ಅಳೆಯುವ ಗಣಿತದ ಪರಿಕಲ್ಪನೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 172,
+    "englishWord": "Integral",
+    "kannadaWord": "ಅನುಕಲನ",
+    "explanation": "ವಕ್ರರೇಖೆಯ ಅಡಿಯ ವಿಸ್ತೀರ್ಣವನ್ನು ಅಥವಾ ಒಟ್ಟು ಮೊತ್ತವನ್ನು ಕಂಡುಹಿಡಿಯುವ ಗಣಿತದ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 173,
+    "englishWord": "Permutation",
+    "kannadaWord": "ಪ್ರಸ್ತಾರ",
+    "explanation": "ವಸ್ತುಗಳನ್ನು ನಿರ್ದಿಷ್ಟ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸುವ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 174,
+    "englishWord": "Combination",
+    "kannadaWord": "ಸಂಯೋಜನೆ",
+    "explanation": "ವಸ್ತುಗಳ ಕ್ರಮವನ್ನು ಪರಿಗಣಿಸದೆ ಆಯ್ಕೆ ಮಾಡುವ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 175,
+    "englishWord": "Sequence",
+    "kannadaWord": "ಅನುಕ್ರಮ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ನಿಯಮದ ಪ್ರಕಾರ ಜೋಡಿಸಲಾದ ಸಂಖ್ಯೆಗಳ ಸರಣಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 176,
+    "englishWord": "Series",
+    "kannadaWord": "ಶ್ರೇಢಿ",
+    "explanation": "ಅನುಕ್ರಮದಲ್ಲಿರುವ ಎಲ್ಲಾ ಪದಗಳ ಮೊತ್ತ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 177,
+    "englishWord": "Hypotenuse",
+    "kannadaWord": "ವಿಕರ್ಣ",
+    "explanation": "ಲಂಬಕೋನ ತ್ರಿಭುಜದಲ್ಲಿ ಲಂಬಕೋನಕ್ಕೆ ಎದುರಾಗಿರುವ ಅತಿ ಉದ್ದದ ಬಾಹು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 178,
+    "englishWord": "Quadrilateral",
+    "kannadaWord": "ಚತುರ್ಭುಜ",
+    "explanation": "ನಾಲ್ಕು ಬಾಹುಗಳಿರುವ ಸರಳ ಮುಚ್ಚಿದ ಸಮತಲ ಆಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 179,
+    "englishWord": "Congruence",
+    "kannadaWord": "ಸರ್ವಸಮತೆ",
+    "explanation": "ಎರಡು ಆಕೃತಿಗಳು ಆಕಾರ ಮತ್ತು ಗಾತ್ರದಲ್ಲಿ ಸಮಾನವಾಗಿರುವ ಲಕ್ಷಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 180,
+    "englishWord": "Variance",
+    "kannadaWord": "ಪ್ರಸರಣ",
+    "explanation": "ದತ್ತಾಂಶಗಳು ಅವುಗಳ ಸರಾಸರಿಯಿಂದ ಎಷ್ಟು ಹರಡಿಕೊಂಡಿವೆ ಎಂಬುದರ ಸಂಖ್ಯಾಶಾಸ್ತ್ರೀಯ ಅಳತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 181,
+    "englishWord": "Debit",
+    "kannadaWord": "ಡೆಬಿಟ್",
+    "explanation": "ಬ್ಯಾಂಕ್ ಖಾತೆಯಿಂದ ಹಣವನ್ನು ಹಿಂಪಡೆಯುವಿಕೆ ಅಥವಾ ಲೆಕ್ಕದ ಎಡಭಾಗದ ನಮೂದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 182,
+    "englishWord": "Credit",
+    "kannadaWord": "ಕ್ರೆಡಿಟ್",
+    "explanation": "ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಹಣವನ್ನು ಜಮಾ ಮಾಡುವುದು ಅಥವಾ ಲೆಕ್ಕದ ಬಲಭಾಗದ ನಮೂದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 183,
+    "englishWord": "Tax",
+    "kannadaWord": "ತೆರಿಗೆ",
+    "explanation": "ಸಾರ್ವಜನಿಕ ಸೇವೆಗಳಿಗಾಗಿ ಸರ್ಕಾರವು ವ್ಯಕ್ತಿಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳ ಮೇಲೆ ಕಡ್ಡಾಯವಾಗಿ ವಿಧಿಸುವ ಶುಲ್ಕ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 184,
+    "englishWord": "Import",
+    "kannadaWord": "ಆಮದು",
+    "explanation": "ಇತರ ದೇಶಗಳಿಂದ ದೇಶದೊಳಗೆ ಸರಕು ಮತ್ತು ಸೇವೆಗಳನ್ನು ತರಿಸಿಕೊಳ್ಳುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 185,
+    "englishWord": "Budget",
+    "kannadaWord": "ಮುಂಗಡ ಪತ್ರ",
+    "explanation": "ನಿಗದಿತ ಭವಿಷ್ಯದ ಅವಧಿಗೆ ಅಂದಾಜು ಆದಾಯ ಮತ್ತು ವೆಚ್ಚಗಳ ವಿವರವಾದ ಯೋಜನೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 186,
+    "englishWord": "Inventory",
+    "kannadaWord": "ದಾಸ್ತಾನು",
+    "explanation": "ಕಂಪನಿಯ ಬಳಿ ಮಾರಾಟಕ್ಕೆ ಸಿದ್ಧವಾಗಿರುವ ಅಥವಾ ಉತ್ಪಾದನೆಯಲ್ಲಿರುವ ವಸ್ತುಗಳ ಸಂಪೂರ್ಣ ಪಟ್ಟಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 187,
+    "englishWord": "Patent",
+    "kannadaWord": "ಪೇಟೆಂಟ್",
+    "explanation": "ಹೊಸ ಆವಿಷ್ಕಾರವನ್ನು ರಕ್ಷಿಸಲು ಸರ್ಕಾರವು ಒದಗಿಸುವ ವಿಶೇಷ ಕಾನೂನು ಹಕ್ಕು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 188,
+    "englishWord": "Trademark",
+    "kannadaWord": "ವ್ಯಾಪಾರ ಮುದ್ರೆ",
+    "explanation": "ಉತ್ಪನ್ನ ಅಥವಾ ಸೇವೆಯನ್ನು ಗುರುತಿಸುವ ವಿಶಿಷ್ಟ ಚಿಹ್ನೆ, ಹೆಸರು ಅಥವಾ ಲೋಗೋ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 189,
+    "englishWord": "Shareholder",
+    "kannadaWord": "ಷೇರುದಾರ",
+    "explanation": "ಕಂಪನಿಯ ಷೇರುಗಳನ್ನು ಹೊಂದಿರುವ ಮತ್ತು ಅದರ ಭಾಗಶಃ ಮಾಲೀಕನಾಗಿರುವ ವ್ಯಕ್ತಿ ಅಥವಾ ಸಂಸ್ಥೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 190,
+    "englishWord": "Exchange Rate",
+    "kannadaWord": "ವಿನಿಮಯ ದರ",
+    "explanation": "ಒಂದು ದೇಶದ ಕರೆನ್ಸಿಯನ್ನು ಇನ್ನೊಂದು ದೇಶದ ಕರೆನ್ಸಿಗೆ ಬದಲಾಯಿಸುವ ಮೌಲ್ಯ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 191,
+    "englishWord": "Byte",
+    "kannadaWord": "ಬೈಟ್",
+    "explanation": "ಗಣಕಯಂತ್ರದ ಸ್ಮರಣೆಯ ಮೂಲಭೂತ ಘಟಕ, ಇದು ಎಂಟು ಬಿಟ್‌ಗಳಿಗೆ ಸಮನಾಗಿದೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 192,
+    "englishWord": "String",
+    "kannadaWord": "ಸ್ಟ್ರಿಂಗ್",
+    "explanation": "ಪ್ರೋಗ್ರಾಮಿಂಗ್‌ನಲ್ಲಿ ಅಕ್ಷರಗಳ ಸರಣಿಯನ್ನು (ಪಠ್ಯವನ್ನು) ಸಂಗ್ರಹಿಸಲು ಬಳಸುವ ಡೇಟಾ ಪ್ರಕಾರ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 193,
+    "englishWord": "Array",
+    "kannadaWord": "ವ್ಯೂಹ",
+    "explanation": "ಒಂದೇ ರೀತಿಯ ಡೇಟಾ ಮೌಲ್ಯಗಳನ್ನು ನಿರಂತರ ಸ್ಮರಣೆಯಲ್ಲಿ ಸಂಗ್ರಹಿಸುವ ದತ್ತಾಂಶ ರಚನೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 194,
+    "englishWord": "Object",
+    "kannadaWord": "ಆಬ್ಜೆಕ್ಟ್",
+    "explanation": "ಡೇಟಾ ಮತ್ತು ಆ ಡೇಟಾವನ್ನು ನಿರ್ವಹಿಸುವ ಕಾರ್ಯಗಳನ್ನು ಒಳಗೊಂಡಿರುವ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಘಟಕ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 195,
+    "englishWord": "Interface",
+    "kannadaWord": "ಇಂಟರ್ಫೇಸ್",
+    "explanation": "ಎರಡು ವ್ಯವಸ್ಥೆಗಳು ಅಥವಾ ಸಾಫ್ಟ್‌ವೇರ್‌ಗಳು ಸಂವಹನ ನಡೆಸಲು ಅನುಕೂಲ ಮಾಡಿಕೊಡುವ ಸಾಮಾನ್ಯ ಗಡಿ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 196,
+    "englishWord": "Throughput",
+    "kannadaWord": "ಥ್ರೋಪುಟ್",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಸಮಯದಲ್ಲಿ ಯಶಸ್ವಿಯಾಗಿ ರವಾನಿಸಲಾದ ಅಥವಾ ಸಂಸ್ಕರಿಸಿದ ಡೇಟಾದ ಒಟ್ಟು ಪ್ರಮಾಣ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 197,
+    "englishWord": "Cookie",
+    "kannadaWord": "ಕುಕಿ",
+    "explanation": "ಬಳಕೆದಾರರ ಬ್ರೌಸಿಂಗ್ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸಲು ವೆಬ್‌ಸೈಟ್‌ಗಳು ಕಳುಹಿಸುವ ಸಣ್ಣ ಡೇಟಾ ಫೈಲ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 198,
+    "englishWord": "Domain",
+    "kannadaWord": "ಡೊಮೇನ್",
+    "explanation": "ಇಂಟರ್ನೆಟ್‌ನಲ್ಲಿರುವ ವೆಬ್‌ಸೈಟ್‌ನ ವಿಶಿಷ್ಟ ಹೆಸರು ಅಥವಾ ವಿಳಾಸ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 199,
+    "englishWord": "Client",
+    "kannadaWord": "ಕ್ಲೈಂಟ್",
+    "explanation": "ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಸರ್ವರ್‌ನಿಂದ ಡೇಟಾ ಅಥವಾ ಸೇವೆಗಳನ್ನು ಕೋರುವ ಕಂಪ್ಯೂಟರ್ ಅಥವಾ ಅಪ್ಲಿಕೇಶನ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 200,
+    "englishWord": "Open Source",
+    "kannadaWord": "ಮುಕ್ತ ಮೂಲ",
+    "explanation": "ಸಾರ್ವಜನಿಕವಾಗಿ ಲಭ್ಯವಿರುವ ಮತ್ತು ಯಾರಾದರೂ ಮುಕ್ತವಾಗಿ ಬಳಸಬಹುದಾದ ಅಥವಾ ಮಾರ್ಪಡಿಸಬಹುದಾದ ಮೂಲ ಕೋಡ್ ಹೊಂದಿರುವ ತಂತ್ರಾಂಶ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 201,
+    "englishWord": "Acceleration",
+    "kannadaWord": "ತ್ವರಣೆ",
+    "explanation": "ವೇಗದಲ್ಲಿ ಸಮಯದೊಂದಿಗೆ ಉಂಟಾಗುವ ಬದಲಾವಣೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 202,
+    "englishWord": "Radiation",
+    "kannadaWord": "ವಿಕಿರಣ",
+    "explanation": "ಶಕ್ತಿಯ ಅಲೆಗಳು ಅಥವಾ ಕಣಗಳ ರೂಪದಲ್ಲಿ ಹರಡುವಿಕೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 203,
+    "englishWord": "Circuit",
+    "kannadaWord": "ವಿದ್ಯುತ್ ವಲಯ",
+    "explanation": "ವಿದ್ಯುತ್ ಹರಿಯುವ ಮುಚ್ಚಿದ ಮಾರ್ಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 204,
+    "englishWord": "Ecosystem",
+    "kannadaWord": "ಪರಿಸರ ವ್ಯವಸ್ಥೆ",
+    "explanation": "ಜೀವಿಗಳು ಮತ್ತು ಪರಿಸರದ ಪರಸ್ಪರ ಸಂಬಂಧ",
+    "subject": "Science"
+  },
+  {
+    "id": 205,
+    "englishWord": "Voltage",
+    "kannadaWord": "ವೋಲ್ಟೇಜ್",
+    "explanation": "ವಿದ್ಯುತ್ ಪ್ರವಾಹವನ್ನು ಹರಿಸುವ ಒತ್ತಡ",
+    "subject": "Science"
+  },
+  {
+    "id": 206,
+    "englishWord": "Current",
+    "kannadaWord": "ಪ್ರವಾಹ",
+    "explanation": "ವಿದ್ಯುತ್ ಚಾರ್ಜ್‌ಗಳ ಹರಿವು",
+    "subject": "Science"
+  },
+  {
+    "id": 207,
+    "englishWord": "Resistance",
+    "kannadaWord": "ಪ್ರತಿರೋಧ",
+    "explanation": "ವಿದ್ಯುತ್ ಹರಿವಿಗೆ ವಿರೋಧಿಸುವ ಗುಣ",
+    "subject": "Science"
+  },
+  {
+    "id": 208,
+    "englishWord": "Mutation",
+    "kannadaWord": "ರೂಪಾಂತರ",
+    "explanation": "ಜೀನಿನಲ್ಲಿ ಉಂಟಾಗುವ ಬದಲಾವಣೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 209,
+    "englishWord": "Habitat",
+    "kannadaWord": "ವಾಸಸ್ಥಳ",
+    "explanation": "ಜೀವಿಗಳು ವಾಸಿಸುವ ಸಹಜ ಸ್ಥಳ",
+    "subject": "Science"
+  },
+  {
+    "id": 210,
+    "englishWord": "Inertia",
+    "kannadaWord": "ಜಡತ್ವ",
+    "explanation": "ವಸ್ತು ತನ್ನ ಸ್ಥಿತಿಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳುವ ಗುಣ",
+    "subject": "Science"
+  },
+  {
+    "id": 211,
+    "englishWord": "Matrix",
+    "kannadaWord": "ಮ್ಯಾಟ್ರಿಕ್ಸ್",
+    "explanation": "ಸಂಖ್ಯೆಗಳ ಸಾಲು ಮತ್ತು ಕಾಲಮ್‌ಗಳ ಸಮೂಹ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 212,
+    "englishWord": "Vector",
+    "kannadaWord": "ವೇಕ್ಟರ್",
+    "explanation": "ದಿಕ್ಕು ಮತ್ತು ಪ್ರಮಾಣ ಹೊಂದಿರುವ ಪ್ರಮಾಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 213,
+    "englishWord": "Scalar",
+    "kannadaWord": "ಸ್ಕೇಲರ್",
+    "explanation": "ಪ್ರಮಾಣ ಮಾತ್ರ ಹೊಂದಿರುವ ಪ್ರಮಾಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 214,
+    "englishWord": "Median",
+    "kannadaWord": "ಮಧ್ಯಮ",
+    "explanation": "ಡೇಟಾದ ಮಧ್ಯದಲ್ಲಿರುವ ಮೌಲ್ಯ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 215,
+    "englishWord": "Mode",
+    "kannadaWord": "ಪ್ರಚುರ ಮೌಲ್ಯ",
+    "explanation": "ಅತಿ ಹೆಚ್ಚು ಬಾರಿ ಕಾಣುವ ಮೌಲ್ಯ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 216,
+    "englishWord": "Mean",
+    "kannadaWord": "ಸರಾಸರಿ",
+    "explanation": "ಎಲ್ಲಾ ಮೌಲ್ಯಗಳ ಒಟ್ಟು ಮೊತ್ತವನ್ನು ಸಂಖ್ಯೆಯಿಂದ ಭಾಗಿಸಿದ ಮೌಲ್ಯ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 217,
+    "englishWord": "Graph",
+    "kannadaWord": "ಗ್ರಾಫ್",
+    "explanation": "ಡೇಟಾವನ್ನು ದೃಶ್ಯ ರೂಪದಲ್ಲಿ ತೋರಿಸುವ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 218,
+    "englishWord": "Polynomial",
+    "kannadaWord": "ಬಹುಪದ",
+    "explanation": "ಅನೇಕ ಪದಗಳನ್ನು ಹೊಂದಿರುವ ಗಣಿತ ಅಭಿವ್ಯಕ್ತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 219,
+    "englishWord": "Exponent",
+    "kannadaWord": "ಘಾತ",
+    "explanation": "ಸಂಖ್ಯೆಯನ್ನು ಎಷ್ಟು ಬಾರಿ ಗುಣಿಸಲಾಗಿದೆ ಎಂಬುದನ್ನು ಸೂಚಿಸುವ ಮೌಲ್ಯ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 220,
+    "englishWord": "Coordinate",
+    "kannadaWord": "ನಿರ್ದೇಶಾಂಕ",
+    "explanation": "ಸ್ಥಾನವನ್ನು ಸೂಚಿಸುವ ಸಂಖ್ಯೆಗಳ ಜೋಡಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 221,
+    "englishWord": "Depreciation",
+    "kannadaWord": "ಮೌಲ್ಯಹ್ರಾಸ",
+    "explanation": "ಸಂಪತ್ತಿನ ಮೌಲ್ಯ ಕಡಿಮೆಯಾಗುವಿಕೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 222,
+    "englishWord": "Equity",
+    "kannadaWord": "ಸ್ವಂತ ಬಂಡವಾಳ",
+    "explanation": "ಸ್ವಾಮ್ಯವನ್ನು ಸೂಚಿಸುವ ಹಣಕಾಸು ಮೌಲ್ಯ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 223,
+    "englishWord": "Turnover",
+    "kannadaWord": "ವಹಿವಾಟು",
+    "explanation": "ಒಂದು ಅವಧಿಯಲ್ಲಿ ನಡೆದ ಒಟ್ಟು ವ್ಯಾಪಾರ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 224,
+    "englishWord": "Stock",
+    "kannadaWord": "ಹಂಚಿಕೆ",
+    "explanation": "ಕಂಪನಿಯ ಮಾಲೀಕತ್ವದ ಭಾಗ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 225,
+    "englishWord": "Shareholder",
+    "kannadaWord": "ಹಂಚಿಕೆದಾರ",
+    "explanation": "ಕಂಪನಿಯ ಹಂಚಿಕೆಗಳನ್ನು ಹೊಂದಿರುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 226,
+    "englishWord": "Invoice",
+    "kannadaWord": "ಬಿಲ್",
+    "explanation": "ಮಾರಾಟ ಅಥವಾ ಸೇವೆಯ ಹಣದ ವಿವರ ಪತ್ರ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 227,
+    "englishWord": "Ledger",
+    "kannadaWord": "ಲೆಡ್ಜರ್",
+    "explanation": "ಹಣಕಾಸು ವ್ಯವಹಾರಗಳ ದಾಖಲಾತಿ ಪುಸ್ತಕ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 228,
+    "englishWord": "Credit",
+    "kannadaWord": "ಕ್ರೆಡಿಟ್",
+    "explanation": "ಪಾವತಿಸಬೇಕಾದ ಅಥವಾ ಪಡೆಯಬೇಕಾದ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 229,
+    "englishWord": "Debit",
+    "kannadaWord": "ಡೆಬಿಟ್",
+    "explanation": "ಖಾತೆಯಿಂದ ಕಡಿತಗೊಳ್ಳುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 230,
+    "englishWord": "Insurance",
+    "kannadaWord": "ವಿಮೆ",
+    "explanation": "ಅಪಾಯದಿಂದ ರಕ್ಷಣೆ ನೀಡುವ ವ್ಯವಸ್ಥೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 231,
+    "englishWord": "Fusion",
+    "kannadaWord": "ಸಂಯೋಜನೆ",
+    "explanation": "ಎರಡು ಅಣುಗಳು ಸೇರಿ ಹೊಸ ಅಣು ರೂಪಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 232,
+    "englishWord": "Fission",
+    "kannadaWord": "ವಿಭಜನೆ",
+    "explanation": "ಒಂದು ಅಣು ವಿಭಜನೆಯಾಗುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 233,
+    "englishWord": "Biodiversity",
+    "kannadaWord": "ಜೈವ ವೈವಿಧ್ಯತೆ",
+    "explanation": "ವಿವಿಧ ಜೀವಿಗಳ ವೈವಿಧ್ಯ",
+    "subject": "Science"
+  },
+  {
+    "id": 234,
+    "englishWord": "Theorem",
+    "kannadaWord": "ಸಿದ್ಧಾಂತ",
+    "explanation": "ಸಾಬೀತಾದ ಗಣಿತ ನಿಯಮ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 235,
+    "englishWord": "Logarithm",
+    "kannadaWord": "ಲಾಗರಿಥಮ್",
+    "explanation": "ಘಾತಗಳನ್ನು ಸೂಚಿಸುವ ಗಣಿತ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 236,
+    "englishWord": "Annuity",
+    "kannadaWord": "ವಾರ್ಷಿಕ ಭತ್ಯೆ",
+    "explanation": "ನಿಯಮಿತ ಅವಧಿಯಲ್ಲಿ ದೊರೆಯುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 237,
+    "englishWord": "Bankruptcy",
+    "kannadaWord": "ದಿವಾಳಿತನ",
+    "explanation": "ಸಾಲ ತೀರಿಸಲು ಅಸಮರ್ಥ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 238,
+    "englishWord": "Cylinder",
+    "kannadaWord": "ನಳಿಕೆ",
+    "explanation": "ವೃತ್ತಾಕಾರದ ಮೂರು ಆಯಾಮದ ಆಕಾರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 239,
+    "englishWord": "Photosphere",
+    "kannadaWord": "ಪ್ರಕಾಶಮಂಡಲ",
+    "explanation": "ಸೂರ್ಯದ ಗೋಚರ ಮೇಲ್ಮೈ ಭಾಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 240,
+    "englishWord": "Mortgage",
+    "kannadaWord": "ಗೃಹಸಾಲ",
+    "explanation": "ಆಸ್ತಿಯನ್ನು ಇಟ್ಟು ಪಡೆಯುವ ಸಾಲ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 241,
+    "englishWord": "Optics",
+    "kannadaWord": "ದೃಗ್ವಿಜ್ಞಾನ",
+    "explanation": "ಬೆಳಕಿನ ವರ್ತನೆ ಮತ್ತು ಗುಣಲಕ್ಷಣಗಳ ಅಧ್ಯಯನ",
+    "subject": "Science"
+  },
+  {
+    "id": 242,
+    "englishWord": "Acoustics",
+    "kannadaWord": "ಶಬ್ದವಿಜ್ಞಾನ",
+    "explanation": "ಶಬ್ದ ಮತ್ತು ಧ್ವನಿ ತರಂಗಗಳ ಭೌತಿಕ ಗುಣಗಳ ಅಧ್ಯಯನ",
+    "subject": "Science"
+  },
+  {
+    "id": 243,
+    "englishWord": "Eclipse",
+    "kannadaWord": "ಗ್ರಹಣ",
+    "explanation": "ಒಂದು ಆಕಾಶಕಾಯವು ಮತ್ತೊಂದರ ನೆರಳಿನಲ್ಲಿ ಹಾದುಹೋಗುವಾಗ ಉಂಟಾಗುವ ವಿದ್ಯಮಾನ",
+    "subject": "Science"
+  },
+  {
+    "id": 244,
+    "englishWord": "Galaxy",
+    "kannadaWord": "ನಕ್ಷತ್ರಪುಂಜ",
+    "explanation": "ಗುರುತ್ವಾಕರ್ಷಣೆಯಿಂದ ಬಂಧಿಸಲ್ಪಟ್ಟ ನಕ್ಷತ್ರಗಳು, ಅನಿಲ ಮತ್ತು ಧೂಳಿನ ಬೃಹತ್ ವ್ಯವಸ್ಥೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 245,
+    "englishWord": "Nucleus",
+    "kannadaWord": "ನ್ಯೂಕ್ಲಿಯಸ್",
+    "explanation": "ಪರಮಾಣುವಿನ ಕೇಂದ್ರ ಭಾಗ ಅಥವಾ ಜೀವಕೋಶದ ಪ್ರಧಾನ ನಿಯಂತ್ರಣ ಕೇಂದ್ರ",
+    "subject": "Science"
+  },
+  {
+    "id": 246,
+    "englishWord": "Precipitation",
+    "kannadaWord": "ಮಳೆ/ಹಿಮ",
+    "explanation": "ವಾತಾವರಣದಿಂದ ಭೂಮಿಯ ಮೇಲ್ಮೈಗೆ ಬೀಳುವ ನೀರಿನ ವಿವಿಧ ರೂಪಗಳು",
+    "subject": "Science"
+  },
+  {
+    "id": 247,
+    "englishWord": "Evaporation",
+    "kannadaWord": "ಆವಿಯಾಗುವಿಕೆ",
+    "explanation": "ಶಾಖದ ಪ್ರಭಾವದಿಂದ ದ್ರವವು ಅನಿಲ ಸ್ಥಿತಿಗೆ ಬದಲಾಗುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 248,
+    "englishWord": "Condensation",
+    "kannadaWord": "ಘನೀಕರಣ",
+    "explanation": "ತಂಪಾಗುವಿಕೆಯಿಂದ ಅನಿಲವು ದ್ರವ ಸ್ಥಿತಿಗೆ ಮರಳುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 249,
+    "englishWord": "Alloy",
+    "kannadaWord": "ಮಿಶ್ರಲೋಹ",
+    "explanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಲೋಹಗಳನ್ನು ಕರಗಿಸಿ ಬೆರೆಸಿ ಮಾಡಿದ ಹೊಸ ವಸ್ತು",
+    "subject": "Science"
+  },
+  {
+    "id": 250,
+    "englishWord": "Conductor",
+    "kannadaWord": "ವಾಹಕ",
+    "explanation": "ವಿದ್ಯುತ್ ಅಥವಾ ಶಾಖವನ್ನು ತನ್ನ ಮೂಲಕ ಸುಲಭವಾಗಿ ಹರಿಯಲು ಬಿಡುವ ವಸ್ತು",
+    "subject": "Science"
+  },
+  {
+    "id": 251,
+    "englishWord": "Numerator",
+    "kannadaWord": "ಅಂಶ",
+    "explanation": "ಭಿನ್ನರಾಶಿಯ ಮೇಲ್ಭಾಗದಲ್ಲಿರುವ ಮತ್ತು ಒಟ್ಟು ಭಾಗಗಳಲ್ಲಿ ಎಷ್ಟು ಭಾಗಗಳಿವೆ ಎಂದು ಸೂಚಿಸುವ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 252,
+    "englishWord": "Denominator",
+    "kannadaWord": "ಛೇದ",
+    "explanation": "ಭಿನ್ನರಾಶಿಯ ಕೆಳಭಾಗದಲ್ಲಿರುವ ಮತ್ತು ಒಟ್ಟು ಭಾಗಗಳ ಸಂಖ್ಯೆಯನ್ನು ಸೂಚಿಸುವ ಅಂಕೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 253,
+    "englishWord": "Equilateral",
+    "kannadaWord": "ಸಮಬಾಹು",
+    "explanation": "ಎಲ್ಲಾ ಬಾಹುಗಳು ಒಂದೇ ಸಮನಾದ ಉದ್ದವನ್ನು ಹೊಂದಿರುವ ಜ್ಯಾಮಿತೀಯ ಆಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 254,
+    "englishWord": "Isosceles",
+    "kannadaWord": "ಸಮದ್ವಿಬಾಹು",
+    "explanation": "ಕನಿಷ್ಠ ಎರಡು ಬಾಹುಗಳು ಸಮಾನ ಉದ್ದವನ್ನು ಹೊಂದಿರುವ ತ್ರಿಭುಜ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 255,
+    "englishWord": "Parallel",
+    "kannadaWord": "ಸಮಾನಾಂತರ",
+    "explanation": "ಒಂದೇ ಸಮತಲದಲ್ಲಿದ್ದು, ಯಾವತ್ತೂ ಒಂದನ್ನೊಂದು ಸಂಧಿಸದ ಅಥವಾ ಕತ್ತರಿಸದ ನೇರ ರೇಖೆಗಳು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 256,
+    "englishWord": "Perpendicular",
+    "kannadaWord": "ಲಂಬ",
+    "explanation": "ಒಂದಕ್ಕೊಂದು ಸರಿಯಾಗಿ ೯೦ ಡಿಗ್ರಿ (ಲಂಬಕೋನ) ದಲ್ಲಿ ಛೇದಿಸುವ ರೇಖೆಗಳು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 257,
+    "englishWord": "Coefficient",
+    "kannadaWord": "ಗುಣಕ",
+    "explanation": "ಬೀಜಗಣಿತದ ಪದವೊಂದರಲ್ಲಿ ಚರಾಂಶದೊಂದಿಗೆ ಗುಣಿಸಲ್ಪಡುವ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 258,
+    "englishWord": "Hexagon",
+    "kannadaWord": "ಷಡ್ಭುಜಾಕೃತಿ",
+    "explanation": "ಆರು ಬಾಹುಗಳು ಮತ್ತು ಆರು ಕೋನಗಳನ್ನು ಹೊಂದಿರುವ ಬಹುಭುಜಾಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 259,
+    "englishWord": "Quotient",
+    "kannadaWord": "ಭಾಗಲಬ್ಧ",
+    "explanation": "ಒಂದು ಸಂಖ್ಯೆಯನ್ನು ಮತ್ತೊಂದು ಸಂಖ್ಯೆಯಿಂದ ಭಾಗಿಸಿದಾಗ ಸಿಗುವ ಅಂತಿಮ ಉತ್ತರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 260,
+    "englishWord": "Remainder",
+    "kannadaWord": "ಶೇಷ",
+    "explanation": "ಭಾಗಾಕಾರ ಪ್ರಕ್ರಿಯೆಯ ನಂತರ ಸಂಪೂರ್ಣವಾಗಿ ಭಾಗವಾಗದೆ ಉಳಿಯುವ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 261,
+    "englishWord": "Invoice",
+    "kannadaWord": "ಸರಕುಪಟ್ಟಿ",
+    "explanation": "ಖರೀದಿಸಿದ ವಸ್ತುಗಳು ಮತ್ತು ಅವುಗಳ ಒಟ್ಟು ಬೆಲೆಯ ವಿವರವುಳ್ಳ ವ್ಯಾಪಾರ ರಸೀದಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 262,
+    "englishWord": "Oligopoly",
+    "kannadaWord": "ಅಲ್ಪಜನಸ್ವಾಮ್ಯ",
+    "explanation": "ಬೆರಳೆಣಿಕೆಯಷ್ಟು ದೊಡ್ಡ ಮಾರಾಟಗಾರರು ಇಡೀ ಮಾರುಕಟ್ಟೆಯನ್ನು ನಿಯಂತ್ರಿಸುವ ಆರ್ಥಿಕ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 263,
+    "englishWord": "Premium",
+    "kannadaWord": "ಪ್ರೀಮಿಯಂ",
+    "explanation": "ವಿಮಾ ಪಾಲಿಸಿಯನ್ನು ಸಕ್ರಿಯವಾಗಿಡಲು ನಿಯಮಿತವಾಗಿ ಪಾವತಿಸಬೇಕಾದ ಕಂತಿನ ಮೊತ್ತ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 264,
+    "englishWord": "Portfolio",
+    "kannadaWord": "ಬಂಡವಾಳ ಪಟ್ಟಿ",
+    "explanation": "ಒಬ್ಬ ವ್ಯಕ್ತಿ ಅಥವಾ ಸಂಸ್ಥೆಯು ಹೊಂದಿರುವ ಷೇರುಗಳು ಮತ್ತು ಬಾಂಡ್‌ಗಳಂತಹ ಹೂಡಿಕೆಗಳ ಒಟ್ಟು ಸಂಗ್ರಹ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 265,
+    "englishWord": "Deficit",
+    "kannadaWord": "ಕೊರತೆ",
+    "explanation": "ಒಂದು ನಿರ್ದಿಷ್ಟ ಅವಧಿಯಲ್ಲಿ ಒಟ್ಟು ಆದಾಯಕ್ಕಿಂತ ಒಟ್ಟು ಖರ್ಚು ಹೆಚ್ಚಾದಾಗ ಉಂಟಾಗುವ ಆರ್ಥಿಕ ಅಂತರ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 266,
+    "englishWord": "Surplus",
+    "kannadaWord": "ಮಿಗುತೆ",
+    "explanation": "ಎಲ್ಲಾ ಖರ್ಚುಗಳನ್ನು ಕಳೆದ ನಂತರವೂ ಉಳಿಯುವ ಹೆಚ್ಚುವರಿ ಹಣ ಅಥವಾ ಸಂಪನ್ಮೂಲ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 267,
+    "englishWord": "Appraisal",
+    "kannadaWord": "ಮೌಲ್ಯಮಾಪನ",
+    "explanation": "ಆಸ್ತಿಯ ನಿಖರವಾದ ಮೌಲ್ಯ ಅಥವಾ ಉದ್ಯೋಗಿಯ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಅಂದಾಜು ಮಾಡುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 268,
+    "englishWord": "Barter",
+    "kannadaWord": "ಸಾಟಿ ವ್ಯಾಪಾರ",
+    "explanation": "ಹಣವನ್ನು ಬಳಸದೆ ಕೇವಲ ವಸ್ತುಗಳನ್ನು ವಸ್ತುಗಳಿಗೆ ವಿನಿಮಯ ಮಾಡಿಕೊಳ್ಳುವ ಹಳೆಯ ವ್ಯಾಪಾರ ಪದ್ಧತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 269,
+    "englishWord": "Creditor",
+    "kannadaWord": "ಸಾಲದಾತ",
+    "explanation": "ಬೇರೊಬ್ಬ ವ್ಯಕ್ತಿಗೆ ಅಥವಾ ಸಂಸ್ಥೆಗೆ ಹಣ ಅಥವಾ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಸಾಲವಾಗಿ ನೀಡುವವರು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 270,
+    "englishWord": "Debtor",
+    "kannadaWord": "ಸಾಲಗಾರ",
+    "explanation": "ಹಣ ಅಥವಾ ಸೇವೆಯನ್ನು ಸಾಲವಾಗಿ ಪಡೆದು ಅದನ್ನು ಮರುಪಾವತಿಸಲು ಬದ್ಧನಾಗಿರುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 271,
+    "englishWord": "Authentication",
+    "kannadaWord": "ದೃಢೀಕರಣ",
+    "explanation": "ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ ಬಯೋಮೆಟ್ರಿಕ್ಸ್ ಬಳಸಿ ಬಳಕೆದಾರರ ನಿಜವಾದ ಗುರುತನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 272,
+    "englishWord": "Authorization",
+    "kannadaWord": "ಅನುಮೋದನೆ",
+    "explanation": "ಬಳಕೆದಾರರ ಗುರುತು ದೃಢಪಟ್ಟ ನಂತರ ಅವರಿಗೆ ನಿರ್ದಿಷ್ಟ ಫೈಲ್‌ಗಳು ಅಥವಾ ಸೇವೆಗಳನ್ನು ಪ್ರವೇಶಿಸಲು ನೀಡುವ ಹಕ್ಕು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 273,
+    "englishWord": "Backup",
+    "kannadaWord": "ಬೆಂಬಲ ನಕಲು",
+    "explanation": "ಅನಿರೀಕ್ಷಿತ ತೊಂದರೆಯಿಂದ ಮೂಲ ಡೇಟಾ ಕಳೆದುಹೋದರೆ ಬಳಸಲು ಅದರ ಹೆಚ್ಚುವರಿ ಪ್ರತಿಯನ್ನು ಉಳಿಸಿಡುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 274,
+    "englishWord": "Broadband",
+    "kannadaWord": "ಬ್ರಾಡ್‌ಬ್ಯಾಂಡ್",
+    "explanation": "ಹೆಚ್ಚಿನ ವೇಗದಲ್ಲಿ ಮತ್ತು ಹೆಚ್ಚಿನ ಪ್ರಮಾಣದಲ್ಲಿ ಡೇಟಾವನ್ನು ವರ್ಗಾಯಿಸಬಲ್ಲ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ವ್ಯವಸ್ಥೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 275,
+    "englishWord": "Compression",
+    "kannadaWord": "ಸಂಕೋಚನ",
+    "explanation": "ಶೇಖರಣಾ ಜಾಗವನ್ನು ಉಳಿಸಲು ಅಥವಾ ವೇಗವಾಗಿ ಕಳುಹಿಸಲು ಡಿಜಿಟಲ್ ಫೈಲ್‌ನ ಗಾತ್ರವನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 276,
+    "englishWord": "Cryptography",
+    "kannadaWord": "ಗುಪ್ತಲಿಪಿಶಾಸ್ತ್ರ",
+    "explanation": "ಮಾಹಿತಿಯನ್ನು ಅನಧಿಕೃತ ವ್ಯಕ್ತಿಗಳು ಓದಲಾಗದಂತೆ ರಹಸ್ಯ ಕೋಡ್‌ಗಳಾಗಿ ಪರಿವರ್ತಿಸುವ ಭದ್ರತಾ ತಂತ್ರ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 277,
+    "englishWord": "Glitch",
+    "kannadaWord": "ಅಡಚಣೆ",
+    "explanation": "ಸಾಫ್ಟ್‌ವೇರ್, ಹಾರ್ಡ್‌ವೇರ್ ಅಥವಾ ವೀಡಿಯೊ ಗೇಮ್‌ನಲ್ಲಿ ಅನಿರೀಕ್ಷಿತವಾಗಿ ಕಾಣಿಸಿಕೊಳ್ಳುವ ತಾತ್ಕಾಲಿಕ ತಾಂತ್ರಿಕ ದೋಷ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 278,
+    "englishWord": "Iteration",
+    "kannadaWord": "ಪುನರಾವರ್ತನೆ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್‌ನಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಗುರಿಯನ್ನು ತಲುಪುವವರೆಗೆ ಒಂದೇ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಪದೇ ಪದೇ ಚಲಾಯಿಸುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 279,
+    "englishWord": "Metadata",
+    "kannadaWord": "ಮೆಟಾಡೇಟಾ",
+    "explanation": "ಫೈಲ್‌ನ ಗಾತ್ರ, ರಚಿಸಿದ ದಿನಾಂಕ ಅಥವಾ ಲೇಖಕರಂತಹ ಇತರ ಡೇಟಾದ ಬಗ್ಗೆ ಸಂಕ್ಷಿಪ್ತ ಮಾಹಿತಿಯನ್ನು ಒದಗಿಸುವ ಡೇಟಾ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 280,
+    "englishWord": "Peripheral",
+    "kannadaWord": "ಬಾಹ್ಯ ಸಾಧನ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ನ ಮುಖ್ಯ ಭಾಗದ ಹೊರಗಿದ್ದು, ಅದಕ್ಕೆ ಸಂಪರ್ಕಿಸುವ ಕೀಬೋರ್ಡ್, ಮೌಸ್ ಅಥವಾ ಪ್ರಿಂಟರ್‌ನಂತಹ ಸಾಧನ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 281,
+    "englishWord": "Thermodynamics",
+    "kannadaWord": "ಉಷ್ಣಗತಿಶಾಸ್ತ್ರ",
+    "explanation": "ಉಷ್ಣ ಮತ್ತು ಶಕ್ತಿಯ ನಡುವಿನ ಸಂಬಂಧದ ಅಧ್ಯಯನ",
+    "subject": "Science"
+  },
+  {
+    "id": 282,
+    "englishWord": "Reflection",
+    "kannadaWord": "ಪ್ರತಿಫಲನ",
+    "explanation": "ಬೆಳಕು ಒಂದು ಮೇಲ್ಮೈಗೆ ತಾಗಿ ಹಿಂತಿರುಗುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 283,
+    "englishWord": "Refraction",
+    "kannadaWord": "ವಕ್ರೀಭವನ",
+    "explanation": "ಬೆಳಕು ಒಂದು ಮಾಧ್ಯಮದಿಂದ ಮತ್ತೊಂದಕ್ಕೆ ಹೋಗುವಾಗ ದಿಕ್ಕು ಬದಲಿಸುವುದು",
+    "subject": "Science"
+  },
+  {
+    "id": 284,
+    "englishWord": "Orbit",
+    "kannadaWord": "ಕಕ್ಷೆ",
+    "explanation": "ಗ್ರಹಗಳು ಅಥವಾ ಉಪಗ್ರಹಗಳು ಸಂಚರಿಸುವ ಮಾರ್ಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 285,
+    "englishWord": "Galaxy",
+    "kannadaWord": "ಆಕಾಶಗಂಗೆ",
+    "explanation": "ನಕ್ಷತ್ರಗಳು ಮತ್ತು ಗ್ರಹಗಳ ದೊಡ್ಡ ಸಮೂಹ",
+    "subject": "Science"
+  },
+  {
+    "id": 286,
+    "englishWord": "DNA",
+    "kannadaWord": "ಡಿಎನ್ಎ",
+    "explanation": "ಜೀವಿಗಳ ವಂಶಪಾರಂಪರ್ಯ ಮಾಹಿತಿಯನ್ನು ಹೊಂದಿರುವ ಅಣು",
+    "subject": "Science"
+  },
+  {
+    "id": 287,
+    "englishWord": "Enzyme",
+    "kannadaWord": "ಎನ್ಜೈಮ್",
+    "explanation": "ಜೈವಿಕ ಕ್ರಿಯೆಗಳನ್ನು ವೇಗಗೊಳಿಸುವ ಪ್ರೋಟೀನ್",
+    "subject": "Science"
+  },
+  {
+    "id": 288,
+    "englishWord": "Acid",
+    "kannadaWord": "ಅಮ್ಲ",
+    "explanation": "ಹುಳಿ ಗುಣ ಹೊಂದಿರುವ ರಾಸಾಯನಿಕ ಪದಾರ್ಥ",
+    "subject": "Science"
+  },
+  {
+    "id": 289,
+    "englishWord": "Base",
+    "kannadaWord": "ಕ್ಷಾರ",
+    "explanation": "ಅಮ್ಲವನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುವ ರಾಸಾಯನಿಕ ಪದಾರ್ಥ",
+    "subject": "Science"
+  },
+  {
+    "id": 290,
+    "englishWord": "Neuronetwork",
+    "kannadaWord": "ನರಜಾಲ",
+    "explanation": "ನರಕೋಶಗಳ ಪರಸ್ಪರ ಸಂಪರ್ಕ ವ್ಯವಸ್ಥೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 291,
+    "englishWord": "Calculus",
+    "kannadaWord": "ಕ್ಯಾಲ್ಕುಲಸ್",
+    "explanation": "ಬದಲಾವಣೆ ಮತ್ತು ಚಲನೆಯನ್ನು ಅಧ್ಯಯನ ಮಾಡುವ ಗಣಿತಶಾಖೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 292,
+    "englishWord": "Derivative",
+    "kannadaWord": "ಅವಕಲನ",
+    "explanation": "ಒಂದು ಕಾರ್ಯದ ಬದಲಾವಣೆಯ ಪ್ರಮಾಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 293,
+    "englishWord": "Integration",
+    "kannadaWord": "ಸಮಾಕಲನ",
+    "explanation": "ಸಣ್ಣ ಭಾಗಗಳನ್ನು ಸೇರಿಸಿ ಒಟ್ಟು ಮೌಲ್ಯ ಕಂಡುಹಿಡಿಯುವ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 294,
+    "englishWord": "Sequence",
+    "kannadaWord": "ಕ್ರಮ",
+    "explanation": "ನಿಯಮದ ಪ್ರಕಾರ ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಇರುವ ಸಂಖ್ಯೆಗಳು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 295,
+    "englishWord": "Series",
+    "kannadaWord": "ಶ್ರೇಣಿ",
+    "explanation": "ಕ್ರಮದಲ್ಲಿರುವ ಸಂಖ್ಯೆಗಳ ಮೊತ್ತ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 296,
+    "englishWord": "Permutation",
+    "kannadaWord": "ಕ್ರಮಚಯ",
+    "explanation": "ವಸ್ತುಗಳನ್ನು ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸುವ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 297,
+    "englishWord": "Combination",
+    "kannadaWord": "ಸಂಚಯ",
+    "explanation": "ವಸ್ತುಗಳನ್ನು ಆಯ್ಕೆಮಾಡುವ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 298,
+    "englishWord": "Dimension",
+    "kannadaWord": "ಆಯಾಮ",
+    "explanation": "ಒಂದು ವಸ್ತುವಿನ ಉದ್ದ, ಅಗಲ ಅಥವಾ ಎತ್ತರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 299,
+    "englishWord": "Symmetry Axis",
+    "kannadaWord": "ಸಮಮಿತಿ ಅಕ್ಷ",
+    "explanation": "ಆಕಾರವನ್ನು ಸಮಾನ ಭಾಗಗಳಾಗಿ ವಿಭಜಿಸುವ ರೇಖೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 300,
+    "englishWord": "Coordinate Plane",
+    "kannadaWord": "ನಿರ್ದೇಶಾಂಕ ಸಮತಲ",
+    "explanation": "ಬಿಂದುಗಳ ಸ್ಥಾನವನ್ನು ತೋರಿಸುವ ಸಮತಲ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 301,
+    "englishWord": "Entrepreneur",
+    "kannadaWord": "ಉದ್ಯಮಿ",
+    "explanation": "ಹೊಸ ವ್ಯವಹಾರ ಆರಂಭಿಸುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 302,
+    "englishWord": "Marketing",
+    "kannadaWord": "ಮಾರಾಟ ಪ್ರಚಾರ",
+    "explanation": "ಉತ್ಪನ್ನಗಳನ್ನು ಜನರಿಗೆ ಪರಿಚಯಿಸುವ ಮತ್ತು ಮಾರಾಟ ಮಾಡುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 303,
+    "englishWord": "Consumer",
+    "kannadaWord": "ಗ್ರಾಹಕ",
+    "explanation": "ಉತ್ಪನ್ನ ಅಥವಾ ಸೇವೆ ಬಳಸುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 304,
+    "englishWord": "Demand",
+    "kannadaWord": "ಬೇಡಿಕೆ",
+    "explanation": "ಒಂದು ವಸ್ತುವಿನ ಅಗತ್ಯತೆ ಅಥವಾ ಖರೀದಿಸುವ ಆಸಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 305,
+    "englishWord": "Supply",
+    "kannadaWord": "ಪೂರೈಕೆ",
+    "explanation": "ಮಾರಾಟಕ್ಕೆ ಲಭ್ಯವಿರುವ ವಸ್ತುಗಳ ಪ್ರಮಾಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 306,
+    "englishWord": "Monopoly",
+    "kannadaWord": "ಏಕಾಧಿಕಾರ",
+    "explanation": "ಒಬ್ಬರೇ ಮಾರುಕಟ್ಟೆಯನ್ನು ನಿಯಂತ್ರಿಸುವ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 307,
+    "englishWord": "Dividend Yield",
+    "kannadaWord": "ಲಾಭಾಂಶ ಆದಾಯ",
+    "explanation": "ಹೂಡಿಕೆಯಿಂದ ದೊರೆಯುವ ಲಾಭದ ಪ್ರಮಾಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 308,
+    "englishWord": "Partnership",
+    "kannadaWord": "ಭಾಗीदಾರಿ",
+    "explanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚು ಜನರು ಸೇರಿ ನಡೆಸುವ ವ್ಯವಹಾರ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 309,
+    "englishWord": "Audit Report",
+    "kannadaWord": "ಲೆಕ್ಕಪರಿಶೋಧನಾ ವರದಿ",
+    "explanation": "ಹಣಕಾಸಿನ ಪರಿಶೀಲನೆಯ ಅಧಿಕೃತ ವರದಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 310,
+    "englishWord": "Cash Flow",
+    "kannadaWord": "ನಗದು ಹರಿವು",
+    "explanation": "ಹಣದ ಒಳಹರಿವು ಮತ್ತು ಹೊರಹರಿವು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 311,
+    "englishWord": "Hydrogen",
+    "kannadaWord": "ಹೈಡ್ರೋಜನ್",
+    "explanation": "ಅತ್ಯಂತ ಹಗುರವಾದ ರಾಸಾಯನಿಕ ಮೂಲಧಾತು",
+    "subject": "Science"
+  },
+  {
+    "id": 312,
+    "englishWord": "Oxygen",
+    "kannadaWord": "ಆಮ್ಲಜನಕ",
+    "explanation": "ಉಸಿರಾಟಕ್ಕೆ ಅಗತ್ಯವಾದ ಅನಿಲ",
+    "subject": "Science"
+  },
+  {
+    "id": 313,
+    "englishWord": "Nitrogen",
+    "kannadaWord": "ನೈಟ್ರೋಜನ್",
+    "explanation": "ವಾಯುಮಂಡಲದಲ್ಲಿ ಹೆಚ್ಚಾಗಿ ಕಂಡುಬರುವ ಅನಿಲ",
+    "subject": "Science"
+  },
+  {
+    "id": 314,
+    "englishWord": "Triangle",
+    "kannadaWord": "ತ್ರಿಭುಜ",
+    "explanation": "ಮೂರು ಬದಿಗಳನ್ನು ಹೊಂದಿರುವ ಆಕಾರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 315,
+    "englishWord": "Quadrilateral",
+    "kannadaWord": "ಚತುರ್ಭುಜ",
+    "explanation": "ನಾಲ್ಕು ಬದಿಗಳನ್ನು ಹೊಂದಿರುವ ಆಕಾರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 316,
+    "englishWord": "Equilibrium",
+    "kannadaWord": "ಸಮತೋಲನ",
+    "explanation": "ಶಕ್ತಿಗಳು ಸಮವಾಗಿರುವ ಸ್ಥಿತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 317,
+    "englishWord": "Merchandise",
+    "kannadaWord": "ವಾಣಿಜ್ಯ ವಸ್ತುಗಳು",
+    "explanation": "ಮಾರಾಟಕ್ಕೆ ಇಡಲಾದ ವಸ್ತುಗಳು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 318,
+    "englishWord": "Invoice Number",
+    "kannadaWord": "ಬಿಲ್ ಸಂಖ್ಯೆ",
+    "explanation": "ಪ್ರತಿ ಬಿಲ್ಲಿಗೆ ನೀಡುವ ವಿಶಿಷ್ಟ ಸಂಖ್ಯೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 319,
+    "englishWord": "Radius",
+    "kannadaWord": "ಅರ್ಧವ್ಯಾಸ",
+    "explanation": "ವೃತ್ತದ ಕೇಂದ್ರದಿಂದ ಅಂಚಿನವರೆಗಿನ ಅಂತರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 320,
+    "englishWord": "Diameter",
+    "kannadaWord": "ವ್ಯಾಸ",
+    "explanation": "ವೃತ್ತದ ಕೇಂದ್ರದ ಮೂಲಕ ಹಾದುಹೋಗುವ ಉದ್ದ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 321,
+    "englishWord": "Isomer",
+    "kannadaWord": "ಸಮಾವಯವಿ",
+    "explanation": "ಒಂದೇ ರಾಸಾಯನಿಕ ಸೂತ್ರವನ್ನು ಹೊಂದಿದ್ದು, ವಿಭಿನ್ನ ರಚನೆಗಳನ್ನು ಹೊಂದಿರುವ ಅಣುಗಳು",
+    "subject": "Science"
+  },
+  {
+    "id": 322,
+    "englishWord": "Polymer",
+    "kannadaWord": "ಪಾಲಿಮರ್",
+    "explanation": "ಅನೇಕ ಸಣ್ಣ ಅಣುಗಳು ಸೇರಿ ಉಂಟಾದ ಬೃಹತ್ ಅಣು ಅಥವಾ ರಾಸಾಯನಿಕ ಸಂಯುಕ್ತ",
+    "subject": "Science"
+  },
+  {
+    "id": 323,
+    "englishWord": "Convection",
+    "kannadaWord": "ಸಂವಹನ",
+    "explanation": "ದ್ರವ ಅಥವಾ ಅನಿಲದಲ್ಲಿ ಉಷ್ಣದ ಚಲನೆಯಿಂದ ಶಾಖ ವರ್ಗಾವಣೆಯಾಗುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 324,
+    "englishWord": "Conduction",
+    "kannadaWord": "ವಹನ",
+    "explanation": "ವಸ್ತುಗಳ ಕಣಗಳ ನೇರ ಸಂಪರ್ಕದ ಮೂಲಕ ಶಾಖ ಪ್ರಸಾರವಾಗುವ ವಿಧಾನ",
+    "subject": "Science"
+  },
+  {
+    "id": 325,
+    "englishWord": "Amplitude",
+    "kannadaWord": "ಆಯಾಮ",
+    "explanation": "ಅಲೆಯೊಂದು ತನ್ನ ಮೂಲ ಅಥವಾ ವಿಶ್ರಾಂತ ಸ್ಥಾನದಿಂದ ಚಲಿಸುವ ಗರಿಷ್ಠ ದೂರ",
+    "subject": "Science"
+  },
+  {
+    "id": 326,
+    "englishWord": "Buoyancy",
+    "kannadaWord": "ಪ್ಲವನತೆ",
+    "explanation": "ದ್ರವದಲ್ಲಿರುವ ವಸ್ತುವಿನ ಮೇಲೆ ಮೇಲ್ಮುಖವಾಗಿ ವರ್ತಿಸುವ ತೇಲುವ ಶಕ್ತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 327,
+    "englishWord": "Centrifuge",
+    "kannadaWord": "ಕೇಂದ್ರಾಪಗಾಮಿ ಯಂತ್ರ",
+    "explanation": "ಕಣಗಳನ್ನು ಅವುಗಳ ಸಾಂದ್ರತೆಗೆ ಅನುಗುಣವಾಗಿ ಪ್ರತ್ಯೇಕಿಸಲು ವೇಗವಾಗಿ ತಿರುಗುವ ಸಾಧನ",
+    "subject": "Science"
+  },
+  {
+    "id": 328,
+    "englishWord": "Chromatin",
+    "kannadaWord": "ವರ್ಣಜಾಲ",
+    "explanation": "ಜೀವಕೋಶದ ನ್ಯೂಕ್ಲಿಯಸ್‌ನಲ್ಲಿರುವ ಡಿಎನ್‌ಎ ಮತ್ತು ಪ್ರೋಟೀನ್‌ಗಳ ಸಂಕೀರ್ಣ ಜಾಲ",
+    "subject": "Science"
+  },
+  {
+    "id": 329,
+    "englishWord": "Diffraction",
+    "kannadaWord": "ವಿವರ್ತನೆ",
+    "explanation": "ಬೆಳಕು ಅಥವಾ ಶಬ್ದದ ಅಲೆಗಳು ಅಡೆತಡೆಗಳ ಅಂಚಿನಲ್ಲಿ ಬಾಗಿ ಚಲಿಸುವ ವಿದ್ಯಮಾನ",
+    "subject": "Science"
+  },
+  {
+    "id": 330,
+    "englishWord": "Ecology",
+    "kannadaWord": "ಪರಿಸರ ವಿಜ್ಞಾನ",
+    "explanation": "ಜೀವಿಗಳು ಮತ್ತು ಅವುಗಳ ಭೌತಿಕ ಪರಿಸರದ ನಡುವಿನ ಪರಸ್ಪರ ಸಂಬಂಧಗಳ ಅಧ್ಯಯನ",
+    "subject": "Science"
+  },
+  {
+    "id": 331,
+    "englishWord": "Scalar",
+    "kannadaWord": "ಅದಿಶ",
+    "explanation": "ಕೇವಲ ಪರಿಮಾಣವನ್ನು ಹೊಂದಿದ್ದು, ನಿರ್ದಿಷ್ಟ ದಿಕ್ಕನ್ನು ಹೊಂದಿರದ ಭೌತಿಕ ಪ್ರಮಾಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 332,
+    "englishWord": "Parabola",
+    "kannadaWord": "ಪರವಲಯ",
+    "explanation": "ಶಂಕುವನ್ನು ಸಮತಲವಾಗಿ ಕತ್ತರಿಸಿದಾಗ ಉಂಟಾಗುವ 'ಯು' (U) ಆಕಾರದ ವಕ್ರರೇಖೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 333,
+    "englishWord": "Hyperbola",
+    "kannadaWord": "ಅತಿಪರವಲಯ",
+    "explanation": "ಎರಡು ಪ್ರತ್ಯೇಕ ಕವಲುಗಳನ್ನು ಹೊಂದಿರುವ ತೆರೆದ ಸಮತಲ ವಕ್ರರೇಖೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 334,
+    "englishWord": "Ellipse",
+    "kannadaWord": "ದೀರ್ಘವೃತ್ತ",
+    "explanation": "ವೃತ್ತವನ್ನು ಸ್ವಲ್ಪ ಎಳೆದಂತೆ ಕಾಣುವ ಅಂಡಾಕಾರದ ಜ್ಯಾಮಿತೀಯ ಆಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 335,
+    "englishWord": "Determinant",
+    "kannadaWord": "ನಿರ್ಧಾರಕ",
+    "explanation": "ಚೌಕ ಮಾತೃಕೆಯ (ಮ್ಯಾಟ್ರಿಕ್ಸ್) ಗುಣಲಕ್ಷಣಗಳನ್ನು ವಿವರಿಸುವ ಒಂದು ವಿಶೇಷ ಸಂಖ್ಯಾತ್ಮಕ ಮೌಲ್ಯ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 336,
+    "englishWord": "Asymmetry",
+    "kannadaWord": "ಅಸಮರೂಪತೆ",
+    "explanation": "ವಸ್ತುವೊಂದರ ಎರಡು ಭಾಗಗಳು ಒಂದಕ್ಕೊಂದು ಸಮಾನವಾಗಿರದ ಅಥವಾ ಹೊಂದಿಕೆಯಾಗದ ಸ್ಥಿತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 337,
+    "englishWord": "Centroid",
+    "kannadaWord": "ಗುರುತ್ವ ಕೇಂದ್ರ",
+    "explanation": "ಜ್ಯಾಮಿತೀಯ ಆಕೃತಿಯ ಎಲ್ಲಾ ಬಿಂದುಗಳ ಸರಾಸರಿ ಮಧ್ಯಬಿಂದು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 338,
+    "englishWord": "Chord",
+    "kannadaWord": "ಜ್ಯಾ",
+    "explanation": "ವೃತ್ತದ ಪರಿಧಿಯ ಮೇಲಿನ ಯಾವುದೇ ಎರಡು ಬಿಂದುಗಳನ್ನು ಸೇರಿಸುವ ಸರಳ ರೇಖೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 339,
+    "englishWord": "Sector",
+    "kannadaWord": "ತ್ರಿಜ್ಯಾಂತರ ಖಂಡ",
+    "explanation": "ಎರಡು ತ್ರಿಜ್ಯಗಳು ಮತ್ತು ಕಂಸದಿಂದ ಆವೃತವಾದ ವೃತ್ತದ ಒಂದು ಭಾಗ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 340,
+    "englishWord": "Segment",
+    "kannadaWord": "ವೃತ್ತಖಂಡ",
+    "explanation": "ಜ್ಯಾ ಮತ್ತು ಕಂಸದಿಂದ ಬೇರ್ಪಟ್ಟ ವೃತ್ತದ ಒಂದು ನಿರ್ದಿಷ್ಟ ಭಾಗ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 341,
+    "englishWord": "Amortization",
+    "kannadaWord": "ಭೋಗ್ಯ",
+    "explanation": "ಸಾಲವನ್ನು ನಿಗದಿತ ಅವಧಿಯಲ್ಲಿ ಕಂತುಗಳ ಮೂಲಕ ಕ್ರಮೇಣ ತೀರಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 342,
+    "englishWord": "Beneficiary",
+    "kannadaWord": "ಫಲಾನುಭವಿ",
+    "explanation": "ವಿಮೆ, ಟ್ರಸ್ಟ್ ಅಥವಾ ಒಪ್ಪಂದದಿಂದ ಆರ್ಥಿಕ ಲಾಭ ಅಥವಾ ಆಸ್ತಿಯನ್ನು ಪಡೆಯುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 343,
+    "englishWord": "Consortium",
+    "kannadaWord": "ಒಕ್ಕೂಟ",
+    "explanation": "ಸಾಮಾನ್ಯ ಗುರಿಯನ್ನು ಸಾಧಿಸಲು ಒಗ್ಗೂಡಿದ ಹಲವಾರು ಕಂಪನಿಗಳು ಅಥವಾ ಸಂಸ್ಥೆಗಳ ಗುಂಪು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 344,
+    "englishWord": "Franchise",
+    "kannadaWord": "ಫ್ರಾಂಚೈಸಿ",
+    "explanation": "ಬೇರೊಂದು ಕಂಪನಿಯ ಬ್ರ್ಯಾಂಡ್ ಮತ್ತು ವ್ಯವಸ್ಥೆಯನ್ನು ಬಳಸಿ ವ್ಯಾಪಾರ ಮಾಡಲು ಪಡೆದ ಹಕ್ಕು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 345,
+    "englishWord": "Guarantor",
+    "kannadaWord": "ಜಾಮೀನುದಾರ",
+    "explanation": "ಸಾಲಗಾರನು ಸಾಲ ತೀರಿಸದಿದ್ದರೆ, ಆ ಸಾಲವನ್ನು ತೀರಿಸುವ ಜವಾಬ್ದಾರಿ ಹೊರುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 346,
+    "englishWord": "Indemnity",
+    "kannadaWord": "ನಷ್ಟಪರಿಹಾರ",
+    "explanation": "ಸಂಭವನೀಯ ಹಾನಿ ಅಥವಾ ನಷ್ಟದ ವಿರುದ್ಧ ಆರ್ಥಿಕ ರಕ್ಷಣೆ ನೀಡುವ ಭರವಸೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 347,
+    "englishWord": "Remittance",
+    "kannadaWord": "ಹಣ ರವಾನೆ",
+    "explanation": "ದೂರದ ಸ್ಥಳಕ್ಕೆ, ವಿಶೇಷವಾಗಿ ಬೇರೊಂದು ದೇಶಕ್ಕೆ ಕಳುಹಿಸುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 348,
+    "englishWord": "Solvency",
+    "kannadaWord": "ದ್ರಾವಕತೆ",
+    "explanation": "ಕಂಪನಿಯು ತನ್ನ ಎಲ್ಲಾ ದೀರ್ಘಕಾಲೀನ ಸಾಲಗಳನ್ನು ತೀರಿಸುವ ಆರ್ಥಿಕ ಸಾಮರ್ಥ್ಯ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 349,
+    "englishWord": "Syndicate",
+    "kannadaWord": "ಸಿಂಡಿಕೇಟ್",
+    "explanation": "ದೊಡ್ಡ ಆರ್ಥಿಕ ವ್ಯವಹಾರವನ್ನು ಒಟ್ಟಾಗಿ ನಿರ್ವಹಿಸಲು ರಚನೆಯಾದ ಸಂಸ್ಥೆಗಳ ಗುಂಪು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 350,
+    "englishWord": "Yield",
+    "kannadaWord": "ಪ್ರತಿಫಲ",
+    "explanation": "ಹೂಡಿಕೆಯ ಮೇಲೆ ನಿರ್ದಿಷ್ಟ ಅವಧಿಯಲ್ಲಿ ಉತ್ಪತ್ತಿಯಾಗುವ ಆದಾಯ ಅಥವಾ ಲಾಭ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 351,
+    "englishWord": "Kernel",
+    "kannadaWord": "ಕರ್ನಲ್",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಂನ ಮುಖ್ಯ ಭಾಗ, ಇದು ಹಾರ್ಡ್‌ವೇರ್ ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್ ನಡುವೆ ಸೇತುವೆಯಾಗಿದೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 352,
+    "englishWord": "Proxy",
+    "kannadaWord": "ಪ್ರಾಕ್ಸಿ",
+    "explanation": "ಬಳಕೆದಾರರ ಪರವಾಗಿ ಇಂಟರ್ನೆಟ್ ವಿನಂತಿಗಳನ್ನು ನಿರ್ವಹಿಸುವ ಮಧ್ಯವರ್ತಿ ಸರ್ವರ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 353,
+    "englishWord": "Scalability",
+    "kannadaWord": "ವಿಸ್ತರಣಾ ಸಾಮರ್ಥ್ಯ",
+    "explanation": "ಹೆಚ್ಚುತ್ತಿರುವ ಕೆಲಸದ ಹೊರೆಯನ್ನು ನಿಭಾಯಿಸಲು ವ್ಯವಸ್ಥೆಯೊಂದರ ಸಾಮರ್ಥ್ಯ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 354,
+    "englishWord": "Virtual Reality",
+    "kannadaWord": "ವಾಸ್ತವಿಕ ಭ್ರಮೆ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ತಂತ್ರಜ್ಞಾನ ಬಳಸಿ ರಚಿಸಲಾದ 3ಡಿ ಅನುಭವ ನೀಡುವ ಕೃತಕ ಜಗತ್ತು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 355,
+    "englishWord": "Augmented Reality",
+    "kannadaWord": "ವರ್ಧಿತ ವಾಸ್ತವ್ಯ",
+    "explanation": "ನೈಜ ಪ್ರಪಂಚದ ಪರಿಸರದ ಮೇಲೆ ಡಿಜಿಟಲ್ ಮಾಹಿತಿಯನ್ನು ಸೇರಿಸುವ ತಂತ್ರಜ್ಞಾನ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 356,
+    "englishWord": "Cyberbullying",
+    "kannadaWord": "ಸೈಬರ್ ಬೆದರಿಕೆ",
+    "explanation": "ಇಂಟರ್ನೆಟ್ ಅಥವಾ ಮೊಬೈಲ್ ಫೋನ್‌ಗಳನ್ನು ಬಳಸಿ ಇತರರಿಗೆ ಕಿರುಕುಳ ಅಥವಾ ಬೆದರಿಕೆ ಹಾಕುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 357,
+    "englishWord": "Decryption",
+    "kannadaWord": "ಗೂಢಲಿಪಿ ಬಿಡಿಸುವಿಕೆ",
+    "explanation": "ರಹಸ್ಯ ಸಂಕೇತದಲ್ಲಿರುವ ಡೇಟಾವನ್ನು ಓದಬಹುದಾದ ಮೂಲ ರೂಪಕ್ಕೆ ಹಿಂದಿರುಗಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 358,
+    "englishWord": "Ethernet",
+    "kannadaWord": "ಇಥರ್ನೆಟ್",
+    "explanation": "ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್‌ಗಳಲ್ಲಿ (LAN) ಸಾಧನಗಳನ್ನು ಸಂಪರ್ಕಿಸಲು ಬಳಸುವ ತಂತ್ರಜ್ಞಾನ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 359,
+    "englishWord": "Firmware",
+    "kannadaWord": "ಫರ್ಮ್‌ವೇರ್",
+    "explanation": "ಹಾರ್ಡ್‌ವೇರ್ ಸಾಧನದೊಳಗೆ ಶಾಶ್ವತವಾಗಿ ಸೇರಿಸಲಾದ ವಿಶೇಷ ಸಾಫ್ಟ್‌ವೇರ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 360,
+    "englishWord": "Heuristics",
+    "kannadaWord": "ಅನುಭವಜನ್ಯ ವಿಧಾನ",
+    "explanation": "ಸಮಸ್ಯೆಗಳನ್ನು ತ್ವರಿತವಾಗಿ ಪರಿಹರಿಸಲು ಬಳಸುವ ಪ್ರಾಯೋಗಿಕ ಅಥವಾ ಅನುಭವ ಆಧಾರಿತ ನಿಯಮಗಳು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 361,
+    "englishWord": "Momentum",
+    "kannadaWord": "ಸಂವೇಗ",
+    "explanation": "ಚಲಿಸುತ್ತಿರುವ ವಸ್ತುವಿನ ದ್ರವ್ಯರಾಶಿ ಮತ್ತು ವೇಗದ ಗುಣಲಬ್ಧ",
+    "subject": "Science"
+  },
+  {
+    "id": 362,
+    "englishWord": "Torque",
+    "kannadaWord": "ತಿರುಗುಬಲ",
+    "explanation": "ವಸ್ತುವನ್ನು ತಿರುಗಿಸುವ ಅಥವಾ ತಿರುಚುವ ಬಲದ ಅಳತೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 363,
+    "englishWord": "Catalyst",
+    "kannadaWord": "ವೇಗವರ್ಧಕ",
+    "explanation": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯಲ್ಲಿ ತಾನು ಬದಲಾಗದೆ ಕ್ರಿಯೆಯ ವೇಗವನ್ನು ಹೆಚ್ಚಿಸುವ ವಸ್ತು",
+    "subject": "Science"
+  },
+  {
+    "id": 364,
+    "englishWord": "Oxidation",
+    "kannadaWord": "ಉತ್ಕರ್ಷಣ",
+    "explanation": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯಲ್ಲಿ ವಸ್ತುವೊಂದು ಆಮ್ಲಜನಕವನ್ನು ಪಡೆದುಕೊಳ್ಳುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 365,
+    "englishWord": "Reduction",
+    "kannadaWord": "ಅಪಕರ್ಷಣ",
+    "explanation": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯಲ್ಲಿ ವಸ್ತುವೊಂದು ಆಮ್ಲಜನಕವನ್ನು ಕಳೆದುಕೊಳ್ಳುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 366,
+    "englishWord": "Anatomy",
+    "kannadaWord": "ಅಂಗರಚನಾಶಾಸ್ತ್ರ",
+    "explanation": "ಜೀವಿಗಳ ಆಂತರಿಕ ಮತ್ತು ಬಾಹ್ಯ ದೈಹಿಕ ರಚನೆಯ ಅಧ್ಯಯನ",
+    "subject": "Science"
+  },
+  {
+    "id": 367,
+    "englishWord": "Botany",
+    "kannadaWord": "ಸಸ್ಯಶಾಸ್ತ್ರ",
+    "explanation": "ಸಸ್ಯಗಳ ರಚನೆ, ಗುಣಲಕ್ಷಣಗಳು ಮತ್ತು ಜೀವರಾಸಾಯನಿಕ ಪ್ರಕ್ರಿಯೆಗಳ ಅಧ್ಯಯನ",
+    "subject": "Science"
+  },
+  {
+    "id": 368,
+    "englishWord": "Zoology",
+    "kannadaWord": "ಪ್ರಾಣಿಶಾಸ್ತ್ರ",
+    "explanation": "ಪ್ರಾಣಿಗಳ ನಡವಳಿಕೆ, ರಚನೆ ಮತ್ತು ಅವುಗಳ ವಿಕಾಸದ ಅಧ್ಯಯನ",
+    "subject": "Science"
+  },
+  {
+    "id": 369,
+    "englishWord": "Friction",
+    "kannadaWord": "ಘರ್ಷಣೆ",
+    "explanation": "ಎರಡು ವಸ್ತುಗಳು ಒಂದಕ್ಕೊಂದು ಉಜ್ಜಿದಾಗ ಅವುಗಳ ಚಲನೆಯನ್ನು ವಿರೋಧಿಸುವ ಬಲ",
+    "subject": "Science"
+  },
+  {
+    "id": 370,
+    "englishWord": "Gravity",
+    "kannadaWord": "ಗುರುತ್ವಾಕರ್ಷಣೆ",
+    "explanation": "ವಿಶ್ವದಲ್ಲಿನ ಯಾವುದೇ ಎರಡು ದ್ರವ್ಯರಾಶಿಗಳ ನಡುವೆ ಇರುವ ಆಕರ್ಷಣಾ ಬಲ",
+    "subject": "Science"
+  },
+  {
+    "id": 371,
+    "englishWord": "Axiom",
+    "kannadaWord": "ಸ್ವಯಂಸಿದ್ಧ",
+    "explanation": "ಯಾವುದೇ ಪುರಾವೆಯಿಲ್ಲದೆ ಸತ್ಯವೆಂದು ಒಪ್ಪಿಕೊಳ್ಳಲಾದ ಗಣಿತದ ಮೂಲಭೂತ ಹೇಳಿಕೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 372,
+    "englishWord": "Theorem",
+    "kannadaWord": "ಪ್ರಮೇಯ",
+    "explanation": "ತರ್ಕ ಮತ್ತು ಸ್ವಯಂಸಿದ್ಧಗಳ ಆಧಾರದ ಮೇಲೆ ಸಾಬೀತುಪಡಿಸಬಹುದಾದ ಹೇಳಿಕೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 373,
+    "englishWord": "Postulate",
+    "kannadaWord": "ಆಧಾರದತ್ತ",
+    "explanation": "ಪ್ರಮೇಯವನ್ನು ಸಾಬೀತುಪಡಿಸಲು ಆಧಾರವಾಗಿ ತೆಗೆದುಕೊಳ್ಳುವ ಹೇಳಿಕೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 374,
+    "englishWord": "Corollary",
+    "kannadaWord": "ಉಪಪ್ರಮೇಯ",
+    "explanation": "ಈಗಾಗಲೇ ಸಾಬೀತಾದ ಪ್ರಮೇಯದಿಂದ ಸುಲಭವಾಗಿ ಊಹಿಸಬಹುದಾದ ಮತ್ತೊಂದು ಹೇಳಿಕೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 375,
+    "englishWord": "Infinity",
+    "kannadaWord": "ಅನಂತ",
+    "explanation": "ಯಾವುದೇ ಮಿತಿಯಿಲ್ಲದ ಅಥವಾ ಕೊನೆಯಿಲ್ಲದ ಮೌಲ್ಯವನ್ನು ಸೂಚಿಸುವ ಪರಿಕಲ್ಪನೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 376,
+    "englishWord": "Matrix",
+    "kannadaWord": "ಮಾತೃಕೆ",
+    "explanation": "ಸಂಖ್ಯೆಗಳು ಅಥವಾ ಚಿಹ್ನೆಗಳನ್ನು ಅಡ್ಡಸಾಲು ಮತ್ತು ಕಂಬಸಾಲುಗಳಲ್ಲಿ ಆಯತಾಕಾರವಾಗಿ ಜೋಡಿಸಿದ ರಚನೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 377,
+    "englishWord": "Probability",
+    "kannadaWord": "ಸಂಭವನೀಯತೆ",
+    "explanation": "ಘಟನೆಯೊಂದು ನಡೆಯುವ ಸಾಧ್ಯತೆಯನ್ನು ಅಳೆಯುವ ಗಣಿತದ ಶಾಖೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 378,
+    "englishWord": "Statistics",
+    "kannadaWord": "ಸಂಖ್ಯಾಶಾಸ್ತ್ರ",
+    "explanation": "ದತ್ತಾಂಶಗಳನ್ನು ಸಂಗ್ರಹಿಸುವ, ವಿಶ್ಲೇಷಿಸುವ ಮತ್ತು ಅರ್ಥೈಸುವ ವಿಜ್ಞಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 379,
+    "englishWord": "Integer",
+    "kannadaWord": "ಪೂರ್ಣಾಂಕ",
+    "explanation": "ಧನಾತ್ಮಕ, ಋಣಾತ್ಮಕ ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಸೊನ್ನೆಯನ್ನು ಒಳಗೊಂಡ ಭಿನ್ನರಾಶಿಯಲ್ಲದ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 380,
+    "englishWord": "Equation",
+    "kannadaWord": "ಸಮೀಕರಣ",
+    "explanation": "ಎರಡು ಗಣಿತದ ಅಭಿವ್ಯಕ್ತಿಗಳು ಸಮಾನವಾಗಿವೆ ಎಂದು ತೋರಿಸುವ ಹೇಳಿಕೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 381,
+    "englishWord": "Monopoly",
+    "kannadaWord": "ಏಕಸ್ವಾಮ್ಯ",
+    "explanation": "ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಒಂದು ವಸ್ತು ಅಥವಾ ಸೇವೆಗೆ ಕೇವಲ ಒಬ್ಬನೇ ಮಾರಾಟಗಾರನಿರುವ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 382,
+    "englishWord": "Dividend",
+    "kannadaWord": "ಲಾಭಾಂಶ",
+    "explanation": "ಕಂಪನಿಯು ತನ್ನ ಲಾಭದಲ್ಲಿ ಷೇರುದಾರರಿಗೆ ಹಂಚುವ ಹಣದ ಪಾಲು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 383,
+    "englishWord": "Equity",
+    "kannadaWord": "ಷೇರು ಬಂಡವಾಳ",
+    "explanation": "ಕಂಪನಿಯ ಒಟ್ಟು ಆಸ್ತಿಯಿಂದ ಒಟ್ಟು ಸಾಲವನ್ನು ಕಳೆದಾಗ ಉಳಿಯುವ ಮಾಲೀಕರ ಮೌಲ್ಯ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 384,
+    "englishWord": "Liability",
+    "kannadaWord": "ಹೊಣೆಗಾರಿಕೆ",
+    "explanation": "ವ್ಯಕ್ತಿ ಅಥವಾ ಸಂಸ್ಥೆಯು ಭವಿಷ್ಯದಲ್ಲಿ ತೀರಿಸಬೇಕಾದ ಕಾನೂನುಬದ್ಧ ಸಾಲಗಳು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 385,
+    "englishWord": "Asset",
+    "kannadaWord": "ಆಸ್ತಿ",
+    "explanation": "ಆರ್ಥಿಕ ಮೌಲ್ಯವನ್ನು ಹೊಂದಿರುವ ಮತ್ತು ಭವಿಷ್ಯದಲ್ಲಿ ಲಾಭ ತರುವ ಯಾವುದೇ ವಸ್ತು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 386,
+    "englishWord": "Audit",
+    "kannadaWord": "ಲೆಕ್ಕಪರಿಶೋಧನೆ",
+    "explanation": "ಸಂಸ್ಥೆಯ ಆರ್ಥಿಕ ದಾಖಲೆಗಳ ನಿಖರತೆಯನ್ನು ಸ್ವತಂತ್ರವಾಗಿ ಪರಿಶೀಲಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 387,
+    "englishWord": "Revenue",
+    "kannadaWord": "ಆದಾಯ",
+    "explanation": "ವ್ಯಾಪಾರ ಅಥವಾ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುವುದರಿಂದ ಕಂಪನಿಯು ಗಳಿಸುವ ಒಟ್ಟು ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 388,
+    "englishWord": "Tariff",
+    "kannadaWord": "ಸುಂಕ",
+    "explanation": "ಆಮದು ಅಥವಾ ರಫ್ತು ಮಾಡುವ ಸರಕುಗಳ ಮೇಲೆ ಸರ್ಕಾರ ವಿಧಿಸುವ ತೆರಿಗೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 389,
+    "englishWord": "Voucher",
+    "kannadaWord": "ರಸೀದಿ",
+    "explanation": "ಆರ್ಥಿಕ ವಹಿವಾಟು ನಡೆದಿದೆ ಎಂಬುದಕ್ಕೆ ಸಾಕ್ಷಿಯಾಗಿ ಬಳಸುವ ಲಿಖಿತ ದಾಖಲೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 390,
+    "englishWord": "Warranty",
+    "kannadaWord": "ಖಾತರಿ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಅವಧಿಯೊಳಗೆ ವಸ್ತು ಹಾಳಾದರೆ ಅದನ್ನು ಸರಿಪಡಿಸುವ ಅಥವಾ ಬದಲಿಸುವ ಭರವಸೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 391,
+    "englishWord": "Bandwidth",
+    "kannadaWord": "ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಸಮಯದಲ್ಲಿ ನೆಟ್‌ವರ್ಕ್ ಮೂಲಕ ರವಾನಿಸಬಹುದಾದ ಗರಿಷ್ಠ ಡೇಟಾದ ಪ್ರಮಾಣ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 392,
+    "englishWord": "Database",
+    "kannadaWord": "ದತ್ತಸಂಚಯ",
+    "explanation": "ಸುಲಭವಾಗಿ ಪ್ರವೇಶಿಸಲು ಮತ್ತು ನಿರ್ವಹಿಸಲು ಸಾಧ್ಯವಾಗುವಂತೆ ಸಂಘಟಿಸಲಾದ ಡೇಟಾದ ಸಂಗ್ರಹ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 393,
+    "englishWord": "Query",
+    "kannadaWord": "ಕ್ಯೂರಿ",
+    "explanation": "ಡೇಟಾಬೇಸ್‌ನಿಂದ ನಿರ್ದಿಷ್ಟ ಮಾಹಿತಿಯನ್ನು ಹುಡುಕಲು ಮತ್ತು ಪಡೆಯಲು ಕೇಳುವ ಪ್ರಶ್ನೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 394,
+    "englishWord": "Server",
+    "kannadaWord": "ಸರ್ವರ್",
+    "explanation": "ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿರುವ ಇತರ ಕಂಪ್ಯೂಟರ್‌ಗಳಿಗೆ ಡೇಟಾ ಮತ್ತು ಸೇವೆಗಳನ್ನು ಒದಗಿಸುವ ಶಕ್ತಿಶಾಲಿ ಕಂಪ್ಯೂಟರ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 395,
+    "englishWord": "Hyperlink",
+    "kannadaWord": "ಹೈಪರ್ಲಿಂಕ್",
+    "explanation": "ಒಂದು ವೆಬ್‌ಪುಟದಿಂದ ಮತ್ತೊಂದು ವೆಬ್‌ಪುಟಕ್ಕೆ ಬಳಕೆದಾರರನ್ನು ಕರೆದೊಯ್ಯುವ ಡಿಜಿಟಲ್ ಕೊಂಡಿ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 396,
+    "englishWord": "Ransomware",
+    "kannadaWord": "ಸುಲಿಗೆ ತಂತ್ರಾಂಶ",
+    "explanation": "ಬಳಕೆದಾರರ ಫೈಲ್‌ಗಳನ್ನು ಲಾಕ್ ಮಾಡಿ, ಅದನ್ನು ಬಿಡುಗಡೆ ಮಾಡಲು ಹಣಕ್ಕೆ ಬೇಡಿಕೆಯಿಡುವ ಮಾಲ್‌ವೇರ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 397,
+    "englishWord": "Trojan",
+    "kannadaWord": "ಟ್ರೋಜನ್",
+    "explanation": "ಉಪಯುಕ್ತ ಸಾಫ್ಟ್‌ವೇರ್‌ನಂತೆ ಕಾಣಿಸಿಕೊಂಡು ಕಂಪ್ಯೂಟರ್‌ಗೆ ಹಾನಿ ಮಾಡುವ ದುರುದ್ದೇಶಪೂರಿತ ಪ್ರೋಗ್ರಾಂ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 398,
+    "englishWord": "Hardware",
+    "kannadaWord": "ಯಂತ್ರಾಂಶ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆಯನ್ನು ರೂಪಿಸುವ, ಕಣ್ಣಿಗೆ ಕಾಣುವ ಮತ್ತು ಮುಟ್ಟಬಹುದಾದ ಭೌತಿಕ ಭಾಗಗಳು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 399,
+    "englishWord": "Software",
+    "kannadaWord": "ತಂತ್ರಾಂಶ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ನಿರ್ದಿಷ್ಟ ಕೆಲಸಗಳನ್ನು ಮಾಡಲು ಸೂಚನೆ ನೀಡುವ ಪ್ರೋಗ್ರಾಂಗಳ ಗುಂಪು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 400,
+    "englishWord": "Motherboard",
+    "kannadaWord": "ಪ್ರಧಾನ ಫಲಕ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ನ ಎಲ್ಲಾ ಪ್ರಮುಖ ಭಾಗಗಳನ್ನು ಪರಸ್ಪರ ಸಂಪರ್ಕಿಸುವ ಮುಖ್ಯ ಸರ್ಕ್ಯೂಟ್ ಬೋರ್ಡ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 401,
+    "englishWord": "Chromosome",
+    "kannadaWord": "ಕ್ರೋಮೋಸೋಮ್",
+    "explanation": "ವಂಶಪಾರಂಪರ್ಯ ಮಾಹಿತಿಯನ್ನು ಹೊತ್ತಿರುವ ಕೋಶದ ಭಾಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 402,
+    "englishWord": "Gravity Force",
+    "kannadaWord": "ಗುರುತ್ವ ಬಲ",
+    "explanation": "ವಸ್ತುಗಳನ್ನು ಪರಸ್ಪರ ಆಕರ್ಷಿಸುವ ಶಕ್ತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 403,
+    "englishWord": "Conductor",
+    "kannadaWord": "ವಾಹಕ",
+    "explanation": "ವಿದ್ಯುತ್ ಅಥವಾ ಉಷ್ಣವನ್ನು ಸಾಗಿಸುವ ಪದಾರ್ಥ",
+    "subject": "Science"
+  },
+  {
+    "id": 404,
+    "englishWord": "Insulator",
+    "kannadaWord": "ನಿರ್ವಾಹಕ",
+    "explanation": "ವಿದ್ಯುತ್ ಹರಿವನ್ನು ತಡೆಯುವ ಪದಾರ್ಥ",
+    "subject": "Science"
+  },
+  {
+    "id": 405,
+    "englishWord": "Solar Energy",
+    "kannadaWord": "ಸೌರಶಕ್ತಿ",
+    "explanation": "ಸೂರ್ಯನಿಂದ ದೊರೆಯುವ ಶಕ್ತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 406,
+    "englishWord": "Wind Energy",
+    "kannadaWord": "ಗಾಳಿಶಕ್ತಿ",
+    "explanation": "ಗಾಳಿಯಿಂದ ಉತ್ಪತ್ತಿಯಾಗುವ ಶಕ್ತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 407,
+    "englishWord": "Fossil Fuel",
+    "kannadaWord": "ಜೈವ ಇಂಧನ",
+    "explanation": "ಹಳೆಯ ಜೀವಿಗಳ ಅವಶೇಷಗಳಿಂದ ಉಂಟಾದ ಇಂಧನ",
+    "subject": "Science"
+  },
+  {
+    "id": 408,
+    "englishWord": "Metabolism",
+    "kannadaWord": "ಚಯಾಪಚಯ",
+    "explanation": "ದೇಹದಲ್ಲಿ ನಡೆಯುವ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಗಳ ಸಮೂಹ",
+    "subject": "Science"
+  },
+  {
+    "id": 409,
+    "englishWord": "Tissue",
+    "kannadaWord": "ಉತಕ",
+    "explanation": "ಒಂದೇ ರೀತಿಯ ಕೋಶಗಳ ಸಮೂಹ",
+    "subject": "Science"
+  },
+  {
+    "id": 410,
+    "englishWord": "Organism",
+    "kannadaWord": "ಜೀವಿ",
+    "explanation": "ಸ್ವತಂತ್ರವಾಗಿ ಜೀವಿಸುವ ಸಜೀವ ವಸ್ತು",
+    "subject": "Science"
+  },
+  {
+    "id": 411,
+    "englishWord": "Parallel Lines",
+    "kannadaWord": "ಸಮಾನಾಂತರ ರೇಖೆಗಳು",
+    "explanation": "ಒಂದೇ ದೂರದಲ್ಲಿರುವ ಮತ್ತು ಎಂದಿಗೂ ಸೇರುವುದಿಲ್ಲದ ರೇಖೆಗಳು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 412,
+    "englishWord": "Linear Equation",
+    "kannadaWord": "ರೇಖೀಯ ಸಮೀಕರಣ",
+    "explanation": "ನೇರ ರೇಖೆಯನ್ನು ಸೂಚಿಸುವ ಸಮೀಕರಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 413,
+    "englishWord": "Arithmetic",
+    "kannadaWord": "ಅಂಕಗಣಿತ",
+    "explanation": "ಸಂಖ್ಯೆಗಳ ಲೆಕ್ಕಾಚಾರ ಅಧ್ಯಯನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 414,
+    "englishWord": "Geometric Progression",
+    "kannadaWord": "ಗುಣೋತ್ತರ ಶ್ರೇಣಿ",
+    "explanation": "ಪ್ರತಿ ಪದವು ಹಿಂದಿನ ಪದದ ಗುಣಾಕಾರವಾಗಿರುವ ಶ್ರೇಣಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 415,
+    "englishWord": "Arithmetic Progression",
+    "kannadaWord": "ಸಮಾನಂತರ ಶ್ರೇಣಿ",
+    "explanation": "ಪ್ರತಿ ಪದದ ನಡುವೆ ಸಮಾನ ವ್ಯತ್ಯಾಸ ಇರುವ ಶ್ರೇಣಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 416,
+    "englishWord": "Slope",
+    "kannadaWord": "ಓರತೆ",
+    "explanation": "ರೇಖೆಯ ಏರಿಳಿತದ ಪ್ರಮಾಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 417,
+    "englishWord": "Angle",
+    "kannadaWord": "ಕೋನ",
+    "explanation": "ಎರಡು ರೇಖೆಗಳು ಸೇರುವ ಸ್ಥಳದಲ್ಲಿ ಉಂಟಾಗುವ ತಿರುಗು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 418,
+    "englishWord": "Circle",
+    "kannadaWord": "ವೃತ್ತ",
+    "explanation": "ಕೇಂದ್ರದಿಂದ ಸಮಾನ ದೂರದಲ್ಲಿರುವ ಬಿಂದುಗಳ ಆಕಾರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 419,
+    "englishWord": "Cube",
+    "kannadaWord": "ಘನ",
+    "explanation": "ಆರು ಸಮ ಚತುರಸ್ರ ಮುಖಗಳನ್ನು ಹೊಂದಿರುವ ಆಕಾರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 420,
+    "englishWord": "Sphere",
+    "kannadaWord": "ಗೋಳ",
+    "explanation": "ಎಲ್ಲಾ ಬಿಂದುಗಳು ಕೇಂದ್ರದಿಂದ ಸಮಾನ ದೂರದಲ್ಲಿರುವ ಆಕಾರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 421,
+    "englishWord": "Retail",
+    "kannadaWord": "ಚಿಲ್ಲರೆ ವ್ಯಾಪಾರ",
+    "explanation": "ಗ್ರಾಹಕರಿಗೆ ನೇರವಾಗಿ ವಸ್ತುಗಳನ್ನು ಮಾರಾಟ ಮಾಡುವ ವ್ಯವಹಾರ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 422,
+    "englishWord": "Wholesale",
+    "kannadaWord": "ಸಗಟು ವ್ಯಾಪಾರ",
+    "explanation": "ಹೆಚ್ಚಿನ ಪ್ರಮಾಣದಲ್ಲಿ ವಸ್ತುಗಳನ್ನು ಮಾರಾಟ ಮಾಡುವ ವ್ಯಾಪಾರ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 423,
+    "englishWord": "Import",
+    "kannadaWord": "ಆಮದು",
+    "explanation": "ವಿದೇಶದಿಂದ ವಸ್ತುಗಳನ್ನು ತರಿಸುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 424,
+    "englishWord": "Export",
+    "kannadaWord": "ರಫ್ತು",
+    "explanation": "ವಸ್ತುಗಳನ್ನು ವಿದೇಶಕ್ಕೆ ಕಳುಹಿಸುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 425,
+    "englishWord": "Trademark",
+    "kannadaWord": "ವ್ಯಾಪಾರ ಚಿಹ್ನೆ",
+    "explanation": "ಒಂದು ಕಂಪನಿಯನ್ನು ಗುರುತಿಸುವ ಅಧಿಕೃತ ಚಿಹ್ನೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 426,
+    "englishWord": "Brand",
+    "kannadaWord": "ಬ್ರಾಂಡ್",
+    "explanation": "ಉತ್ಪನ್ನ ಅಥವಾ ಕಂಪನಿಯ ಗುರುತು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 427,
+    "englishWord": "Entrepreneurship",
+    "kannadaWord": "ಉದ್ಯಮಶೀಲತೆ",
+    "explanation": "ಹೊಸ ವ್ಯವಹಾರ ಆರಂಭಿಸುವ ಮತ್ತು ನಿರ್ವಹಿಸುವ ಕೌಶಲ್ಯ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 428,
+    "englishWord": "E-Commerce",
+    "kannadaWord": "ಇ-ವಾಣಿಜ್ಯ",
+    "explanation": "ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ನಡೆಯುವ ವ್ಯಾಪಾರ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 429,
+    "englishWord": "Budget Deficit",
+    "kannadaWord": "ಬಜೆಟ್ ಕೊರತೆ",
+    "explanation": "ವೆಚ್ಚ ಆದಾಯಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿರುವ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 430,
+    "englishWord": "GDP",
+    "kannadaWord": "ಒಟ್ಟು ದೇಶೀಯ ಉತ್ಪನ್ನ",
+    "explanation": "ಒಂದು ದೇಶದಲ್ಲಿ ಉತ್ಪಾದನೆಯಾದ ಒಟ್ಟು ಮೌಲ್ಯ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 431,
+    "englishWord": "Photosensitive",
+    "kannadaWord": "ಬೆಳಕಿಗೆ ಸಂವೇದನಾಶೀಲ",
+    "explanation": "ಬೆಳಕಿಗೆ ಪ್ರತಿಕ್ರಿಯಿಸುವ ಗುಣ",
+    "subject": "Science"
+  },
+  {
+    "id": 432,
+    "englishWord": "Atmosphere",
+    "kannadaWord": "ವಾಯುಮಂಡಲ",
+    "explanation": "ಭೂಮಿಯನ್ನು ಸುತ್ತುವರಿದ ಗಾಳಿಯ ಪದರ",
+    "subject": "Science"
+  },
+  {
+    "id": 433,
+    "englishWord": "Bacteria",
+    "kannadaWord": "ಬ್ಯಾಕ್ಟೀರಿಯಾ",
+    "explanation": "ಅತಿ ಸಣ್ಣ ಏಕಕೋಶ ಜೀವಿಗಳು",
+    "subject": "Science"
+  },
+  {
+    "id": 434,
+    "englishWord": "Virus",
+    "kannadaWord": "ವೈರಸ್",
+    "explanation": "ರೋಗಗಳನ್ನು ಉಂಟುಮಾಡುವ ಸೂಕ್ಷ್ಮ ಜೀವಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 435,
+    "englishWord": "Percentage Increase",
+    "kannadaWord": "ಶೇಕಡಾವಾರು ಹೆಚ್ಚಳ",
+    "explanation": "ಮೌಲ್ಯದಲ್ಲಿ ಉಂಟಾದ ಶೇಕಡಾವಾರು ಏರಿಕೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 436,
+    "englishWord": "Percentage Decrease",
+    "kannadaWord": "ಶೇಕಡಾವಾರು ಇಳಿಕೆ",
+    "explanation": "ಮೌಲ್ಯದಲ್ಲಿ ಉಂಟಾದ ಶೇಕಡಾವಾರು ಕಡಿತ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 437,
+    "englishWord": "Compound Interest",
+    "kannadaWord": "ಸಂಯೋಜಿತ ಬಡ್ಡಿ",
+    "explanation": "ಬಡ್ಡಿಯ ಮೇಲೂ ಬಡ್ಡಿ ಲೆಕ್ಕ ಹಾಕುವ ವಿಧಾನ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 438,
+    "englishWord": "Simple Interest",
+    "kannadaWord": "ಸರಳ ಬಡ್ಡಿ",
+    "explanation": "ಮೂಲಧನದ ಮೇಲೆ ಮಾತ್ರ ಲೆಕ್ಕ ಹಾಕುವ ಬಡ್ಡಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 439,
+    "englishWord": "Microscope",
+    "kannadaWord": "ಸೂಕ್ಷ್ಮದರ್ಶಕ",
+    "explanation": "ಸೂಕ್ಷ್ಮ ವಸ್ತುಗಳನ್ನು ದೊಡ್ಡದಾಗಿ ಕಾಣಿಸುವ ಸಾಧನ",
+    "subject": "Science"
+  },
+  {
+    "id": 440,
+    "englishWord": "Telescope",
+    "kannadaWord": "ದೂರದರ್ಶಕ",
+    "explanation": "ದೂರದ ವಸ್ತುಗಳನ್ನು ನೋಡುವ ಸಾಧನ",
+    "subject": "Science"
+  },
+  { "id": 441, "englishWord": "Algorithm", "kannadaWord": "ಅಲ್ಗಾರಿದಮ್", "explanation": "ಒಂದು ನಿರ್ದಿಷ್ಟ ಸಮಸ್ಯೆಯನ್ನು ಪರಿಹರಿಸಲು ಹಂತ ಹಂತವಾಗಿ ನಿರ್ದೇಶಿಸಲಾದ ಹಂತಗಳ ಸರಣಿ", "subject": "Programming" },
+  { "id": 442, "englishWord": "API", "kannadaWord": "ಎಪಿಐ", "explanation": "ಅಪ್ಲಿಕೇಶನ್ ಪ್ರೋಗ್ರಾಂ ಇಂಟರ್ಫೇಸ್ - ಸಾಫ್ಟ್‌ವೇರ್ ಘಟಕಗಳ ನಡುವೆ ಸಂಪರ್ಕ ಸ್ಥಾಪಿಸುವ ವಿಧಾನ", "subject": "Web Development" },
+  { "id": 443, "englishWord": "Array", "kannadaWord": "ಅ್ಯಾರೇ", "explanation": "ಒಂದೇ ರೀತಿಯ ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು ಬಳಸುವ ಸಂಕೀರ್ಣ ಡೇಟಾ ರಚನೆ", "subject": "Programming" },
+  { "id": 444, "englishWord": "Authentication", "kannadaWord": "ಪ್ರಮಾಣೀಕರಣ", "explanation": "ಬಳಕೆದಾರನ ಗುರುತನ್ನು ಖಚಿತಪಡಿಸುವ ಪ್ರಕ್ರಿಯೆ", "subject": "Security" },
+  { "id": 445, "englishWord": "Cache", "kannadaWord": "ಕ್ಯಾಶ್", "explanation": "ಪುನರಾವರ್ತಿತ ಡೇಟಾ ಪ್ರವೇಶಕ್ಕಾಗಿ ತಾತ್ಕಾಲಿಕವಾಗಿ ಸಂಗ್ರಹಿಸುವ ಸ್ಥಳ", "subject": "Performance" },
+  { "id": 446, "englishWord": "Component", "kannadaWord": "ಘಟಕ", "explanation": "ಪುನಃಉಪಯೋಗಿಸಬಹುದಾದ ಸ್ವತಂತ್ರ UI ಭಾಗ", "subject": "React" },
+  { "id": 447, "englishWord": "Database", "kannadaWord": "ಡೇಟಾಬೇಸ್", "explanation": "ಸಂಘಟಿತ ರೀತಿಯಲ್ಲಿ ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸುವ ಮತ್ತು ನಿರ್ವಹಿಸುವ ವ್ಯವಸ್ಥೆ", "subject": "Backend" },
+  { "id": 448, "englishWord": "Debugging", "kannadaWord": "ಡೀಬಗ್ಗಿಂಗ್", "explanation": "ಕೋಡ್‌ನಲ್ಲಿರುವ ತಪ್ಪುಗಳನ್ನು ಹುಡುಕಿ ಸರಿಪಡಿಸುವ ಪ್ರಕ್ರಿಯೆ", "subject": "Programming" },
+  { "id": 449, "englishWord": "Deployment", "kannadaWord": "ಪ್ರಕಟಣೆ", "explanation": "ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಪರಿಶೀಲನೆ ಸರ್ವರ್‌ನಿಂದ ಉತ್ಪಾದನಾ ಸರ್ವರ್‌ಗೆ ವರ್ಗಾವಣೆ ಮಾಡುವುದು", "subject": "DevOps" },
+  { "id": 450, "englishWord": "Encryption", "kannadaWord": "ಎನ್‌ಕ್ರಿಪ್ಷನ್", "explanation": "ಡೇಟಾವನ್ನು ಅಪಠ್ಯ ರೂಪಕ್ಕೆ ಪರಿವರ್ತಿಸುವ ಪ್ರಕ್ರಿಯೆ", "subject": "Security" },
+  { "id": 451, "englishWord": "Frontend", "kannadaWord": "ಮುಂದಿನ ಭಾಗ", "explanation": "ಬಳಕೆದಾರರು ನೋಡುವ ಮತ್ತು ಸಂನಾದಿಸುವ ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್ ಭಾಗ", "subject": "Web Development" },
+  { "id": 452, "englishWord": "Framework", "kannadaWord": "ಫ್ರೇಮ್‌ವರ್ಕ್", "explanation": "ಅಪ್ಲಿಕೇಶನ್ ಅಭಿವೃದ್ಧಿಗೆ ಮೂಲಭೂತ ರಚನೆಯನ್ನು ಒದಗಿಸುವ ರಚನೆ", "subject": "Programming" },
+  { "id": 453, "englishWord": "Git", "kannadaWord": "ಗಿಟ್", "explanation": "ಕೋಡ್ ಬದಲಾವಣೆಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡುವ ವರ್ಷನ್ ಕಂಟ್ರೋಲ್ ಸಿಸ್ಟಮ್", "subject": "Version Control" },
+  { "id": 454, "englishWord": "Hook", "kannadaWord": "ಹುಕ್", "explanation": "ರಿಯಾಕ್ಟ್‌ನಲ್ಲಿ ಘಟನೆಗಳಿಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಲು ಬಳಸುವ ಫಂಕ್ಶನ್", "subject": "React" },
+  { "id": 455, "englishWord": "HTTP", "kannadaWord": "ಎಚ್‌ಟಿಟಿಪಿ", "explanation": "ಹೈಪರ್‌ಟೆಕ್ಸ್ಟ್ ಟ್ರಾನ್ಸ್‌ಫರ್ ಪ್ರೊಟೋಕಾಲ್ - ವೆಬ್‌ನಲ್ಲಿ ಡೇಟಾ ವರ್ಗಾವಣೆಗೆ ಸ್ಟ್ಯಾಂಡರ್ಡ್", "subject": "Networking" },
+  { "id": 456, "englishWord": "JSON", "kannadaWord": "ಜೆಸನ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಆಬ್ಜೆಕ್ಟ್ ನೋಟೇಶನ್ - ಡೇಟಾ ವಿನಿಮಯಕ್ಕಾಗಿ ಬಳಸುವ ಫಾರ್ಮ್ಯಾಟ್", "subject": "Data Format" },
+  { "id": 457, "englishWord": "Machine Learning", "kannadaWord": "ಮೆಷಿನ್ ಲರ್ನಿಂಗ್", "explanation": "ಕಂಪ್ಯೂಟರ್‌ಗಳು ಡೇಟಾವಿಂದ ಕಲಿಯುವ ಮತ್ತು ನಿರ್ಧಾರಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುವ ತಂತ್ರಜ್ಞಾನ", "subject": "AI" },
+  { "id": 458, "englishWord": "Middleware", "kannadaWord": "ಮಧ್ಯವರ್ತಿ ಸಾಫ್ಟ್‌ವೇರ್", "explanation": "ಫ್ರಂಟ್‌ಎಂಡ್ ಮತ್ತು ಬ್ಯಾಕ್‌ಎಂಡ್ ನಡುವೆ ಸಂಪರ್ಕ ಸ್ಥಾಪಿಸುವ ಸಾಫ್ಟ್‌ವೇರ್", "subject": "Backend" },
+  { "id": 459, "englishWord": "Node.js", "kannadaWord": "ನೋಡ್.ಜೆಎಸ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಸರ್ವರ್ ಸೈಡ್‌ನಲ್ಲಿ ರನ್ ಮಾಡಲು ಬಳಸುವ ರನ್‌ಟೈಮ್ ಪರಿಸರ", "subject": "Backend" },
+  { "id": 460, "englishWord": "Object Oriented", "kannadaWord": "ಆಬ್ಜೆಕ್ಟ್ ಒರಿಯೆಂಟೆಡ್", "explanation": "ಆಬ್ಜೆಕ್ಟ್‌ಗಳನ್ನು ಆಧರಿಸಿ ಪ್ರೋಗ್ರಾಮ್ ಮಾಡುವ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ವಿಧಾನ", "subject": "Programming" },
+  { "id": 461, "englishWord": "Promise", "kannadaWord": "ಪ್ರಾಮಿಸ್", "explanation": "ಭವಿಷ್ಯದಲ್ಲಿ ಪೂರ್ಣಗೊಳ್ಳುವ ಅಸಿಂಕ್ರೊನಸ್ ಕಾರ್ಯಾಚರಣೆಯನ್ನು ಪ್ರತಿನಿಧಿಸುವ ಆಬ್ಜೆಕ್ಟ್", "subject": "JavaScript" },
+  { "id": 462, "englishWord": "Query", "kannadaWord": "ಕ್ವೇರಿ", "explanation": "ಡೇಟಾಬೇಸ್‌ನಿಂದ ಮಾಹಿತಿಯನ್ನು ಪಡೆಯಲು ಬಳಸುವ ಕಮಾಂಡ್", "subject": "Database" },
+  { "id": 463, "englishWord": "Responsive", "kannadaWord": "ಪ್ರತಿಕ್ರಿಯಾಶೀಲ", "explanation": "ವಿವಿಧ ಸ್ಕ್ರೀನ್ ಆಕಾರಗಳಿಗೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಹೊಂದಿಕೊಳ್ಳುವ ವೆಬ್ ಡಿಸೈನ್", "subject": "CSS" },
+  { "id": 464, "englishWord": "State", "kannadaWord": "ಸ್ಟೇಟ್", "explanation": "ರಿಯಾಕ್ಟ್ ಕಾಂಪೋನೆಂಟ್‌ನ ಡೇಟಾ ಮತ್ತು UI ಸ್ಥಿತಿ", "subject": "React" },
+  { "id": 465, "englishWord": "Token", "kannadaWord": "ಟೋಕನ್", "explanation": "ಬಳಕೆದಾರ್ ಗುರುತುಪಡಿಸಲು ಬಳಸುವ ಸ್ಟ್ರಿಂಗ್", "subject": "Authentication" },
+  { "id": 466, "englishWord": "Variable", "kannadaWord": "ಚಲಕವಳಿ", "explanation": "ಮೌಲ್ಯವನ್ನು ಸಂಗ್ರಹಿಸಲು ಮತ್ತು ಬಳಸಲು ಬಳಸುವ ಹೆಸರಿನ ಸ್ಥಳ", "subject": "Programming" },
+  { "id": 467, "englishWord": "Virtual DOM", "kannadaWord": "ವರ್ಚುಯಲ್ DOM", "explanation": "ರಿಯಾಕ್ಟ್‌ನಲ್ಲಿ ರಿಯಲ್ DOM ರ ಲೈಟ್‌ವೇಟ್ ನಕಲು", "subject": "React" },
+  { "id": 468, "englishWord": "Webpack", "kannadaWord": "ವೆಬ್‌ಪ್ಯಾಕ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಬಂಡಲ್ ಮಾಡುವ ಮಾಡ್ಯೂಲ್ ಬಂಡಲರ್", "subject": "Build Tools" },
+  { "id": 469, "englishWord": "XOR", "kannadaWord": "ಎಕ್ಸ್‌ಒಆರ್", "explanation": "ಎಕ್ಸ್‌ಕ್ಲೂಸಿವ್ OR - ಒಂದೇ ಇನ್‌ಪುಟ್ ನಿಜವಾಗಿದ್ದರೆ ಔಟ್‌ಪುಟ್ ನಿಜ", "subject": "Logic Gates" },
+  { "id": 470, "englishWord": "Axios", "kannadaWord": "ಆಕ್ಸಿಯಸ್", "explanation": "HTTP ಕ್ಲೈಂಟ್‌ಗಾಗಿ ಪ್ರಮಾಣಿತ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಲೈಬ್ರರಿ", "subject": "HTTP Client" },
+  { "id": 471, "englishWord": "Bootstrap", "kannadaWord": "ಬೂಟ್‌ಸ್ಟ್ರ್ಯಾಪ್", "explanation": "ರೆಸ್ಪಾನ್ಸಿವ್ ಮತ್ತು ಮೊಬೈಲ್-ಮೊದಲ CSS ಫ್ರೇಮ್‌ವರ್ಕ್", "subject": "CSS Framework" },
+  { "id": 472, "englishWord": "Closure", "kannadaWord": "ಕ್ಲೋಝರ್", "explanation": "ಅಂತರಿಕ ಫಂಕ್ಶನ್ ಬಾಹ್ಯ ಚಲಕಗಳಿಗೆ ಪ್ರವೇಶ ಹೊಂದಿರುವ ಫಂಕ್ಶನ್", "subject": "JavaScript" },
+  { "id": 473, "englishWord": "Docker", "kannadaWord": "ಡಾಕರ್", "explanation": "ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಕಂಟೇನರ್‌ಗಳಲ್ಲಿ ಪ್ಯಾಕ್ ಮಾಡುವ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್", "subject": "DevOps" },
+  { "id": 474, "englishWord": "ES6", "kannadaWord": "ಇಎಸ್6", "explanation": "ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ 2015 - ಆಧುನಿಕ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಆವೃತ್ತಿ", "subject": "JavaScript" },
+  { "id": 475, "englishWord": "Flexbox", "kannadaWord": "ಫ್ಲೆಕ್ಸ್‌ಬಾಕ್ಸ್", "explanation": "ಒಂದು ಅಚ್ಚುಕಟ್ಟಾದ ಲೇಔಟ್ ಮಾಡೆಲ್ CSS3 ನಲ್ಲಿ", "subject": "CSS" },
+  { "id": 476, "englishWord": "GraphQL", "kannadaWord": "ಗ್ರಾಫ್‌ಕ್ವೆಎಲ್", "explanation": "API ಡೇಟಾ ಕ್ವೇರಿಗಳಿಗಾಗಿ ಫೇಸ್‌ಬುಕ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಕ್ವೇರಿ ಭಾಷೆ", "subject": "API" },
+  { "id": 477, "englishWord": "Hashing", "kannadaWord": "ಹ್ಯಾಶಿಂಗ್", "explanation": "ವಿಶಿಷ್ಟ ಮೌಲ್ಯವನ್ನು ಉತ್ಪಾದಿಸಲು ಇನ್‌ಪುಟ್ ಡೇಟಾವನ್ನು ಪರಿವರ್ತಿಸುವುದು", "subject": "Data Structure" },
+  { "id": 478, "englishWord": "IDE", "kannadaWord": "ಐಡಿಇ", "explanation": "ಇಂಟಿಗ್ರೇಟೆಡ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಎನ್ವಿರನ್‌ಮೆಂಟ್ - ಕೋಡಿಂಗ್ ಸಾಫ್ಟ್‌ವೇರ್", "subject": "Development Tools" },
+  { "id": 479, "englishWord": "JWT", "kannadaWord": "ಜೆಡಬ್ಲ್ಯೂಟಿ", "explanation": "JSON ವೆಬ್ ಟೋಕನ್ - ಸ್ಟಾಟ್‌ಲೆಸ್ ಆಥೆಂಟಿಕೇಶನ್ ಟೋಕನ್", "subject": "Authentication" },
+  { "id": 480, "englishWord": "Lambda", "kannadaWord": "ಲ್ಯಾಂಬ್ಡಾ", "explanation": "ಅನಾಮಿಕ ಫಂಕ್ಶನ್ ಅಥವಾ ಒಂದು ಸಾಲು ಫಂಕ್ಶನ್", "subject": "Programming" },
+  { "id": 481, "englishWord": "MongoDB", "kannadaWord": "ಮಾಂಗೋಡಿಬಿ", "explanation": "ನಾನ್-ರಿಲೇಶನಲ್ ಡಾಕ್ಯುಮೆಂಟ್ ಡೇಟಾಬೇಸ್", "subject": "Database" },
+  { "id": 482, "englishWord": "NPM", "kannadaWord": "ಎನ್‌ಪಿಎಂ", "explanation": "ನೋಡ್ ಪ್ಯಾಕೇಜ್ ಮ್ಯಾನೇಜರ್ - ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಪ್ಯಾಕೇಜ್ ಮ್ಯಾನೇಜರ್", "subject": "Package Manager" },
+  { "id": 483, "englishWord": "OAuth", "kannadaWord": "ಓಆಥ್", "explanation": "ಓಪನ್ ಆಥಾರೈಜೇಶನ್ - ಥರ್ಡ್ ಪಾರ್ಟಿ ಅಪ್ಲಿಕೇಶನ್‌ಗಳಿಗೆ ಪ್ರವೇಶ ಅನುಮತಿ", "subject": "Authentication" },
+  { "id": 484, "englishWord": "Props", "kannadaWord": "ಪ್ರಾಪ್ಸ್", "explanation": "ರಿಯಾಕ್ಟ್‌ನಲ್ಲಿ ಪ್ಯಾರೆಂಟ್ ಕಾಂಪೋನೆಂಟ್‌ನಿಂದ ಚೈಲ್ಡ್ ಕಾಂಪೋನೆಂಟ್‌ಗೆ ಡೇಟಾ", "subject": "React" },
+  { "id": 485, "englishWord": "Queue", "kannadaWord": "ಕ್ಯೂ", "explanation": "ಫಿಫೋ (ಮೊದಲು ಇದ್ದು ಮೊದಲು ಹೊರಬರುವ) ಡೇಟಾ ರಚನೆ", "subject": "Data Structure" },
+  { "id": 486, "englishWord": "REST", "kannadaWord": "ರೆಸ್ಟ್", "explanation": "ರಿಪ್ರೆಸೆಂಟೇಶನಲ್ ಸ್ಟೇಟ್ ಟ್ರಾನ್ಸ್‌ಫರ್ - ವೆಬ್ ಸರ್ವೀಸ್‌ಗಳಿಗಾಗಿ ಆರ್ಕಿಟೆಕ್ಚರ್", "subject": "API" },
+  { "id": 487, "englishWord": "SQL", "kannadaWord": "ಎಸ್‌ಕ್ಯೂಎಲ್", "explanation": "ಸ್ಟ್ರಕ್ಚರ್ಡ್ ಕ್ವೇರಿ ಲ್ಯಾಂಗ್ವೇಜ್ - ರಿಲೇಶನಲ್ ಡೇಟಾಬೇಸ್‌ಗಾಗಿ", "subject": "Database" },
+  { "id": 488, "englishWord": "Stack", "kannadaWord": "ಸ್ಟ್ಯಾಕ್", "explanation": "LIFO (ಅಂತಿಮವಾಗಿ ಇದ್ದು ಮೊದಲು ಹೊರಬರುವ) ಡೇಟಾ ರಚನೆ", "subject": "Data Structure" },
+  { "id": 489, "englishWord": "TypeScript", "kannadaWord": "ಟೈಪ್‌ಸ್ಕ್ರಿಪ್ಟ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್‌ಗೆ ಸ್ಟ್ಯಾಟಿಕ್ ಟೈಪಿಂಗ್ ಸೇರಿಸುವ ಸೂಪರ್‌ಸೆಟ್", "subject": "JavaScript" },
+  { "id": 490, "englishWord": "Unit Test", "kannadaWord": "ಯೂನಿಟ್ ಟೆಸ್ಟ್", "explanation": "ಒಂದು ಫಂಕ್ಶನ್ ಅಥವಾ ಮಾಡ್ಯೂಲ್ ಅನ್ನು ಪರೀಕ್ಷಿಸುವ ಟೆಸ್ಟ್", "subject": "Testing" },
+  { "id": 491, "englishWord": "Vite", "kannadaWord": "ವೈಟ್", "explanation": "ತ್ವರಿತ ಡೆವಲಪ್‌ಮೆಂಟ್ ಸರ್ವರ್ ಮತ್ತು ಬಿಲ್ಡ್ ಟೂಲ್", "subject": "Build Tools" },
+  { "id": 492, "englishWord": "WebSocket", "kannadaWord": "ವೆಬ್‌ಸಾಕೆಟ್", "explanation": "ದ್ವಿಮುಖ ಸಂಪರ್ಕಕ್ಕಾಗಿ ಬಳಸುವ ಪ್ರೊಟೋಕಾಲ್", "subject": "Networking" },
+  { "id": 493, "englishWord": "Async", "kannadaWord": "ಅಸಿಂಕ್", "explanation": "ಬ್ಲಾಕ್ ಆಗದೆ ರನ್ ಆಗುವ ಕೋಡ್", "subject": "JavaScript" },
+  { "id": 494, "englishWord": "Big O", "kannadaWord": "ಬಿಗ್ ಓ", "explanation": "ಅಲ್ಗಾರಿದಮ್ ಸಾಧನ ಸಮಯ ಅಥವಾ ಸ್ಥಳ ವಿಶ್ಲೇಷಣೆಗೆ ಗಣಿತೀಯ ನೋಟೇಶನ್", "subject": "Algorithms" },
+  { "id": 495, "englishWord": "CSS Grid", "kannadaWord": "ಸಿಎಸ್‌ಎಸ್ ಗ್ರಿಡ್", "explanation": "ಬೈ-ಡೈಮೆನ್ಷನಲ್ ಲೇಔಟ್ ಸಿಸ್ಟಮ್ CSS ನಲ್ಲಿ", "subject": "CSS" },
+  { "id": 496, "englishWord": "Debounce", "kannadaWord": "ಡಿಬೌನ್ಸ್", "explanation": "ಅನೇಕ ಕರೆಗಳನ್ನು ಒಂದು ಕರೆಗೆ ಕಡಿಮೆ ಮಾಡುವ ಫಂಕ್ಶನ್", "subject": "JavaScript" },
+  { "id": 497, "englishWord": "Event Loop", "kannadaWord": "ಈವೆಂಟ್ ಲೂಪ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲಿ ಅಸಿಂಕ್ರೊನಸ್ ಕೋಡ್ ನಿರ್ವಹಣೆಗಾಗಿ", "subject": "JavaScript" },
+  { "id": 498, "englishWord": "Firebase", "kannadaWord": "ಫೈರ್‌ಬೇಸ್", "explanation": "ಗೂಗಲ್‌ನ ಮೊಬೈಲ್ ಮತ್ತು ವೆಬ್ ಅಪ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್", "subject": "Backend" },
+  { "id": 499, "englishWord": "Hoisting", "kannadaWord": "ಹೋಯಿಸ್ಟಿಂಗ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲಿ ಚಲಕ ಮತ್ತು ಫಂಕ್ಶನ್ ಘೋಷಣೆಗಳು ಮೇಲೆ ಸ್ಥಳಾಂತರ", "subject": "JavaScript" },
+  { "id": 500, "englishWord": "Immutable", "kannadaWord": "ಅಚಲ", "explanation": "ಬದಲಾಯಿಸಲಾಗದ ಡೇಟಾ ರಚನೆಗಳು", "subject": "Programming" },
+  { "id": 501, "englishWord": "Jupyter", "kannadaWord": "ಜುಪಿಟರ್", "explanation": "ಇಂಟರಾಕ್ಟಿವ್ ಕಂಪ್ಯೂಟಿಂಗ್‌ಗಾಗಿ ಓಪನ್ ಸೋರ್ಸ್ ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್", "subject": "Data Science" },
+  { "id": 502, "englishWord": "Kubernetes", "kannadaWord": "ಕುಬೆರ್ನೆಟೀಸ್", "explanation": "ಕಂಟೇನರ್ ಆರ್ಕೆಸ್ಟ್ರೇಶನ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್", "subject": "DevOps" },
+  { "id": 503, "englishWord": "Memoization", "kannadaWord": "ಮೆಮೊಯಿಜೇಶನ್", "explanation": "ಫಂಕ್ಶನ್ ರಿಸಲ್ಟ್‌ಗಳನ್ನು ಕ್ಯಾಶ್ ಮಾಡಿ ಪುನರಾವರ್ತನೆ ತಪ್ಪಿಸುವುದು", "subject": "Optimization" },
+  { "id": 504, "englishWord": "Next.js", "kannadaWord": "ನೆಕ್ಸ್ಟ್.ಜೆಎಸ್", "explanation": "ರಿಯಾಕ್ಟ್ ಫ್ರೇಮ್‌ವರ್ಕ್ ಸರ್ವರ್ ಸೈಡ್ ರೆಂಡರಿಂಗ್‌ಗಾಗಿ", "subject": "React" },
+  { "id": 505, "englishWord": "Polyfill", "kannadaWord": "ಪಾಲಿಫಿಲ್", "explanation": "ಹಳೆಯ ಬ್ರೌಸರ್‌ಗಳಲ್ಲಿ ಆಧುನಿಕ ಫೀಚರ್‌ಗಳನ್ನು ಒದಗಿಸುವ ಕೋಡ್", "subject": "JavaScript" },
+  { "id": 506, "englishWord": "Redux", "kannadaWord": "ರಿಡಕ್ಸ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಅಪ್‌ಗಳಿಗೆ ಪ್ರೆಡಿಕ್ಟಬಲ್ ಸ್ಟೇಟ್ ಕಂಟೇನರ್", "subject": "State Management" },
+  { "id": 507, "englishWord": "Serverless", "kannadaWord": "ಸರ್ವರ್‌ಲೆಸ್", "explanation": "ಸರ್ವರ್ ನಿರ್ವಹಣೆ ಇಲ್ಲದ ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಮಾಡೆಲ್", "subject": "Cloud" },
+  { "id": 508, "englishWord": "Tailwind", "kannadaWord": "ಟೈಲ್‌ವಿಂಡ್", "explanation": "ಯುಟಿಲಿಟಿ-ಮೊದಲ CSS ಫ್ರೇಮ್‌ವರ್ಕ್", "subject": "CSS Framework" },
+  { "id": 509, "englishWord": "Thunk", "kannadaWord": "ಥಂಕ್", "explanation": "ರಿಡಕ್ಸ್‌ನಲ್ಲಿ ಅಸಿಂಕ್ರೊನಸ್ ಲಾಜಿಕ್ ಹ್ಯಾಂಡಲ್ ಮಾಡಲು ಫಂಕ್ಶನ್", "subject": "Redux" },
+  { "id": 510, "englishWord": "Vercel", "kannadaWord": "ವೆರ್ಸೆಲ್", "explanation": "ಫ್ರಂಟ್‌ಎಂಡ್ ಫ್ರೇಮ್‌ವರ್ಕ್‌ಗಳಿಗಾಗಿ ಡೆಪ್ಲಾಯ್‌ಮೆಂಟ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್", "subject": "Deployment" },
+  { "id": 511, "englishWord": "Webpacker", "kannadaWord": "ವೆಬ್‌ಪ್ಯಾಕರ್", "explanation": "ರೂಬಿ ಆನ್ ರೇಲ್ಸ್‌ಗಾಗಿ ವೆಬ್‌ಪ್ಯಾಕ್ ಇಂಟಿಗ್ರೇಶನ್", "subject": "Build Tools" },
+  { "id": 512, "englishWord": "XSS", "kannadaWord": "ಎಕ್ಸ್‌ಎಸ್‌ಎಸ್", "explanation": "ಕ್ರಾಸ್-ಸೈಟ್ ಸ್ಕ್ರಿಪ್ಟಿಂಗ್ - ವೆಬ್ ಸೈಟ್ ಸುರಕ್ಷತೆ ದೋಷ", "subject": "Security" },
+  { "id": 513, "englishWord": "Yarn", "kannadaWord": "ಯಾರ್ನ್", "explanation": "ಫೇಸ್‌ಬುಕ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಪ್ಯಾಕೇಜ್ ಮ್ಯಾನೇಜರ್", "subject": "Package Manager" },
+  { "id": 514, "englishWord": "Zero Trust", "kannadaWord": "ಜೀರೋ ಟ್ರಸ್ಟ್", "explanation": "ಎಲ್ಲಾ ಪ್ರವೇಶಗಳನ್ನು ಪರಿಶೀಲಿಸುವ ಸುರಕ್ಷತಾ ಮಾಡೆಲ್", "subject": "Security" },
+  { "id": 515, "englishWord": "AJAX", "kannadaWord": "ಏಜಾಕ್ಸ್", "explanation": "ಅಸಿಂಕ್ರೊನಸ್ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಅಂಡ್ XML - ಪೇಜ್ ರಿಲೋಡ್ ಇಲ್ಲದೆ ಡೇಟಾ ಲೋಡ್", "subject": "Web Development" },
+  { "id": 516, "englishWord": "Babel", "kannadaWord": "ಬೇಬೆಲ್", "explanation": "ನೆಕ್ಸ್ಟ್ ಜನರೇಶನ್ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಬ್ರೌಸರ್ ಗೊತ್ತಿರುವ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್‌ಗೆ ಟ್ರಾನ್ಸ್‌ಪೈಲ್ ಮಾಡುವುದು", "subject": "Transpiler" },
+  { "id": 517, "englishWord": "CORS", "kannadaWord": "ಕಾರ್ಸ್", "explanation": "ಕ್ರಾಸ್-ಒರಿಜಿನ್ ರಿಸೋರ್ಸ್ ಶೇರಿಂಗ್ - ವೆಬ್ ಬ್ರೌಸರ್ ಸುರಕ್ಷತೆ ಫೀಚರ್", "subject": "Security" },
+  { "id": 518, "englishWord": "DRY", "kannadaWord": "ಡ್ರೈ", "explanation": "ಡಾನ್ ರಿಪೀಟ್ ಯುರ್‌ಸೆಲ್ಫ್ - ಕೋಡ್ ಪುನರಾವರ್ತನೆ ತಪ್ಪಿಸುವ ತತ್ವ", "subject": "Programming" },
+  { "id": 519, "englishWord": "ESLint", "kannadaWord": "ಇಎಸ್‌ಲಿಂಟ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಕೋಡ್ ಕ್ವಾಲಿಟಿ ಸಾಧನ", "subject": "Code Quality" },
+  { "id": 520, "englishWord": "Figma", "kannadaWord": "ಫಿಗ್ಮಾ", "explanation": "UI/UX ಡಿಸೈನ್ ಸಹಯೋಗಕ್ಕಾಗಿ ವೆಕ್ಟರ್ ಎಡಿಟರ್", "subject": "Design" },
+  {
+    "id": 521,
+    "englishWord": "Metabolism",
+    "kannadaWord": "ಚಯಾಪಚಯ",
+    "explanation": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಗಳ ಮೂಲಕ ಆಹಾರವನ್ನು ಶಕ್ತಿಯನ್ನಾಗಿ ಪರಿವರ್ತಿಸುವ ಜೀವಕೋಶಗಳ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 522,
+    "englishWord": "Respiration",
+    "kannadaWord": "ಉಸಿರಾಟ",
+    "explanation": "ಜೀವಿಗಳು ಆಮ್ಲಜನಕವನ್ನು ತೆಗೆದುಕೊಂಡು ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ ಅನ್ನು ಬಿಡುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 523,
+    "englishWord": "Digestion",
+    "kannadaWord": "ಜೀರ್ಣಕ್ರಿಯೆ",
+    "explanation": "ಆಹಾರವನ್ನು ದೇಹವು ಹೀರಿಕೊಳ್ಳುವಂತೆ ಸಣ್ಣ ಕಣಗಳಾಗಿ ವಿಭಜಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 524,
+    "englishWord": "Excretion",
+    "kannadaWord": "ವಿಸರ್ಜನೆ",
+    "explanation": "ದೇಹದಿಂದ ಬೇಡವಾದ ತ್ಯಾಜ್ಯ ವಸ್ತುಗಳನ್ನು ಹೊರಹಾಕುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 525,
+    "englishWord": "Nervous System",
+    "kannadaWord": "ನರಮಂಡಲ",
+    "explanation": "ದೇಹದ ಚಟುವಟಿಕೆಗಳನ್ನು ನಿಯಂತ್ರಿಸುವ ಮತ್ತು ಸಂಘಟಿಸುವ ಮೆದುಳು ಮತ್ತು ನರಗಳ ಜಾಲ",
+    "subject": "Science"
+  },
+  {
+    "id": 526,
+    "englishWord": "Endocrine System",
+    "kannadaWord": "ಅಂತಃಸ್ರಾವಕ ವ್ಯವಸ್ಥೆ",
+    "explanation": "ದೇಹದ ಕಾರ್ಯಗಳನ್ನು ನಿಯಂತ್ರಿಸುವ ಹಾರ್ಮೋನುಗಳನ್ನು ಉತ್ಪಾದಿಸುವ ಮತ್ತು ಸ್ರವಿಸುವ ಗ್ರಂಥಿಗಳ ವ್ಯವಸ್ಥೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 527,
+    "englishWord": "Circulatory System",
+    "kannadaWord": "ರಕ್ತಪರಿಚಲನಾ ವ್ಯವಸ್ಥೆ",
+    "explanation": "ದೇಹದಾದ್ಯಂತ ರಕ್ತ ಮತ್ತು ಪೋಷಕಾಂಶಗಳನ್ನು ಪೂರೈಸುವ ಹೃದಯ ಮತ್ತು ರಕ್ತನಾಳಗಳ ವ್ಯವಸ್ಥೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 528,
+    "englishWord": "Skeleton",
+    "kannadaWord": "ಅಸ್ಥಿಪಂಜರ",
+    "explanation": "ದೇಹಕ್ಕೆ ಆಕಾರ ಮತ್ತು ಆಧಾರವನ್ನು ನೀಡುವ ಮೂಳೆಗಳ ಚೌಕಟ್ಟು",
+    "subject": "Science"
+  },
+  {
+    "id": 529,
+    "englishWord": "Muscle",
+    "kannadaWord": "ಸ್ನಾಯು",
+    "explanation": "ದೇಹದ ಅಂಗಗಳ ಚಲನೆಗೆ ಸಹಾಯ ಮಾಡುವ ಸಂಕುಚಿತಗೊಳ್ಳಬಲ್ಲ ಮೃದು ಅಂಗಾಂಶ",
+    "subject": "Science"
+  },
+  {
+    "id": 530,
+    "englishWord": "Joint",
+    "kannadaWord": "ಕೀಲು",
+    "explanation": "ದೇಹದಲ್ಲಿ ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಮೂಳೆಗಳು ಪರಸ್ಪರ ಸೇರುವ ಸ್ಥಳ",
+    "subject": "Science"
+  },
+  {
+    "id": 531,
+    "englishWord": "Polygon",
+    "kannadaWord": "ಬಹುಭುಜಾಕೃತಿ",
+    "explanation": "ಮೂರು ಅಥವಾ ಹೆಚ್ಚು ನೇರ ರೇಖೆಗಳಿಂದ ಆವೃತವಾದ ಮುಚ್ಚಿದ ಸಮತಲ ಆಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 532,
+    "englishWord": "Octagon",
+    "kannadaWord": "ಅಷ್ಟಭುಜಾಕೃತಿ",
+    "explanation": "ಎಂಟು ಬಾಹುಗಳು ಮತ್ತು ಎಂಟು ಕೋನಗಳನ್ನು ಹೊಂದಿರುವ ಬಹುಭುಜಾಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 533,
+    "englishWord": "Decagon",
+    "kannadaWord": "ದಶಭುಜಾಕೃತಿ",
+    "explanation": "ಹತ್ತು ಬಾಹುಗಳು ಮತ್ತು ಹತ್ತು ಕೋನಗಳನ್ನು ಹೊಂದಿರುವ ಜ್ಯಾಮಿತೀಯ ಆಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 534,
+    "englishWord": "Rhombus",
+    "kannadaWord": "ವಜ್ರಾಕೃತಿ",
+    "explanation": "ಎಲ್ಲಾ ನಾಲ್ಕು ಬಾಹುಗಳು ಸಮಾನವಾಗಿರುವ, ಆದರೆ ಕೋನಗಳು ಲಂಬಕೋನವಾಗಿರದ ಚತುರ್ಭುಜ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 535,
+    "englishWord": "Trapezium",
+    "kannadaWord": "ತ್ರಾಪಿಜ್ಯ",
+    "explanation": "ಕೇವಲ ಒಂದು ಜೊತೆ ಸಮಾನಾಂತರ ಬಾಹುಗಳನ್ನು ಹೊಂದಿರುವ ಚತುರ್ಭುಜ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 536,
+    "englishWord": "Cylinder",
+    "kannadaWord": "ಸಿಲಿಂಡರ್",
+    "explanation": "ಎರಡು ಸಮಾನಾಂತರ ಮತ್ತು ವೃತ್ತಾಕಾರದ ತಳಗಳನ್ನು ಹೊಂದಿರುವ ಮೂರು ಆಯಾಮದ ಆಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 537,
+    "englishWord": "Cone",
+    "kannadaWord": "ಶಂಕು",
+    "explanation": "ವೃತ್ತಾಕಾರದ ತಳದಿಂದ ಮೇಲಕ್ಕೆ ಚೂಪಾಗಿ ಶೃಂಗದಲ್ಲಿ ಅಂತ್ಯಗೊಳ್ಳುವ ಘನಾಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 538,
+    "englishWord": "Sphere",
+    "kannadaWord": "ಗೋಳ",
+    "explanation": "ಎಲ್ಲಾ ಬಿಂದುಗಳು ಕೇಂದ್ರದಿಂದ ಸಮಾನ ಅಂತರದಲ್ಲಿರುವ ಸಂಪೂರ್ಣ ದುಂಡಾದ ಘನಾಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 539,
+    "englishWord": "Hemisphere",
+    "kannadaWord": "ಅರ್ಧಗೋಳ",
+    "explanation": "ಒಂದು ಸಂಪೂರ್ಣ ಗೋಳವನ್ನು ಸರಿಯಾಗಿ ಅರ್ಧಕ್ಕೆ ಕತ್ತರಿಸಿದಾಗ ಸಿಗುವ ಆಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 540,
+    "englishWord": "Pyramid",
+    "kannadaWord": "ಪಿರಮಿಡ್",
+    "explanation": "ಬಹುಭುಜಾಕೃತಿಯ ತಳ ಮತ್ತು ಒಂದೇ ಶೃಂಗದಲ್ಲಿ ಸೇರುವ ತ್ರಿಕೋನ ಮುಖಗಳನ್ನು ಹೊಂದಿರುವ ಘನಾಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 541,
+    "englishWord": "Capital",
+    "kannadaWord": "ಬಂಡವಾಳ",
+    "explanation": "ವ್ಯಾಪಾರವನ್ನು ಪ್ರಾರಂಭಿಸಲು ಅಥವಾ ನಡೆಸಲು ಹೂಡಿಕೆ ಮಾಡುವ ಹಣ ಅಥವಾ ಸಂಪತ್ತು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 542,
+    "englishWord": "Interest",
+    "kannadaWord": "ಬಡ್ಡಿ",
+    "explanation": "ಸಾಲ ಪಡೆದ ಹಣವನ್ನು ಬಳಸಿದ್ದಕ್ಕಾಗಿ ನೀಡಬೇಕಾದ ಅಥವಾ ಹೂಡಿಕೆಯ ಮೇಲೆ ಪಡೆಯುವ ಹೆಚ್ಚುವರಿ ಮೊತ್ತ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 543,
+    "englishWord": "Principal",
+    "kannadaWord": "ಅಸಲು",
+    "explanation": "ಬಡ್ಡಿಯನ್ನು ಸೇರಿಸುವ ಮುನ್ನ ಇರುವ ಮೂಲ ಸಾಲ ಅಥವಾ ಹೂಡಿಕೆಯ ಮೊತ್ತ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 544,
+    "englishWord": "Bankruptcy",
+    "kannadaWord": "ದಿವಾಳಿತನ",
+    "explanation": "ಸಾಲಗಳನ್ನು ಮರುಪಾವತಿಸಲು ಸಾಧ್ಯವಾಗದ ವ್ಯಕ್ತಿ ಅಥವಾ ಸಂಸ್ಥೆಯ ಕಾನೂನುಬದ್ಧ ಆರ್ಥಿಕ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 545,
+    "englishWord": "Merger",
+    "kannadaWord": "ವಿಲೀನ",
+    "explanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚು ಪ್ರತ್ಯೇಕ ಕಂಪನಿಗಳು ಸೇರಿ ಒಂದೇ ಕಂಪನಿಯಾಗುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 546,
+    "englishWord": "Acquisition",
+    "kannadaWord": "ಸ್ವಾಧೀನ",
+    "explanation": "ಒಂದು ಕಂಪನಿಯು ಮತ್ತೊಂದು ಕಂಪನಿಯ ಅಧಿಕಾಂಶ ಷೇರುಗಳನ್ನು ಖರೀದಿಸಿ ತನ್ನ ನಿಯಂತ್ರಣಕ್ಕೆ ತೆಗೆದುಕೊಳ್ಳುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 547,
+    "englishWord": "Entrepreneur",
+    "kannadaWord": "ಉದ್ಯಮಿ",
+    "explanation": "ಹೊಸ ವ್ಯವಹಾರವನ್ನು ಹುಟ್ಟುಹಾಕಿ, ಅದರ ಲಾಭ ಮತ್ತು ನಷ್ಟದ ಜವಾಬ್ದಾರಿಯನ್ನು ಹೊರುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 548,
+    "englishWord": "Subsidy",
+    "kannadaWord": "ಸಹಾಯಧನ",
+    "explanation": "ಬೆಲೆಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಅಥವಾ ಉತ್ಪಾದನೆಯನ್ನು ಬೆಂಬಲಿಸಲು ಸರ್ಕಾರವು ನೀಡುವ ಆರ್ಥಿಕ ಸಹಾಯ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 549,
+    "englishWord": "Deflation",
+    "kannadaWord": "ಹಣದುಬ್ಬರವಿಳಿತ",
+    "explanation": "ಸರಕು ಮತ್ತು ಸೇವೆಗಳ ಸಾಮಾನ್ಯ ಬೆಲೆ ಮಟ್ಟದಲ್ಲಿ ಉಂಟಾಗುವ ನಿರಂತರ ಇಳಿಕೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 550,
+    "englishWord": "Inflation",
+    "kannadaWord": "ಹಣದುಬ್ಬರ",
+    "explanation": "ಸರಕು ಮತ್ತು ಸೇವೆಗಳ ಬೆಲೆಗಳು ನಿರಂತರವಾಗಿ ಏರಿಕೆಯಾಗುವ ಮತ್ತು ಹಣದ ಮೌಲ್ಯ ಕುಸಿಯುವ ಆರ್ಥಿಕ ಸ್ಥಿತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 551,
+    "englishWord": "Algorithm",
+    "kannadaWord": "ಅಲ್ಗಾರಿದಮ್",
+    "explanation": "ಸಮಸ್ಯೆಯೊಂದನ್ನು ಪರಿಹರಿಸಲು ಅನುಸರಿಸಬೇಕಾದ ನಿರ್ದಿಷ್ಟ ಹಂತ-ಹಂತದ ಸೂಚನೆಗಳ ಗುಂಪು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 552,
+    "englishWord": "Flowchart",
+    "kannadaWord": "ಫ್ಲೋಚಾರ್ಟ್",
+    "explanation": "ಅಲ್ಗಾರಿದಮ್ ಅಥವಾ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಪ್ರತಿನಿಧಿಸುವ ಹಂತ ಹಂತದ ರೇಖಾಚಿತ್ರ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 553,
+    "englishWord": "Compiler",
+    "kannadaWord": "ಕಂಪೈಲರ್",
+    "explanation": "ಮಾನವರು ಬರೆದ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಕೋಡ್ ಅನ್ನು ಕಂಪ್ಯೂಟರ್ ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ ಯಂತ್ರ ಭಾಷೆಗೆ ಒಟ್ಟಾರೆಯಾಗಿ ಪರಿವರ್ತಿಸುವ ತಂತ್ರಾಂಶ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 554,
+    "englishWord": "Interpreter",
+    "kannadaWord": "ಇಂಟರ್ಪ್ರಿಟರ್",
+    "explanation": "ಪ್ರೋಗ್ರಾಮ್‌ನ ಪ್ರತಿಯೊಂದು ಸಾಲನ್ನು ಒಂದೊಂದಾಗಿ ಅನುವಾದಿಸಿ ತಕ್ಷಣವೇ ಕಾರ್ಯಗತಗೊಳಿಸುವ ತಂತ್ರಾಂಶ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 555,
+    "englishWord": "Debugging",
+    "kannadaWord": "ಡಿಬಗ್ಗಿಂಗ್",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಪ್ರೋಗ್ರಾಮ್‌ನಲ್ಲಿರುವ ದೋಷಗಳನ್ನು (ಬಗ್‌ಗಳನ್ನು) ಹುಡುಕಿ ಸರಿಪಡಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 556,
+    "englishWord": "Malware",
+    "kannadaWord": "ಮಾಲ್‌ವೇರ್",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ಅಥವಾ ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಹಾನಿ ಮಾಡಲು ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಲಾದ ದುರುದ್ದೇಶಪೂರಿತ ಸಾಫ್ಟ್‌ವೇರ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 557,
+    "englishWord": "Firewall",
+    "kannadaWord": "ಫೈರ್‌ವಾಲ್",
+    "explanation": "ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಹೊರಗಿನಿಂದ ಬರುವ ಅನಧಿಕೃತ ಪ್ರವೇಶವನ್ನು ತಡೆಯಲು ಬಳಸುವ ಭದ್ರತಾ ವ್ಯವಸ್ಥೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 558,
+    "englishWord": "IP Address",
+    "kannadaWord": "ಐಪಿ ವಿಳಾಸ",
+    "explanation": "ಇಂಟರ್ನೆಟ್‌ಗೆ ಸಂಪರ್ಕಗೊಂಡಿರುವ ಪ್ರತಿಯೊಂದು ಸಾಧನವನ್ನು ಗುರುತಿಸಲು ಬಳಸುವ ವಿಶಿಷ್ಟ ಸಂಖ್ಯೆಗಳ ಸರಣಿ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 559,
+    "englishWord": "Router",
+    "kannadaWord": "ರೂಟರ್",
+    "explanation": "ವಿವಿಧ ಕಂಪ್ಯೂಟರ್ ನೆಟ್‌ವರ್ಕ್‌ಗಳ ನಡುವೆ ಡೇಟಾವನ್ನು ನಿರ್ದೇಶಿಸುವ ಮತ್ತು ರವಾನಿಸುವ ಸಾಧನ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 560,
+    "englishWord": "Switch",
+    "kannadaWord": "ಸ್ವಿಚ್",
+    "explanation": "ಒಂದೇ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿರುವ ಅನೇಕ ಕಂಪ್ಯೂಟರ್‌ಗಳನ್ನು ಪರಸ್ಪರ ಸಂಪರ್ಕಿಸಲು ಬಳಸುವ ಹಾರ್ಡ್‌ವೇರ್ ಸಾಧನ",
+    "subject": "Computer Science"
+  },
+  { "id": 561, "englishWord": "Microservices", "kannadaWord": "ಮೈಕ್ರೋಸರ್ವೀಸಸ್", "explanation": "ಒಂದು ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಸಣ್ಣ, ಸ್ವತಂತ್ರ ಸರ್ವೀಸ್‌ಗಳಾಗಿ ವಿಭಜಿಸುವ ಆರ್ಕಿಟೆಕ್ಚರ್", "subject": "Architecture" },
+  { "id": 562, "englishWord": "Mutation", "kannadaWord": "ಮ್ಯೂಟೇಶನ್", "explanation": "ಗ್ರಾಫ್‌ಕ್ವೆಎಲ್‌ನಲ್ಲಿ ಡೇಟಾ ಉಂದುರಿಸುವ ಅಥವಾ ಅಪ್‌ಡೇಟ್ ಮಾಡುವ ಕಾರ್ಯಾಚರಣೆ", "subject": "GraphQL" },
+  { "id": 563, "englishWord": "Normalization", "kannadaWord": "ನಾರ್ಮಲೈಜೇಶನ್", "explanation": "ಡೇಟಾಬೇಸ್‌ನಲ್ಲಿ ಡೇಟಾ ಪುನರಾವರ್ತನೆ ಕಡಿಮೆ ಮಾಡುವ ಪ್ರಕ್ರಿಯೆ", "subject": "Database" },
+  { "id": 564, "englishWord": "Observer", "kannadaWord": "ಅಬ್ಜರ್ವರ್", "explanation": "ಡೇಟಾ ಬದಲಾವಣೆಗಳನ್ನು ಗಮನಿಸಿ ಪ್ರತಿಕ್ರಿಯಿಸುವ ವಸ್ತು", "subject": "Design Pattern" },
+  { "id": 565, "englishWord": "Pagination", "kannadaWord": "ಪೇಜಿನೇಶನ್", "explanation": "ಉದ್ದದ ಡೇಟಾ ತಾಲಿಕೆಯನ್ನು ಪುಟಗಳಾಗಿ ವಿಭಜಿಸುವುದು", "subject": "UI/UX" },
+  { "id": 566, "englishWord": "PubSub", "kannadaWord": "ಪಬ್‌ಸಬ್", "explanation": "ಪಬ್ಲಿಷ್-ಸಬ್‌ಸ್ಕ್ರೈಬರ್ - ಸಂದೇಶ ವಿತರಣಾ ಮಾಡೆಲ್", "subject": "Messaging" },
+  { "id": 567, "englishWord": "Rate Limiting", "kannadaWord": "ರೇಟ್ ಲಿಮಿಟಿಂಗ್", "explanation": "API ಕರೆಗಳ ಸಂಖ್ಯೆಯನ್ನು ನಿಯಂತ್ರಿಸುವ ಸುರಕ್ಷತೆ ವ್ಯವಸ್ಥೆ", "subject": "API" },
+  { "id": 568, "englishWord": "Refactoring", "kannadaWord": "ರಿಫ್ಯಾಕ್ಟರಿಂಗ್", "explanation": "ಕೋಡ್ ಚಲನೆಯನ್ನು ಬದಲಾಯಿಸದೆ ಮೇಲ್ಮೇ ಸುಧಾರಿಸುವುದು", "subject": "Code Quality" },
+  { "id": 569, "englishWord": "Regex", "kannadaWord": "ರೆಗೆಕ್ಸ್", "explanation": "ರೆಗ್ಯುಲರ್ ಎಕ್ಸ್‌ಪ್ರೆಶನ್ - ಪ್ಯಾಟರ್ನ್ ಹೊಂದಾಣಿಕೆಗಾಗಿ", "subject": "Programming" },
+  { "id": 570, "englishWord": "Router", "kannadaWord": "ರೌಟರ್", "explanation": "URL ಆಧರಿಸಿ ಸೂಕ್ತ ಕಾಂಪೋನೆಂಟ್ ಅಥವಾ ಪೇಜ್ ಚುನಾಯಿಸುವ ವ್ಯವಸ್ಥೆ", "subject": "React" },
+  { "id": 571, "englishWord": "Sass", "kannadaWord": "ಸ್ಯಾಸ್", "explanation": "CSS ಪ್ರೀಪ್ರಾಸೆಸರ್ - ವೈಶಿಷ್ಟ್ಯಗಳೊಂದಿಗೆ CSS", "subject": "CSS" },
+  { "id": 572, "englishWord": "Schema", "kannadaWord": "ಸ್ಕೀಮಾ", "explanation": "ಡೇಟಾಬೇಸ್ ಅಥವಾ API ಯ ರಚನೆಯನ್ನು ವಿವರಿಸುವ ನಿರ್ದೇಶ", "subject": "Database" },
+  { "id": 573, "englishWord": "Scoped CSS", "kannadaWord": "ಸ್ಕೋಪ್ಡ್ ಸಿಎಸ್‌ಎಸ್", "explanation": "ಒಂದು ಕಾಂಪೋನೆಂಟ್‌ಗೆ ಮಾತ್ರ ಸೀಮಿತವಾಗಿರುವ CSS", "subject": "CSS" },
+  { "id": 574, "englishWord": "Semaphore", "kannadaWord": "ಸೆಮಾಫೋರ್", "explanation": "ಒಂದೇ ಸಮಯದಲ್ಲಿ ಕಾರ್ಯಾಚರಣೆಗಳ ಸಂಖ್ಯೆಯನ್ನು ನಿಯಂತ್ರಿಸುವ ಸಿಗ್ನಲ್", "subject": "Concurrency" },
+  { "id": 575, "englishWord": "Shallow Copy", "kannadaWord": "ಶ್ಯಾಲೋ ಕಾಪಿ", "explanation": "ಆಬ್ಜೆಕ್ಟ್‌ನ ಮೇಲ್ಮೇ ನಕಲು, ಆಂತರಿಕ ಆಬ್ಜೆಕ್ಟ್‌ಗಳು ಒಂದೇ", "subject": "JavaScript" },
+  { "id": 576, "englishWord": "Singleton", "kannadaWord": "ಸಿಂಗಲ್‌ಟನ್", "explanation": "ಒಂದು ಕ್ಲಾಸ್‌ನಿಂದ ಒಂದೇ ಇನ್‌ಸ್ಟಾನ್ಸ್ ಇರುವ ಡಿಸೈನ್ ಪ್ಯಾಟರ್ನ್", "subject": "Design Pattern" },
+  { "id": 577, "englishWord": "Skeleton Loading", "kannadaWord": "ಸ್ಕೆಲಿಟನ್ ಲೋಡಿಂಗ್", "explanation": "ಡೇಟಾ ಲೋಡ್ ಆಗುತ್ತಿರುವಾಗ ಗ್ರೇ ರೆಕ್ಟ್ಯಾಂಗಲ್‌ಗಳೊಂದಿಗೆ UI ತೋರಿಸುವುದು", "subject": "UI/UX" },
+  { "id": 578, "englishWord": "SPA", "kannadaWord": "ಎಸ್‌ಪಿಎ", "explanation": "ಸಿಂಗಲ್ ಪೇಜ್ ಅಪ್ಲಿಕೇಶನ್ - ಒಂದೇ HTML ಪೇಜ್‌ನಲ್ಲಿ ಎಲ್ಲಾ ಕಂಟೆಂಟ್", "subject": "Web Development" },
+  { "id": 579, "englishWord": "SSR", "kannadaWord": "ಎಸ್‌ಎಸ್‌ಆರ್", "explanation": "ಸರ್ವರ್ ಸೈಡ್ ರೆಂಡರಿಂಗ್ - ಸರ್ವರ್‌ನಲ್ಲಿ HTML ಜನರೇಟ್ ಮಾಡುವುದು", "subject": "Rendering" },
+  { "id": 580, "englishWord": "Strangler Pattern", "kannadaWord": "ಸ್ಟ್ರ್ಯಾಂಗ್ಲರ್ ಪ್ಯಾಟರ್ನ್", "explanation": "ಹಳೆಯ ಸಿಸ್ಟಮ್ ಅನ್ನು ಹೊಸ ಸಿಸ್ಟಮ್‌ನೊಂದಿಗೆ ಕ್ರಮೇಣ ಬದಲಾಯಿಸುವ ವಿಧಾನ", "subject": "Architecture" },
+  { "id": 581, "englishWord": "Ternary", "kannadaWord": "ಟರ್ನರಿ", "explanation": "ಒಂದು ಸಾಲಿನಲ್ಲಿ ಷರತ್ತು ಆಧಾರಿತ ಆಯ್ಕೆ ಮಾಡುವ ಆಪರೇಟರ್", "subject": "Programming" },
+  { "id": 582, "englishWord": "Throttle", "kannadaWord": "ಥ್ರಾಟಲ್", "explanation": "ನಿರ್ದಿಷ್ಟ ಸಮಯ अंतरಾಲದಲ್ಲಿ ಕಾರ್ಯಾಚರಣೆಯನ್ನು ಮಿತಿಗೊಳಿಸುವುದು", "subject": "Performance" },
+  { "id": 583, "englishWord": "Tree Shaking", "kannadaWord": "ಟ್ರೀ ಶೇಕಿಂಗ್", "explanation": "ಬಳಸದ ಕೋಡ್ ಅನ್ನು ಫೈನಲ್ ಬಂಡಲ್‌ನಿಂದ ತೆಗೆಯುವ ಆಪ್ಟಿಮೈಜೇಶನ್", "subject": "Build Tools" },
+  { "id": 584, "englishWord": "Type Guard", "kannadaWord": "ಟೈಪ್ ಗಾರ್ಡ್", "explanation": "ಟೈಪ್‌ಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲಿ ರನ್‌ಟೈಮ್‌ನಲ್ಲಿ ಟೈಪ್ ಪರಿಶೀಲನೆ ಮಾಡುವ ಫಂಕ್ಶನ್", "subject": "TypeScript" },
+  { "id": 585, "englishWord": "Union Type", "kannadaWord": "ಯೂನಿಯನ್ ಟೈಪ್", "explanation": "ಒಂದೇ ಚಲಕಕ್ಕೆ ಬಹು ಟೈಪ್‌ಗಳನ್ನು ಅನುಮತಿಸುವ ಟೈಪ್‌ಸ್ಕ್ರಿಪ್ಟ್ ಫೀಚರ್", "subject": "TypeScript" },
+  { "id": 586, "englishWord": "Validation", "kannadaWord": "ವ್ಯಾಲಿಡೇಶನ್", "explanation": "ಇನ್‌ಪುಟ್ ಡೇಟಾ ಸರಿಯಾಗಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸುವ ಪ್ರಕ್ರಿಯೆ", "subject": "Forms" },
+  { "id": 587, "englishWord": "Viewport", "kannadaWord": "ವ್ಯೂಪೋರ್ಟ್", "explanation": "ಬಳಕೆದಾರ ಡಿವೈಸ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ದೃಶ್ಯ ಭಾಗ", "subject": "CSS" },
+  { "id": 588, "englishWord": "WebAssembly", "kannadaWord": "ವೆಬ್‌ಅಸೆಂಬ್ಲಿ", "explanation": "ವೆಬ್ ಬ್ರೌಸರ್‌ಗಳಲ್ಲಿ ಹೈ ಪರ್ಫಾರ್ಮೆನ್ಸ್ ಕೋಡ್ ರನ್ ಮಾಡಲು ಬೈನರಿ ಇನ್‌ಸ್ಟ್ರಕ್ಷನ್ ಫಾರ್ಮ್ಯಾಟ್", "subject": "Performance" },
+  { "id": 589, "englishWord": "XState", "kannadaWord": "ಎಕ್ಸ್‌ಸ್ಟೇಟ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಮತ್ತು ಟೈಪ್‌ಸ್ಕ್ರಿಪ್ಟ್‌ಗಾಗಿ ಸ್ಟೇಟ್ ಮೆಷಿನ್ ಲೈಬ್ರರಿ", "subject": "State Machine" },
+  { "id": 590, "englishWord": "Zustand", "kannadaWord": "ಝುಸ್ಟ್ಯಾಂಡ್", "explanation": "ರಿಯಾಕ್ಟ್‌ಗಾಗಿ ಸರಳ ಸ್ಟೇಟ್ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್ ಲೈಬ್ರರಿ", "subject": "State Management" },
+  { "id": 591, "englishWord": "Circuit Breaker", "kannadaWord": "ಸರ್ಕ್ಯೂಟ್ ಬ್ರೇಕರ್", "explanation": "ಫೇಲ್ ಆಗುವ ಸರ್ವೀಸ್‌ಗಳಿಂದ ಸಿಸ್ಟಮ್ ರಕ್ಷಣೆಗಾಗಿ ಪ್ಯಾಟರ್ನ್", "subject": "Microservices" },
+  { "id": 592, "englishWord": "Data Pipeline", "kannadaWord": "ಡೇಟಾ ಪೈಪ್‌ಲೈನ್", "explanation": "ಡೇಟಾ ಸಂಗ್ರಹಣೆಯಿಂದ ವಿಶ್ಲೇಷಣೆಗೆ ಡೇಟಾ ಹರಿವಿನ ಪ್ರಕ್ರಿಯೆ", "subject": "Data Engineering" },
+  { "id": 593, "englishWord": "Eager Loading", "kannadaWord": "ಈಜರ್ ಲೋಡಿಂಗ್", "explanation": "ಸಂಬಂಧಿತ ಡೇಟಾವನ್ನು ಒಂದೇ ಕ್ವೇರಿಯಲ್ಲಿ ಲೋಡ್ ಮಾಡುವುದು", "subject": "Database" },
+  { "id": 594, "englishWord": "Feature Flag", "kannadaWord": "ಫೀಚರ್ ಫ್ಲ್ಯಾಗ್", "explanation": "ಫೀಚರ್ ಅನ್ನು ರಿಮೋಟ್‌ನಿಂದ ಆನ್/ಆಫ್ ಮಾಡುವ ಕಂಟ್ರೋಲ್", "subject": "Deployment" },
+  { "id": 595, "englishWord": "Graph Database", "kannadaWord": "ಗ್ರಾಫ್ ಡೇಟಾಬೇಸ್", "explanation": "ನೋಡ್‌ಗಳು ಮತ್ತು ರಿಲೇಶನ್‌ಶಿಪ್‌ಗಳೊಂದಿಗೆ ಡೇಟಾ ಸಂಗ್ರಹಿಸುವ ಡೇಟಾಬೇಸ್", "subject": "Database" },
+  { "id": 596, "englishWord": "Health Check", "kannadaWord": "ಹೆಲ್ತ್ ಚೆಕ್", "explanation": "ಸರ್ವೀಸ್ ಚಲನೆಯನ್ನು ಪರಿಶೀಲಿಸುವ ಎಂಡ್‌ಪಾಯಿಂಟ್", "subject": "DevOps" },
+  { "id": 597, "englishWord": "Immutable.js", "kannadaWord": "ಇಮ್ಯೂಟಬಲ್.ಜೆಎಸ್", "explanation": "ಪರ್ಫಾರ್ಮೆನ್ಸ್ ಆಪ್ಟಿಮೈಜ್ಡ್ ಅಚಲ ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್‌ಗಳ ಲೈಬ್ರರಿ", "subject": "JavaScript" },
+  { "id": 598, "englishWord": "Job Queue", "kannadaWord": "ಜಾಬ್ ಕ್ಯೂ", "explanation": "ಬ್ಯಾಕ್‌ಗ್ರೌಂಡ್ ಕಾರ್ಯಗಳನ್ನು ನಿರ್ವಹಿಸುವ ಕ್ಯೂ ಸಿಸ್ಟಮ್", "subject": "Backend" },
+  { "id": 599, "englishWord": "Lazy Loading", "kannadaWord": "ಲೇಝಿ ಲೋಡಿಂಗ್", "explanation": "ಅಗತ್ಯವಿದ್ದಾಗ ಮಾತ್ರ ಡೇಟಾ ಅಥವಾ ಕಾಂಪೋನೆಂಟ್ ಲೋಡ್ ಮಾಡುವುದು", "subject": "Performance" },
+  { "id": 600, "englishWord": "Message Broker", "kannadaWord": "ಮೆಸೇಜ್ ಬ್ರೋಕರ್", "explanation": "ಅಪ್ಲಿಕೇಶನ್‌ಗಳ ನಡುವೆ ಸಂದೇಶಗಳನ್ನು ವಿತರಿಸುವ ಮಧ್ಯಸ್ಥ", "subject": "Messaging" },
+  { "id": 601, "englishWord": "Neural Network", "kannadaWord": "ನ್ಯೂರಲ್ ನೆಟ್‌ವರ್ಕ್", "explanation": "ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ಮಾಡೆಲ್ ಲೇಯರ್‌ಗಳೊಂದಿಗೆ", "subject": "AI" },
+  { "id": 602, "englishWord": "Object Pool", "kannadaWord": "ಆಬ್ಜೆಕ್ಟ್ ಪೂಲ್", "explanation": "ಪುನಃಉಪಯೋಗಕ್ಕಾಗಿ ಆಬ್ಜೆಕ್ಟ್‌ಗಳ ಸಂಗ್ರಹ", "subject": "Optimization" },
+  { "id": 603, "englishWord": "Pessimistic Locking", "kannadaWord": "ಪೆಸಿಮಿಸ್ಟಿಕ್ ಲಾಕಿಂಗ್", "explanation": "ಡೇಟಾ ಸ್ಥಿರತೆಗಾಗಿ ರಿಜರ್ವೇಶನ್ ಮಾಡಿ ಲಾಕ್ ಮಾಡುವುದು", "subject": "Database" },
+  { "id": 604, "englishWord": "Query Optimization", "kannadaWord": "ಕ್ವೇರಿ ಆಪ್ಟಿಮೈಜೇಶನ್", "explanation": "SQL ಕ್ವೇರಿಗಳ ಸಮಯ ಮತ್ತು ಸಂಪನ್ಮೂಲ ಬಳಕೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು", "subject": "Database" },
+  { "id": 605, "englishWord": "Race Condition", "kannadaWord": "ರೇಸ್ ಕಂಡಿಶನ್", "explanation": "ಒಂದೇ ಸಮಯದಲ್ಲಿ ಬಹು ಥ್ರೆಡ್‌ಗಳು ಒಂದೇ ರಿಸೋರ್ಸ್ ಬಳಸುವಾಗ ಉಂಟಾಗುವ ಸಮಸ್ಯೆ", "subject": "Concurrency" },
+  { "id": 606, "englishWord": "Saga Pattern", "kannadaWord": "ಸಾಗಾ ಪ್ಯಾಟರ್ನ್", "explanation": "ಡಿಸ್ಟ್ರಿಬ್ಯೂಟೆಡ್ ಟ್ರಾನ್ಸಾಕ್ಷನ್‌ಗಳಿಗಾಗಿ ಕ್ವಾಲಿಫೈಡ್ ಪ್ಯಾಟರ್ನ್", "subject": "Microservices" },
+  { "id": 607, "englishWord": "Service Mesh", "kannadaWord": "ಸರ್ವೀಸ್ ಮೆಶ್", "explanation": "ಮೈಕ್ರೋಸರ್ವೀಸಸ್ ನಡುವೆ ಕಮ್ಯೂನಿಕೇಶನ್ ಲೇಯರ್", "subject": "Microservices" },
+  { "id": 608, "englishWord": "Transfer State", "kannadaWord": "ಟ್ರಾನ್ಸ್‌ಫರ್ ಸ್ಟೇಟ್", "explanation": "ಸರ್ವರ್‌ನಿಂದ ಕ್ಲೈಂಟ್‌ಗೆ ರೆಂಡರ್ಡ್ ಡೇಟಾ ಹಂಚಿಕೆ", "subject": "SSR" },
+  { "id": 609, "englishWord": "UseEffect", "kannadaWord": "ಯೂಸ್‌ಎಫೆಕ್ಟ್", "explanation": "ರಿಯಾಕ್ಟ್ ಹುಕ್ - ಸೈಡ್ ಎಫೆಕ್ಟ್‌ಗಳಿಗಾಗಿ", "subject": "React" },
+  { "id": 610, "englishWord": "Virtual Scrolling", "kannadaWord": "ವರ್ಚುಯಲ್ ಸ್ಕ್ರಾಲಿಂಗ್", "explanation": "ಉದ್ದದ ಲಿಸ್ಟ್‌ಗಳಲ್ಲಿ ದೃಶ್ಯ ಐಟಂಗಳನ್ನು ಮಾತ್ರ ರೆಂಡರ್ ಮಾಡುವುದು", "subject": "Performance" },
+  { "id": 611, "englishWord": "Web Worker", "kannadaWord": "ವೆಬ್ ವರ್ಕರ್", "explanation": "ಮೇನ್ ಥ್ರೆಡ್ ಅನ್ನು ಬ್ಲಾಕ್ ಮಾಡದೆ ಬ್ಯಾಕ್‌ಗ್ರೌಂಡ್‌ನಲ್ಲಿ ಕೋಡ್ ರನ್ ಮಾಡುವುದು", "subject": "JavaScript" },
+  { "id": 612, "englishWord": "XSS Prevention", "kannadaWord": "ಎಕ್ಸ್‌ಎಸ್‌ಎಸ್ ಪ್ರಿವೆನ್ಷನ್", "explanation": "ಕ್ರಾಸ್-ಸೈಟ್ ಸ್ಕ್ರಿಪ್ಟಿಂಗ್ ದಾಳಿಗಳನ್ನು ತಡೆಯುವ ವಿಧಾನಗಳು", "subject": "Security" },
+  { "id": 613, "englishWord": "YOLO", "kannadaWord": "ಯೋಲೋ", "explanation": "ಯೂ ಒನ್ಲಿ ಲಿವ್ ಓನ್ಸ್ - ಆಬ್ಜೆಕ್ಟ್ ಡಿಟೆಕ್ಷನ್ ಅಲ್ಗಾರಿದಮ್", "subject": "AI" },
+  { "id": 614, "englishWord": "Zero Downtime", "kannadaWord": "ಜೀರೋ ಡೌನ್‌ಟೈಮ್", "explanation": "ಡೆಪ್ಲಾಯ್‌ಮೆಂಟ್ ಸಮಯದಲ್ಲಿ ಸರ್ವೀಸ್ ಇಂಟರಪ್ಷನ್ ಇಲ್ಲದೆ", "subject": "DevOps" },
+  { "id": 615, "englishWord": "API Gateway", "kannadaWord": "ಎಪಿಐ ಗೇಟ್‌ವೇ", "explanation": "ಮೈಕ್ರೋಸರ್ವೀಸಸ್‌ಗೆ ಏಕೀಕೃತ ಪ್ರವೇಶ ಬಿಂದು", "subject": "Microservices" },
+  { "id": 616, "englishWord": "Blue-Green Deployment", "kannadaWord": "ಬ್ಲೂ-ಗ್ರೀನ್ ಡೆಪ್ಲಾಯ್‌ಮೆಂಟ್", "explanation": "ಎರಡು ಗುಪ್ತ ಸರ್ವರ್‌ಗಳೊಂದಿಗೆ ಜೀರೋ ಡೌನ್‌ಟೈಮ್ ಡೆಪ್ಲಾಯ್‌ಮೆಂಟ್", "subject": "DevOps" },
+  { "id": 617, "englishWord": "CQRS", "kannadaWord": "ಸಿಕ್ವಾರ್‌ಎಸ್", "explanation": "ಕಮಾಂಡ್ ಕ್ವೇರಿ ರೆಸ್ಪಾನ್ಸ್ ಸೆಗ್ರಿಗೇಶನ್ - ರೀಡ್/ರೈಟ್ ಆಪರೇಶನ್‌ಗಳನ್ನು ಬೇರ್ಪಡಿಸುವುದು", "subject": "Architecture" },
+  { "id": 618, "englishWord": "DynamoDB", "kannadaWord": "ಡೈನಾಮೋಡಿಬಿ", "explanation": "ಅಮೇಜಾನ್‌ನ ನೋ-ಸಿಕ್ವೆಲ್ ಡೇಟಾಬೇಸ್ ಸರ್ವೀಸ್", "subject": "Database" },
+  { "id": 619, "englishWord": "Event Sourcing", "kannadaWord": "ಈವೆಂಟ್ ಸೋರ್ಸಿಂಗ್", "explanation": "ಅಪ್ಲಿಕೇಶನ್ ಸ್ಟೇಟ್ ಅನ್ನು ಈವೆಂಟ್ ಸರಣಿಯಾಗಿ ಸಂಗ್ರಹಿಸುವುದು", "subject": "Architecture" },
+  { "id": 620, "englishWord": "Fastify", "kannadaWord": "ಫಾಸ್ಟಿಫೈ", "explanation": "ಹೈ ಪರ್ಫಾರ್ಮೆನ್ಸ್ ವೆಬ್ ಫ್ರೇಮ್‌ವರ್ಕ್ ನೋಡ್.ಜೆಎಸ್‌ಗಾಗಿ", "subject": "Backend" },
+  {
+    "id": 621,
+    "englishWord": "Sun",
+    "kannadaWord": "ಸೂರ್ಯ",
+    "explanation": "ನಮ್ಮ ಸೌರವ್ಯೂಹದ ಕೇಂದ್ರದಲ್ಲಿರುವ ಮತ್ತು ಭೂಮಿಗೆ ಬೆಳಕು ನೀಡುವ ನಕ್ಷತ್ರ",
+    "subject": "Science"
+  },
+  {
+    "id": 622,
+    "englishWord": "Moon",
+    "kannadaWord": "ಚಂದ್ರ",
+    "explanation": "ಭೂಮಿಯ ಸುತ್ತ ಸುತ್ತುವ ಏಕೈಕ ನೈಸರ್ಗಿಕ ಉಪಗ್ರಹ",
+    "subject": "Science"
+  },
+  {
+    "id": 623,
+    "englishWord": "Water",
+    "kannadaWord": "ನೀರು",
+    "explanation": "ಎಲ್ಲಾ ಜೀವಿಗಳ ಉಳಿವಿಗೂ ಅತ್ಯಗತ್ಯವಾದ ಬಣ್ಣವಿಲ್ಲದ ಮತ್ತು ರುಚಿಯಿಲ್ಲದ ದ್ರವ",
+    "subject": "Science"
+  },
+  {
+    "id": 624,
+    "englishWord": "Air",
+    "kannadaWord": "ಗಾಳಿ",
+    "explanation": "ಭೂಮಿಯನ್ನು ಸುತ್ತುವರೆದಿರುವ ಮತ್ತು ಉಸಿರಾಡಲು ಅಗತ್ಯವಾದ ಅನಿಲಗಳ ಮಿಶ್ರಣ",
+    "subject": "Science"
+  },
+  {
+    "id": 625,
+    "englishWord": "Star",
+    "kannadaWord": "ನಕ್ಷತ್ರ",
+    "explanation": "ರಾತ್ರಿ ಆಕಾಶದಲ್ಲಿ ಮಿನುಗುವ ಪ್ರಕಾಶಮಾನವಾದ ಬಿಸಿ ಅನಿಲಗಳ ಆಕಾಶಕಾಯ",
+    "subject": "Science"
+  },
+  {
+    "id": 626,
+    "englishWord": "Plant",
+    "kannadaWord": "ಸಸ್ಯ",
+    "explanation": "ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಬಳಸಿ ತಮ್ಮದೇ ಆದ ಆಹಾರವನ್ನು ತಯಾರಿಸುವ ಜೀವಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 627,
+    "englishWord": "Animal",
+    "kannadaWord": "ಪ್ರಾಣಿ",
+    "explanation": "ಸಸ್ಯಗಳನ್ನು ಅಥವಾ ಇತರ ಜೀವಿಗಳನ್ನು ತಿನ್ನುವ ಮೂಲಕ ಜೀವಿಸುವ ಜೀವಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 628,
+    "englishWord": "Earth",
+    "kannadaWord": "ಭೂಮಿ",
+    "explanation": "ನಾವು ವಾಸಿಸುವ ಮತ್ತು ಸೌರವ್ಯೂಹದ ಮೂರನೇ ಗ್ರಹ",
+    "subject": "Science"
+  },
+  {
+    "id": 629,
+    "englishWord": "Light",
+    "kannadaWord": "ಬೆಳಕು",
+    "explanation": "ಕತ್ತಲೆಯಲ್ಲಿ ವಸ್ತುಗಳನ್ನು ನೋಡಲು ನಮಗೆ ಸಹಾಯ ಮಾಡುವ ಶಕ್ತಿಯ ರೂಪ",
+    "subject": "Science"
+  },
+  {
+    "id": 630,
+    "englishWord": "Sound",
+    "kannadaWord": "ಶಬ್ದ",
+    "explanation": "ವಸ್ತುಗಳ ಕಂಪನದಿಂದ ಉಂಟಾಗುವ ಮತ್ತು ಕಿವಿಗೆ ಕೇಳಿಸುವ ತರಂಗಗಳು",
+    "subject": "Science"
+  },
+  {
+    "id": 631,
+    "englishWord": "Number",
+    "kannadaWord": "ಸಂಖ್ಯೆ",
+    "explanation": "ಎಣಿಸಲು ಅಥವಾ ಅಳೆಯಲು ಬಳಸುವ ಗಣಿತದ ಮೂಲಭೂತ ಮೌಲ್ಯ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 632,
+    "englishWord": "Addition",
+    "kannadaWord": "ಸಂಕಲನ",
+    "explanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಸಂಖ್ಯೆಗಳನ್ನು ಒಟ್ಟುಗೂಡಿಸುವ ಗಣಿತದ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 633,
+    "englishWord": "Subtraction",
+    "kannadaWord": "ವ್ಯವಕಲನ",
+    "explanation": "ಒಂದು ಸಂಖ್ಯೆಯಿಂದ ಮತ್ತೊಂದು ಸಂಖ್ಯೆಯನ್ನು ಕಳೆಯುವ ಗಣಿತದ ಕ್ರಿಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 634,
+    "englishWord": "Multiplication",
+    "kannadaWord": "ಗುಣಾಕಾರ",
+    "explanation": "ಒಂದೇ ಸಂಖ್ಯೆಯನ್ನು ಪದೇ ಪದೇ ಕೂಡಿಸುವ ಗಣಿತದ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 635,
+    "englishWord": "Division",
+    "kannadaWord": "ಭಾಗಾಕಾರ",
+    "explanation": "ಒಂದು ಸಂಖ್ಯೆಯನ್ನು ಸಮಾನ ಭಾಗಗಳಾಗಿ ವಿಂಗಡಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 636,
+    "englishWord": "Point",
+    "kannadaWord": "ಬಿಂದು",
+    "explanation": "ಗಣಿತದಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಸ್ಥಾನವನ್ನು ಸೂಚಿಸುವ ಚಿಕ್ಕ ಗುರುತು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 637,
+    "englishWord": "Line",
+    "kannadaWord": "ರೇಖೆ",
+    "explanation": "ಎರಡು ದಿಕ್ಕುಗಳಲ್ಲಿಯೂ ಅನಂತವಾಗಿ ವಿಸ್ತರಿಸುವ ನೇರವಾದ ಮಾರ್ಗ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 638,
+    "englishWord": "Circle",
+    "kannadaWord": "ವೃತ್ತ",
+    "explanation": "ಕೇಂದ್ರ ಬಿಂದುವಿನಿಂದ ಸಮಾನ ಅಂತರದಲ್ಲಿರುವ ಸಂಪೂರ್ಣ ದುಂಡಗಿನ ಆಕಾರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 639,
+    "englishWord": "Triangle",
+    "kannadaWord": "ತ್ರಿಭುಜ",
+    "explanation": "ಮೂರು ಬಾಹುಗಳು ಮತ್ತು ಮೂರು ಮೂಲೆಗಳನ್ನು ಹೊಂದಿರುವ ಆಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 640,
+    "englishWord": "Square",
+    "kannadaWord": "ಚೌಕ",
+    "explanation": "ನಾಲ್ಕು ಸಮಾನ ಬಾಹುಗಳು ಮತ್ತು ನಾಲ್ಕು ಸಮಾನ ಕೋನಗಳನ್ನು ಹೊಂದಿರುವ ಆಕೃತಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 641,
+    "englishWord": "Money",
+    "kannadaWord": "ಹಣ",
+    "explanation": "ವಸ್ತುಗಳನ್ನು ಖರೀದಿಸಲು ಮತ್ತು ಸೇವೆಗಳಿಗೆ ಪಾವತಿಸಲು ಬಳಸುವ ನಾಣ್ಯ ಅಥವಾ ನೋಟುಗಳು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 642,
+    "englishWord": "Bank",
+    "kannadaWord": "ಬ್ಯಾಂಕ್",
+    "explanation": "ಹಣವನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಲು ಮತ್ತು ಸಾಲ ನೀಡಲು ಇರುವ ಅಧಿಕೃತ ಹಣಕಾಸು ಸಂಸ್ಥೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 643,
+    "englishWord": "Shop",
+    "kannadaWord": "ಅಂಗಡಿ",
+    "explanation": "ಜನರಿಗೆ ಅಗತ್ಯವಿರುವ ವಸ್ತುಗಳನ್ನು ಮಾರಾಟ ಮಾಡುವ ಸ್ಥಳ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 644,
+    "englishWord": "Price",
+    "kannadaWord": "ಬೆಲೆ",
+    "explanation": "ವಸ್ತುವೊಂದನ್ನು ಖರೀದಿಸಲು ನಾವು ನೀಡಬೇಕಾದ ಹಣದ ಮೊತ್ತ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 645,
+    "englishWord": "Buyer",
+    "kannadaWord": "ಖರೀದಿದಾರ",
+    "explanation": "ಹಣವನ್ನು ನೀಡಿ ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ವಸ್ತುಗಳನ್ನು ಕೊಂಡುಕೊಳ್ಳುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 646,
+    "englishWord": "Seller",
+    "kannadaWord": "ಮಾರಾಟಗಾರ",
+    "explanation": "ಹಣಕ್ಕಾಗಿ ಇತರರಿಗೆ ವಸ್ತುಗಳನ್ನು ಅಥವಾ ಸೇವೆಗಳನ್ನು ಕೊಡುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 647,
+    "englishWord": "Market",
+    "kannadaWord": "ಮಾರುಕಟ್ಟೆ",
+    "explanation": "ಖರೀದಿದಾರರು ಮತ್ತು ಮಾರಾಟಗಾರರು ಒಟ್ಟುಗೂಡಿ ವ್ಯಾಪಾರ ಮಾಡುವ ಸ್ಥಳ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 648,
+    "englishWord": "Profit",
+    "kannadaWord": "ಲಾಭ",
+    "explanation": "ವಸ್ತುವನ್ನು ಕೊಂಡ ಬೆಲೆಗಿಂತ ಹೆಚ್ಚಿನ ಬೆಲೆಗೆ ಮಾರಿದಾಗ ಸಿಗುವ ಹೆಚ್ಚುವರಿ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 649,
+    "englishWord": "Loss",
+    "kannadaWord": "ನಷ್ಟ",
+    "explanation": "ವಸ್ತುವನ್ನು ಕೊಂಡ ಬೆಲೆಗಿಂತ ಕಡಿಮೆ ಬೆಲೆಗೆ ಮಾರಿದಾಗ ಉಂಟಾಗುವ ಹಣದ ಕೊರತೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 650,
+    "englishWord": "Goods",
+    "kannadaWord": "ಸರಕು",
+    "explanation": "ಬಳಸಲು ಅಥವಾ ವ್ಯಾಪಾರ ಮಾಡಲು ಉತ್ಪಾದಿಸಲಾದ ಭೌತಿಕ ವಸ್ತುಗಳು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 651,
+    "englishWord": "Computer",
+    "kannadaWord": "ಗಣಕಯಂತ್ರ",
+    "explanation": "ಮಾಹಿತಿಯನ್ನು ಸ್ವೀಕರಿಸಿ, ಲೆಕ್ಕಾಚಾರ ಮಾಡಿ ಫಲಿತಾಂಶ ನೀಡುವ ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಯಂತ್ರ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 652,
+    "englishWord": "Keyboard",
+    "kannadaWord": "ಕೀಲಿಮಣೆ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ಅಕ್ಷರಗಳು ಮತ್ತು ಸಂಖ್ಯೆಗಳನ್ನು ಟೈಪ್ ಮಾಡಲು ಬಳಸುವ ಸಾಧನ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 653,
+    "englishWord": "Mouse",
+    "kannadaWord": "ಮೌಸ್",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಪರದೆಯ ಮೇಲಿನ ಬಾಣದ ಗುರುತನ್ನು (ಕರ್ಸರ್) ಚಲಿಸಲು ಬಳಸುವ ಸಾಧನ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 654,
+    "englishWord": "Screen",
+    "kannadaWord": "ಪರದೆ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿರುವ ಮಾಹಿತಿಯನ್ನು ಚಿತ್ರಗಳು ಅಥವಾ ಪಠ್ಯದ ರೂಪದಲ್ಲಿ ತೋರಿಸುವ ಭಾಗ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 655,
+    "englishWord": "Data",
+    "kannadaWord": "ದತ್ತಾಂಶ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ನೀಡಲಾಗುವ ಮತ್ತು ಅದು ಸಂಗ್ರಹಿಸುವ ಯಾವುದೇ ರೀತಿಯ ಮಾಹಿತಿ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 656,
+    "englishWord": "File",
+    "kannadaWord": "ಕಡತ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಹೆಸರಿನಡಿ ಶೇಖರಿಸಿಟ್ಟಿರುವ ಮಾಹಿತಿಯ ಗುಂಪು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 657,
+    "englishWord": "Folder",
+    "kannadaWord": "ಕಡತಕೋಶ",
+    "explanation": "ಅನೇಕ ಫೈಲ್‌ಗಳನ್ನು ವ್ಯವಸ್ಥಿತವಾಗಿ ಒಟ್ಟಿಗೆ ಇರಿಸಲು ಬಳಸುವ ಕಂಪ್ಯೂಟರ್‌ನ ಜಾಗ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 658,
+    "englishWord": "Internet",
+    "kannadaWord": "ಅಂತರ್ಜಾಲ",
+    "explanation": "ಪ್ರಪಂಚದಾದ್ಯಂತದ ಕಂಪ್ಯೂಟರ್‌ಗಳನ್ನು ಪರಸ್ಪರ ಸಂಪರ್ಕಿಸುವ ಬೃಹತ್ ಜಾಲಬಂಧ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 659,
+    "englishWord": "Password",
+    "kannadaWord": "ಗುಪ್ತಪದ",
+    "explanation": "ನಿಮ್ಮ ಖಾತೆ ಅಥವಾ ಮಾಹಿತಿಯನ್ನು ಇತರರು ನೋಡದಂತೆ ತಡೆಯಲು ಬಳಸುವ ರಹಸ್ಯ ಪದ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 660,
+    "englishWord": "User",
+    "kannadaWord": "ಬಳಕೆದಾರ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್, ಮೊಬೈಲ್ ಅಥವಾ ಯಾವುದೇ ತಂತ್ರಾಂಶವನ್ನು ಉಪಯೋಗಿಸುವ ವ್ಯಕ್ತಿ",
+    "subject": "Computer Science"
+  },
+  { "id": 661, "englishWord": "Canary Release", "kannadaWord": "ಕ್ಯಾನರಿ ರಿಲೀಸ್", "explanation": "ಹೊಸ ವರ್ಷನ್ ಅನ್ನು ಕೆಲವು ಬಳಕೆದಾರರಿಗೆ ಮಾತ್ರ ಬಿಡುಗಡೆ ಮಾಡುವುದು", "subject": "DevOps" },
+  { "id": 662, "englishWord": "Code Splitting", "kannadaWord": "ಕೋಡ್ ಸ್ಪ್ಲಿಟ್ಟಿಂಗ್", "explanation": "ಬಂಡಲ್ ಅನ್ನು ಚಿಕ್ಕ ಭಾಗಗಳಾಗಿ ವಿಭಜಿಸಿ ಲೇಝಿ ಲೋಡಿಂಗ್ ಮಾಡುವುದು", "subject": "Performance" },
+  { "id": 663, "englishWord": "Dark Mode", "kannadaWord": "ಡಾರ್ಕ್ ಮೋಡ್", "explanation": "ಕಪ್ಪು ಹಿನ್ನೆಲೆಯೊಂದಿಗೆ ಬಿಳಿ ಟೆಕ್ಸ್ಟ್ UI ಥೀಮ್", "subject": "UI/UX" },
+  { "id": 664, "englishWord": "Edge Computing", "kannadaWord": "ಎಡ್ಜ್ ಕಂಪ್ಯೂಟಿಂಗ್", "explanation": "ಡೇಟಾ ಸೋರ್ಸ್ ಸಮೀಪದಲ್ಲಿ ಕಂಪ್ಯೂಟೇಶನ್ ಮಾಡುವುದು", "subject": "Cloud" },
+  { "id": 665, "englishWord": "Feature Store", "kannadaWord": "ಫೀಚರ್ ಸ್ಟೋರ್", "explanation": "ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ಮಾಡೆಲ್‌ಗಳಿಗೆ ಫೀಚರ್‌ಗಳನ್ನು ಸಂಗ್ರಹಿಸುವ ಕೇಂದ್ರೀಕೃತ ರಿಪಾಜಿಟರಿ", "subject": "ML Ops" },
+  { "id": 666, "englishWord": "Gatsby", "kannadaWord": "ಗ್ಯಾಟ್ಸ್‌ಬೈ", "explanation": "ರಿಯಾಕ್ಟ್ ಆಧಾರಿತ ಸ್ಟ್ಯಾಟಿಕ್ ಸೈಟ್ ಜನರೇಟರ್", "subject": "Static Site" },
+  { "id": 667, "englishWord": "Hystrix", "kannadaWord": "ಹಿಸ್ಟ್ರಿಕ್ಸ್", "explanation": "ನೆಟ್‌ಫ್ಲಿಕ್ಸ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಫಾಲ್ಟ್ ಟಾಲರೆನ್ಸ್ ಲೈಬ್ರರಿ", "subject": "Microservices" },
+  { "id": 668, "englishWord": "Infinite Scroll", "kannadaWord": "ಇನ್ಫಿನಿಟ್ ಸ್ಕ್ರಾಲ್", "explanation": "ಸ್ಕ್ರಾಲ್ ಮಾಡುತ್ತಿರುವಂತೆ ಡೇಟಾ ಲೋಡ್ ಆಗುವ UI ಪ್ಯಾಟರ್ನ್", "subject": "UI/UX" },
+  { "id": 669, "englishWord": "Jamstack", "kannadaWord": "ಜ್ಯಾಮ್‌ಸ್ಟ್ಯಾಕ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್, API, ಮಾರ್ಕ್‌ಡೌನ್ - ಸ್ಟ್ಯಾಟಿಕ್ ಸೈಟ್ ಆರ್ಕಿಟೆಕ್ಚರ್", "subject": "Architecture" },
+  { "id": 670, "englishWord": "Knex.js", "kannadaWord": "ನೆಕ್ಸ್.ಜೆಎಸ್", "explanation": "SQL ಡೇಟಾಬೇಸ್‌ಗಳಿಗಾಗಿ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಕ್ವೇರಿ ಬಿಲ್ಡರ್", "subject": "Database" },
+  { "id": 671, "englishWord": "Lighthouse", "kannadaWord": "ಲೈಟ್‌ಹೌಸ್", "explanation": "ಗೂಗಲ್‌ನ ವೆಬ್ ಪೇಜ್ ಆಡಿಟ್, ಪರ್ಫಾರ್ಮೆನ್ಸ್ ಮತ್ತು SEO ಟೂಲ್", "subject": "Performance" },
+  { "id": 672, "englishWord": "MERN Stack", "kannadaWord": "ಮೆರ್ನ್ ಸ್ಟ್ಯಾಕ್", "explanation": "ಮಾಂಗೋಡಿಬಿ, ಎಕ್ಸ್‌ಪ್ರೆಸ್, ರಿಯಾಕ್ಟ್, ನೋಡ್.ಜೆಎಸ್ - ಫುಲ್‌ಸ್ಟ್ಯಾಕ್ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್", "subject": "Full Stack" },
+  { "id": 673, "englishWord": "NestJS", "kannadaWord": "ನೆಸ್ಟ್‌ಜೆಎಸ್", "explanation": "ನೋಡ್.ಜೆಎಸ್‌ಗಾಗಿ ಪ್ರಗತಿಪರ ನೋಡ್.ಜೆಎಸ್ ಫ್ರೇಮ್‌ವರ್ಕ್", "subject": "Backend" },
+  { "id": 674, "englishWord": "Optimistic Update", "kannadaWord": "ಆಪ್ಟಿಮಿಸ್ಟಿಕ್ ಅಪ್‌ಡೇಟ್", "explanation": "UI ಅನ್ನು ತಕ್ಷಣ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ ನಂತರ ಸರ್ವರ್ ರಿಸ್ಪಾನ್ಸ್ ಪರಿಶೀಲಿಸುವುದು", "subject": "UI" },
+  { "id": 675, "englishWord": "PWA", "kannadaWord": "ಪಿಡಬ್ಲ್ಯೂಎ", "explanation": "ಪ್ರೋಗ್ರೆಸಿವ್ ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್ - ನೇಟಿವ್ ಅಪ್ ಲೈಕ್ ಎಕ್ಸ್‌ಪೀರಿಯನ್ಸ್", "subject": "Web Development" },
+  { "id": 676, "englishWord": "Query Cache", "kannadaWord": "ಕ್ವೇರಿ ಕ್ಯಾಶ್", "explanation": "ಹೊಂದಿಕೊಳ್ಳುವ ಕ್ವೇರಿ ರಿಸಲ್ಟ್‌ಗಳನ್ನು ತಾತ್ಕಾಲಿಕ ಸಂಗ್ರಹ", "subject": "Database" },
+  { "id": 677, "englishWord": "React Query", "kannadaWord": "ರಿಯಾಕ್ಟ್ ಕ್ವೇರಿ", "explanation": "ಸರ್ವರ್ ಸ್ಟೇಟ್ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್ ಲೈಬ್ರರಿ ರಿಯಾಕ್ಟ್‌ಗಾಗಿ", "subject": "Data Fetching" },
+  { "id": 678, "englishWord": "Sentry", "kannadaWord": "ಸೆಂಟ್ರಿ", "explanation": "ರಿಯಲ್-ಟೈಮ್ ಎರರ್ ಟ್ರ್ಯಾಕಿಂಗ್ ಮತ್ತು ಪರ್ಫಾರ್ಮೆನ್ಸ್ ಮಾನಿಟರಿಂಗ್", "subject": "Monitoring" },
+  { "id": 679, "englishWord": "Supabase", "kannadaWord": "ಸುಪಾಬೇಸ್", "explanation": "ಓಪನ್ ಸೋರ್ಸ್ ಫೈರ್‌ಬೇಸ್ ಆಲ್ಟರ್ನೇಟಿವ್ - PostgreSQL ಆಧಾರಿತ", "subject": "Backend" },
+  { "id": 680, "englishWord": "TanStack Query", "kannadaWord": "ಟ್ಯಾನ್‌ಸ್ಟ್ಯಾಕ್ ಕ್ವೇರಿ", "explanation": "ಸರ್ವರ್ ಸ್ಟೇಟ್ ಸಿಂಕ್ ಮತ್ತು ಕ್ಯಾಶಿಂಗ್ ಲೈಬ್ರರಿ", "subject": "Data Fetching" },
+  { "id": 681, "englishWord": "Unocss", "kannadaWord": "ಉನೋಸಿಎಸ್‌ಎಸ್", "explanation": "ಇನ್‌ಸ್ಟಂಟ್ ಆನ್-ಡಿಮಾಂಡ್ ಅಟಾಮಿಕ್ CSS ಇಂಜಿನ್", "subject": "CSS" },
+  { "id": 682, "englishWord": "Vitest", "kannadaWord": "ವಿಟೆಸ್ಟ್", "explanation": "ವೈಟ್ ನೇಟಿವ್ ಫಾಸ್ಟ್ ಟೆಸ್ಟಿಂಗ್ ಫ್ರೇಮ್‌ವರ್ಕ್", "subject": "Testing" },
+  { "id": 683, "englishWord": "Web Vitals", "kannadaWord": "ವೆಬ್ ವೈಟಲ್ಸ್", "explanation": "ಗೂಗಲ್ ಮೆಟ್ರಿಕ್ಸ್ - ಯೂಜರ್ ಎಕ್ಸ್‌ಪೀರಿಯನ್ಸ್ ಮಾಪನ", "subject": "Performance" },
+  { "id": 684, "englishWord": "XSS Filter", "kannadaWord": "ಎಕ್ಸ್‌ಎಸ್‌ಎಸ್ ಫಿಲ್ಟರ್", "explanation": "ಸ್ಕ್ರಿಪ್ಟ್ ಇನ್‌ಜೆಕ್ಷನ್ ತಡೆಯುವ ಸುರಕ್ಷತಾ ಫಿಲ್ಟರ್", "subject": "Security" },
+  { "id": 685, "englishWord": "Yup", "kannadaWord": "ಯಪ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಸ್ಕೀಮಾ ಬಿಲ್ಡರ್ ಫಾರ್ ವ್ಯಾಲಿಡೇಶನ್", "subject": "Validation" },
+  { "id": 686, "englishWord": "Zod", "kannadaWord": "ಝೋಡ್", "explanation": "ಟೈಪ್‌ಸ್ಕ್ರಿಪ್ಟ್-ಮೊದಲ್ ಸ್ಕೀಮಾ ವ್ಯಾಲಿಡೇಶನ್ ಲೈಬ್ರರಿ", "subject": "Validation" },
+  { "id": 687, "englishWord": "A/B Testing", "kannadaWord": "ಎ/ಬಿ ಟೆಸ್ಟಿಂಗ್", "explanation": "ಎರಡು ವರ್ಷನ್‌ಗಳನ್ನು ಹೋಲಿಕೆ ಮಾಡಿ ಇದು ಉತ್ತಮ ಎಂದು ಕಂಡುಹಿಡಿಯುವುದು", "subject": "Analytics" },
+  { "id": 688, "englishWord": "Bundle Analyzer", "kannadaWord": "ಬಂಡಲ್ ಅನಲೈಜರ್", "explanation": "ಬಂಡಲ್ ಆಕಾರ ಮತ್ತು ಕಂಟೆಂಟ್ ವಿಶ್ಲೇಷಣೆ ಟೂಲ್", "subject": "Build Tools" },
+  { "id": 689, "englishWord": "CDN", "kannadaWord": "ಸಿಡಿಎನ್", "explanation": "ಕಂಟೆಂಟ್ ಡೆಲಿವರಿ ನೆಟ್‌ವರ್ಕ್ - ಸ್ಟ್ಯಾಟಿಕ್ ಅಸೆಟ್‌ಗಳ ಝಡ್ ಡೆಲಿವರಿ", "subject": "Performance" },
+  { "id": 690, "englishWord": "Dapr", "kannadaWord": "ಡ್ಯಾಪ್ರ್", "explanation": "ಡಿಸ್ಟ್ರಿಬ್ಯೂಟೆಡ್ ಅಪ್ಲಿಕೇಶನ್ ರನ್‌ಟೈಮ್ - ಮೈಕ್ರೋಸರ್ವೀಸಸ್ ಫಾರ್ ಎಲ್ಲಾ ಭಾಷೆಗಳು", "subject": "Microservices" },
+  { "id": 691, "englishWord": "E2E Testing", "kannadaWord": "ಇ2ಇ ಟೆಸ್ಟಿಂಗ್", "explanation": "ಎಂಡ್-ಟು-ಎಂಡ್ ಟೆಸ್ಟಿಂಗ್ - ಯೂಜರ್ ಜರ್ನಿ ಸಂಪೂರ್ಣ ಪರಿಶೀಲನೆ", "subject": "Testing" },
+  { "id": 692, "englishWord": "Figma Tokens", "kannadaWord": "ಫಿಗ್ಮಾ ಟೋಕನ್‌ಗಳು", "explanation": "ಡಿಸೈನ್ ಸಿಸ್ಟಮ್‌ನಲ್ಲಿ ಪುನಃಉಪಯೋಗಿಸಬಹುದಾದ ಮೌಲ್ಯಗಳು", "subject": "Design" },
+  { "id": 693, "englishWord": "GraphCMS", "kannadaWord": "ಗ್ರಾಫ್‌ಸಿಎಮ್‌ಎಸ್", "explanation": "ಹೆಡ್‌ಲೆಸ್ CMS ಗ್ರಾಫ್‌ಕ್ವೆಎಲ್ API ಒಂದಿಗೆ", "subject": "CMS" },
+  { "id": 694, "englishWord": "Hot Module Replacement", "kannadaWord": "ಹಾಟ್ ಮಾಡ್ಯೂಲ್ ರಿಪ್ಲೇಸ್‌ಮೆಂಟ್", "explanation": "ಡೆವಲಪ್‌ಮೆಂಟ್ ಸಮಯದಲ್ಲಿ ಮಾಡ್ಯೂಲ್ ಬದಲಾವಣೆ ತಕ್ಷಣ UI ಅಪ್‌ಡೇಟ್", "subject": "Build Tools" },
+  { "id": 695, "englishWord": "Image Optimization", "kannadaWord": "ಇಮೇಜ್ ಆಪ್ಟಿಮೈಜೇಶನ್", "explanation": "ಇಮೇಜ್ ಫೈಲ್ ಆಕಾರ ಕಡಿಮೆ ಮಾಡಿ ಲೋಡಿಂಗ್ ಸಮಯ ಸುಧಾರಿಸುವುದು", "subject": "Performance" },
+  { "id": 696, "englishWord": "Jest", "kannadaWord": "ಜೆಸ್ಟ್", "explanation": "ಫೇಸ್‌ಬುಕ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಟೆಸ್ಟಿಂಗ್ ಫ್ರೇಮ್‌ವರ್ಕ್", "subject": "Testing" },
+  { "id": 697, "englishWord": "K6", "kannadaWord": "ಕೆ6", "explanation": "ಓಪನ್ ಸೋರ್ಸ್ ಲೋಡ್ ಟೆಸ್ಟಿಂಗ್ ಟೂಲ್ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲಿ", "subject": "Performance" },
+  { "id": 698, "englishWord": "Lerna", "kannadaWord": "ಲರ್ನಾ", "explanation": "ಮಾನೋರೆಪೊ ಮ್ಯಾನೇಜ್ ಮಾಡುವ ಟೂಲ್ ಬಹು ಪ್ಯಾಕೇಜ್ ರಿಪಾಜಿಟರಿಗಳಿಗೆ", "subject": "Monorepo" },
+  { "id": 699, "englishWord": "Motion One", "kannadaWord": "ಮೋಶನ್ ವನ್", "explanation": "ವೆಬ್ ಅನಿಮೇಶನ್‌ಗಳಿಗಾಗಿ ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಆಧಾರಿತ ಲೈಬ್ರರಿ", "subject": "Animation" },
+  { "id": 700, "englishWord": "Nx", "kannadaWord": "ಎನ್‌ಎಕ್ಸ್", "explanation": "ಸ್ಕೇಲಬಲ್ ವರ್ಕ್‌ಸ್ಪೇಸ್ ಆಪ್ಟಿಮೈಜರ್ ಮಾನೋರೆಪೋಗಳಿಗೆ", "subject": "Monorepo" },
+  {
+    "id": 701,
+    "englishWord": "Tree",
+    "kannadaWord": "ಮರ",
+    "explanation": "ದೊಡ್ಡದಾಗಿ ಬೆಳೆಯುವ ಮತ್ತು ಗಟ್ಟಿಯಾದ ಕಾಂಡವನ್ನು ಹೊಂದಿರುವ ಸಸ್ಯ",
+    "subject": "Science"
+  },
+  {
+    "id": 702,
+    "englishWord": "Leaf",
+    "kannadaWord": "ಎಲೆ",
+    "explanation": "ಸಸ್ಯಗಳಿಗೆ ಆಹಾರ ತಯಾರಿಸುವ ಹಸಿರು ಬಣ್ಣದ ಭಾಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 703,
+    "englishWord": "Seed",
+    "kannadaWord": "ಬೀಜ",
+    "explanation": "ಹೊಸ ಸಸ್ಯವನ್ನು ಬೆಳೆಸಲು ಮಣ್ಣಿನಲ್ಲಿ ಬಿತ್ತುವ ಸಣ್ಣ ವಸ್ತು",
+    "subject": "Science"
+  },
+  {
+    "id": 704,
+    "englishWord": "Root",
+    "kannadaWord": "ಬೇರು",
+    "explanation": "ಮಣ್ಣಿನೊಳಗಿದ್ದು ಗಿಡಕ್ಕೆ ನೀರು ಮತ್ತು ಆಧಾರ ನೀಡುವ ಸಸ್ಯದ ಭಾಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 705,
+    "englishWord": "Cloud",
+    "kannadaWord": "ಮೋಡ",
+    "explanation": "ಆಕಾಶದಲ್ಲಿ ತೇಲುವ ನೀರಿನ ಹನಿಗಳ ಅಥವಾ ಮಂಜುಗಡ್ಡೆಯ ಗುಂಪು",
+    "subject": "Science"
+  },
+  {
+    "id": 706,
+    "englishWord": "Rain",
+    "kannadaWord": "ಮಳೆ",
+    "explanation": "ಮೋಡಗಳಿಂದ ಭೂಮಿಯ ಮೇಲೆ ಬೀಳುವ ನೀರಿನ ಹನಿಗಳು",
+    "subject": "Science"
+  },
+  {
+    "id": 707,
+    "englishWord": "Wind",
+    "kannadaWord": "ಗಾಳಿ",
+    "explanation": "ಭೂಮಿಯ ಮೇಲ್ಮೈಯಲ್ಲಿ ಚಲಿಸುವ ವಾಯು",
+    "subject": "Science"
+  },
+  {
+    "id": 708,
+    "englishWord": "Heat",
+    "kannadaWord": "ಶಾಖ",
+    "explanation": "ಬೆಂಕಿ ಅಥವಾ ಸೂರ್ಯನಿಂದ ಬರುವ ಬಿಸಿಯಾದ ಅನುಭವ",
+    "subject": "Science"
+  },
+  {
+    "id": 709,
+    "englishWord": "Cold",
+    "kannadaWord": "ಚಳಿ",
+    "explanation": "ಶಾಖವಿಲ್ಲದ ಅಥವಾ ತಣ್ಣಗಿರುವ ಸ್ಥಿತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 710,
+    "englishWord": "Ice",
+    "kannadaWord": "ಮಂಜುಗಡ್ಡೆ",
+    "explanation": "ನೀರು ತಣ್ಣಗಾಗಿ ಘನೀಭವಿಸಿದ ಕಠಿಣ ರೂಪ",
+    "subject": "Science"
+  },
+  {
+    "id": 711,
+    "englishWord": "Size",
+    "kannadaWord": "ಗಾತ್ರ",
+    "explanation": "ವಸ್ತುವೊಂದು ಎಷ್ಟು ದೊಡ್ಡದಾಗಿದೆ ಅಥವಾ ಚಿಕ್ಕದಾಗಿದೆ ಎಂಬ ಅಳತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 712,
+    "englishWord": "Shape",
+    "kannadaWord": "ಆಕಾರ",
+    "explanation": "ವಸ್ತುವಿನ ಹೊರಗಿನ ರೂಪ ಅಥವಾ ವಿನ್ಯಾಸ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 713,
+    "englishWord": "Length",
+    "kannadaWord": "ಉದ್ದ",
+    "explanation": "ವಸ್ತುವೊಂದು ಒಂದು ತುದಿಯಿಂದ ಮತ್ತೊಂದು ತುದಿಗೆ ಎಷ್ಟು ದೂರವಿದೆ ಎಂಬ ಅಳತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 714,
+    "englishWord": "Width",
+    "kannadaWord": "ಅಗಲ",
+    "explanation": "ವಸ್ತುವೊಂದು ಎಷ್ಟು ವಿಶಾಲವಾಗಿದೆ ಎಂಬ ಅಳತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 715,
+    "englishWord": "Height",
+    "kannadaWord": "ಎತ್ತರ",
+    "explanation": "ವಸ್ತುವೊಂದು ಕೆಳಗಿನಿಂದ ಮೇಲಕ್ಕೆ ಎಷ್ಟು ಉದ್ದವಾಗಿದೆ ಎಂಬ ಅಳತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 716,
+    "englishWord": "Weight",
+    "kannadaWord": "ತೂಕ",
+    "explanation": "ವಸ್ತುವೊಂದು ಎಷ್ಟು ಭಾರವಾಗಿದೆ ಎಂಬ ಅಳತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 717,
+    "englishWord": "Time",
+    "kannadaWord": "ಸಮಯ",
+    "explanation": "ಗಡಿಯಾರದಲ್ಲಿ ಅಳೆಯುವ ಘಟನೆಗಳ ನಿರಂತರ ಹರಿವು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 718,
+    "englishWord": "Day",
+    "kannadaWord": "ದಿನ",
+    "explanation": "ಸೂರ್ಯೋದಯದಿಂದ ಸೂರ್ಯಾಸ್ತದವರೆಗಿನ ಅಥವಾ 24 ಗಂಟೆಗಳ ಕಾಲಾವಧಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 719,
+    "englishWord": "Month",
+    "kannadaWord": "ತಿಂಗಳು",
+    "explanation": "ವರ್ಷದ 12 ಭಾಗಗಳಲ್ಲಿ ಒಂದು, ಸುಮಾರು 30 ದಿನಗಳ ಅವಧಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 720,
+    "englishWord": "Year",
+    "kannadaWord": "ವರ್ಷ",
+    "explanation": "ಭೂಮಿ ಸೂರ್ಯನನ್ನು ಒಮ್ಮೆ ಸುತ್ತಲು ತೆಗೆದುಕೊಳ್ಳುವ 365 ದಿನಗಳ ಕಾಲ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 721,
+    "englishWord": "Coin",
+    "kannadaWord": "ನಾಣ್ಯ",
+    "explanation": "ಹಣವಾಗಿ ಬಳಸುವ ಲೋಹದ ಸಣ್ಣ ದುಂಡಗಿನ ತುಂಡು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 722,
+    "englishWord": "Cash",
+    "kannadaWord": "ನಗದು",
+    "explanation": "ನೋಟುಗಳು ಮತ್ತು ನಾಣ್ಯಗಳ ರೂಪದಲ್ಲಿರುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 723,
+    "englishWord": "Bill",
+    "kannadaWord": "ರಸೀದಿ ಚೀಟಿ",
+    "explanation": "ಖರೀದಿಸಿದ ವಸ್ತುಗಳಿಗೆ ನೀಡಬೇಕಾದ ಹಣದ ವಿವರವುಳ್ಳ ಚೀಟಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 724,
+    "englishWord": "Card",
+    "kannadaWord": "ಕಾರ್ಡ್",
+    "explanation": "ಹಣ ಪಾವತಿಸಲು ಬ್ಯಾಂಕ್ ನೀಡುವ ಪ್ಲಾಸ್ಟಿಕ್ ಚೀಟಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 725,
+    "englishWord": "Pay",
+    "kannadaWord": "ಪಾವತಿ",
+    "explanation": "ಖರೀದಿಸಿದ ವಸ್ತುವಿಗೆ ಅಥವಾ ಸೇವೆಗೆ ಹಣ ಕೊಡುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 726,
+    "englishWord": "Buy",
+    "kannadaWord": "ಖರೀದಿ",
+    "explanation": "ಹಣವನ್ನು ನೀಡಿ ವಸ್ತುವನ್ನು ಕೊಂಡುಕೊಳ್ಳುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 727,
+    "englishWord": "Sell",
+    "kannadaWord": "ಮಾರಾಟ",
+    "explanation": "ಹಣವನ್ನು ಪಡೆದುಕೊಂಡು ವಸ್ತುವನ್ನು ಬೇರೆಯವರಿಗೆ ಕೊಡುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 728,
+    "englishWord": "Cost",
+    "kannadaWord": "ವೆಚ್ಚ",
+    "explanation": "ವಸ್ತುವನ್ನು ತಯಾರಿಸಲು ಅಥವಾ ಖರೀದಿಸಲು ತಗಲುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 729,
+    "englishWord": "Debt",
+    "kannadaWord": "ಸಾಲ",
+    "explanation": "ಬೇರೆಯವರಿಂದ ಪಡೆದ ಮತ್ತು ಹಿಂದಿರುಗಿಸಬೇಕಾದ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 730,
+    "englishWord": "Rent",
+    "kannadaWord": "ಬಾಡಿಗೆ",
+    "explanation": "ಮನೆ ಅಥವಾ ವಸ್ತುವನ್ನು ಬಳಸಿದ್ದಕ್ಕಾಗಿ ನಿಯಮಿತವಾಗಿ ನೀಡುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 731,
+    "englishWord": "Key",
+    "kannadaWord": "ಕೀಲಿ",
+    "explanation": "ಅಕ್ಷರಗಳನ್ನು ಟೈಪ್ ಮಾಡಲು ಕೀಬೋರ್ಡ್ ಮೇಲಿರುವ ಬಟನ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 732,
+    "englishWord": "Click",
+    "kannadaWord": "ಕ್ಲಿಕ್",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಏನನ್ನಾದರೂ ಆಯ್ಕೆ ಮಾಡಲು ಮೌಸ್ ಗುಂಡಿಯನ್ನು ಒತ್ತುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 733,
+    "englishWord": "Link",
+    "kannadaWord": "ಕೊಂಡಿ (ಲಿಂಕ್)",
+    "explanation": "ಒಂದು ವೆಬ್‌ಪುಟದಿಂದ ಮತ್ತೊಂದಕ್ಕೆ ಹೋಗಲು ಒತ್ತುವ ಡಿಜಿಟಲ್ ಕೊಂಡಿ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 734,
+    "englishWord": "Web",
+    "kannadaWord": "ವೆಬ್",
+    "explanation": "ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಮಾಹಿತಿಯನ್ನು ಹುಡುಕುವ ಮತ್ತು ನೋಡುವ ವ್ಯವಸ್ಥೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 735,
+    "englishWord": "Page",
+    "kannadaWord": "ಪುಟ",
+    "explanation": "ಅಂತರ್ಜಾಲದಲ್ಲಿ ಮಾಹಿತಿಯನ್ನು ತೋರಿಸುವ ಒಂದು ಪರದೆ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 736,
+    "englishWord": "Text",
+    "kannadaWord": "ಪಠ್ಯ",
+    "explanation": "ಓದಲು ಮತ್ತು ಬರೆಯಲು ಬಳಸುವ ಅಕ್ಷರಗಳು ಮತ್ತು ಪದಗಳು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 737,
+    "englishWord": "Image",
+    "kannadaWord": "ಚಿತ್ರ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಅಥವಾ ಮೊಬೈಲ್ ಪರದೆಯ ಮೇಲೆ ಕಾಣುವ ಫೋಟೋ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 738,
+    "englishWord": "Video",
+    "kannadaWord": "ವೀಡಿಯೊ",
+    "explanation": "ಚಲಿಸುವ ಚಿತ್ರಗಳು ಮತ್ತು ಶಬ್ದಗಳನ್ನು ಒಳಗೊಂಡಿರುವ ಮಾಧ್ಯಮ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 739,
+    "englishWord": "Chat",
+    "kannadaWord": "ಚಾಟ್",
+    "explanation": "ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸಿ ಇತರರೊಂದಿಗೆ ಮಾತನಾಡುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 740,
+    "englishWord": "Mail",
+    "kannadaWord": "ಅಂಚೆ (ಮೈಲ್)",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಮೂಲಕ ಇತರರಿಗೆ ಕಳುಹಿಸುವ ಡಿಜಿಟಲ್ ಪತ್ರ",
+    "subject": "Computer Science"
+  },
+  { "id": 741, "englishWord": "Apple", "kannadaWord": "ಆಪಲ್", "explanation": "ಹಸು ರಂಗಿನ ಫಲ", "subject": "Fruit" },
+  { "id": 742, "englishWord": "Book", "kannadaWord": "ಪುಸ್ತಕ", "explanation": "ಓದಲು ಬಳಸುವ ಬರೆದ ಪುಟಗಳು", "subject": "Stationery" },
+  { "id": 743, "englishWord": "Cat", "kannadaWord": "ಬೆಕ್ಕು", "explanation": "ಮೃಗಣ್ಣು ಹೊಂದಿರುವ ಬಿಳ್ಳಿ ಪ್ರಾಣಿ", "subject": "Animal" },
+  { "id": 744, "englishWord": "Dog", "kannadaWord": "ನಾಯಿ", "explanation": "ಮನೆಯಲ್ಲಿ ಬೆಳೆಸುವ ನಂಬಿಕಸ್ಥ ಪ್ರಾಣಿ", "subject": "Animal" },
+  { "id": 745, "englishWord": "House", "kannadaWord": "ಮನೆ", "explanation": "ವಾಸಿಸಲು ಬಳಸುವ ಚಟ್ಟೆ", "subject": "Building" },
+  { "id": 746, "englishWord": "Car", "kannadaWord": "ಕಾರು", "explanation": "ನಾಲ್ಕು ಚಕ್ರಗಳ ರಚನೆಯಾಗಿ ಓಡುವ ಯಾನ", "subject": "Vehicle" },
+  { "id": 747, "englishWord": "Water", "kannadaWord": "ನೀರು", "explanation": "ಬೇಕಿರುವ ದ್ರವ", "subject": "Liquid" },
+  { "id": 748, "englishWord": "Food", "kannadaWord": "ಆಹಾರ", "explanation": "ಬದುಕುವುದಕ್ಕೆ ತಿನ್ನುವ ವಸ್ತುಗಳು", "subject": "Eating" },
+  { "id": 749, "englishWord": "School", "kannadaWord": "ಶಾಲೆ", "explanation": "ಅಧ್ಯಯನ ಮಾಡಲು ಹೋಗುವ ಸ್ಥಳ", "subject": "Education" },
+  { "id": 750, "englishWord": "Teacher", "kannadaWord": "ಶಿಕ್ಷಕ", "explanation": "ಇತರರಿಗೆ ಓದುಹೇಳುವವರು", "subject": "Profession" },
+  { "id": 751, "englishWord": "Student", "kannadaWord": "ವಿದ್ಯಾರ್ಥಿ", "explanation": "ಅಧ್ಯಯನ ಮಾಡುವವರು", "subject": "Education" },
+  { "id": 752, "englishWord": "Mother", "kannadaWord": "ತಾಯಿ", "explanation": "ಬಾಲಕನನ್ನು ಹೊಟ್ಟೆಯಲ್ಲಿ ಹೊರುವವರು", "subject": "Family" },
+  { "id": 753, "englishWord": "Father", "kannadaWord": "ತಂದೆ", "explanation": "ಬಾಲಕನನ್ನು ಸಂರಕ್ಷಿಸುವವರು", "subject": "Family" },
+  { "id": 754, "englishWord": "Brother", "kannadaWord": "ಸಹೋದರ", "explanation": "ಒಂದೇ ತಾಯಿ-ತಂದೆಯ ಬಾಲಕ", "subject": "Family" },
+  { "id": 755, "englishWord": "Sister", "kannadaWord": "ಸಹೋದರಿ", "explanation": "ಒಂದೇ ತಾಯಿ-ತಂದೆಯ ಹುಡುಗಿ", "subject": "Family" },
+  { "id": 756, "englishWord": "Sun", "kannadaWord": "ಸೂರ್ಯ", "explanation": "ಆಕಾಶದಲ್ಲಿ ಬೆಳಕು ನೀಡುವ ಗೋಳ", "subject": "Nature" },
+  { "id": 757, "englishWord": "Moon", "kannadaWord": "ಚಂದ್ರ", "explanation": "ರಾತ್ರಿ ಗೋಳ ಬೆಳಕು ನೀಡುವವರು", "subject": "Nature" },
+  { "id": 758, "englishWord": "Tree", "kannadaWord": "ಮರ", "explanation": "ಭೂಮಿಯಿಂದ ಬೆಳೆಯುವ ದೊಡ್ಡ ಸಸ್ಯ", "subject": "Nature" },
+  { "id": 759, "englishWord": "Flower", "kannadaWord": "ಹೂವು", "explanation": "ಸಸ್ಯದಲ್ಲಿ ಬಣ್ಣದ ತುದಿಗೆ", "subject": "Nature" },
+  { "id": 760, "englishWord": "Bird", "kannadaWord": "ಪಕ್ಷಿ", "explanation": "ಹಾರಿ ತೊಡಗುವ ಪ್ರಾಣಿ", "subject": "Animal" },
+  { "id": 761, "englishWord": "Fish", "kannadaWord": "ಮೀನು", "explanation": "ನೀರಿನಲ್ಲಿ ಬೆಳೆಯುವ ಪ್ರಾಣಿ", "subject": "Animal" },
+  { "id": 762, "englishWord": "Red", "kannadaWord": "ಕೆಂಪು", "explanation": "ಗುಲಾಬಿ ರಂಗು", "subject": "Color" },
+  { "id": 763, "englishWord": "Blue", "kannadaWord": "ನೀಲಿ", "explanation": "ಆಕಾಶದ ರಂಗು", "subject": "Color" },
+  { "id": 764, "englishWord": "Green", "kannadaWord": "ಹಸಿರು", "explanation": "ಮರಗಳ ರಂಗು", "subject": "Color" },
+  { "id": 765, "englishWord": "Yellow", "kannadaWord": "ಹಳದಿ", "explanation": "ಸೂರ್ಯನ ರಂಗು", "subject": "Color" },
+  { "id": 766, "englishWord": "Big", "kannadaWord": "ಪెರಿಯ", "explanation": "ಹೆಚ್ಚು ಆಕಾರ ಹೊಂದಿರುವ", "subject": "Size" },
+  { "id": 767, "englishWord": "Small", "kannadaWord": "ಚಿಕ್ಕ", "explanation": "ಕಡಿಮೆ ಆಕಾರ ಹೊಂದಿರುವ", "subject": "Size" },
+  { "id": 768, "englishWord": "Happy", "kannadaWord": "సಂತೋಷ", "explanation": "ಮನಸ್ಸು ಖುಷಿಯಾಗಿರುವ", "subject": "Emotion" },
+  { "id": 769, "englishWord": "Sad", "kannadaWord": "ದುಃಖ", "explanation": "ಮನಸ್ಸು ಕಣ್ಣೀರು ಒಣ್ಣಾಗಿರುವ", "subject": "Emotion" },
+  { "id": 770, "englishWord": "One", "kannadaWord": "ಒಂದು", "explanation": "ಮೊದಲ ಸಂಖ್ಯೆ", "subject": "Number" },
+  { "id": 771, "englishWord": "Two", "kannadaWord": "ಇರಡು", "explanation": "ಎರಡು ಸಂಖ್ಯೆ", "subject": "Number" },
+  { "id": 772, "englishWord": "Three", "kannadaWord": "ಮೂರು", "explanation": "ಮೂನನೇ ಸಂಖ್ಯೆ", "subject": "Number" },
+  { "id": 773, "englishWord": "Four", "kannadaWord": "ನಾಲ್ಕು", "explanation": "ನಾಲ್ಕನೇ ಸಂಖ್ಯೆ", "subject": "Number" },
+  { "id": 774, "englishWord": "Five", "kannadaWord": "ಐದು", "explanation": "ಐದನೇ ಸಂಖ್ಯೆ", "subject": "Number" },
+  { "id": 775, "englishWord": "Eat", "kannadaWord": "ತಿನ್ನು", "explanation": "ಬಾಯಿಗೆ ಹಾಕಿ ಮೇಳಿಸುವುದು", "subject": "Action" },
+  { "id": 776, "englishWord": "Drink", "kannadaWord": "ಕುಡಿಯು", "explanation": "ಬಾಯಿಗೆ ಹಾಕಿ ಗಂಟಲಿನ ಮೂಲಕ ಕಳುಹಿಸುವುದು", "subject": "Action" },
+  { "id": 777, "englishWord": "Run", "kannadaWord": "ದೋಡು", "explanation": "ತ್ವರಿತವಾಗಿ ಓಡುವುದು", "subject": "Action" },
+  { "id": 778, "englishWord": "Walk", "kannadaWord": "ನಡೆಯು", "explanation": "ಒಂದು ಒಂದು ಕಾಲು ಇಡುವುದು", "subject": "Action" },
+  { "id": 779, "englishWord": "Sleep", "kannadaWord": "ಬೆಳಕು", "explanation": "ಕಣ್ಣು ಮುಚ್ಚಿ ಶರೀರ ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದು", "subject": "Action" },
+  { "id": 780, "englishWord": "Play", "kannadaWord": "ಆಟ", "explanation": "ಸಂತೋಷಕ್ಕಾಗಿ ಆಟ ಆಡುವುದು", "subject": "Action" },
+  { "id": 781, "englishWord": "Read", "kannadaWord": "ಓದು", "explanation": "ಅಕ್ಷರಗಳನ್ನು ಗುರುತಿಸಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು", "subject": "Action" },
+  { "id": 782, "englishWord": "Write", "kannadaWord": "ಸಾಲು", "explanation": "ಕಾಗದದ ಮೇಲೆ ಅಕ್ಷರ ಬರೆಯುವುದು", "subject": "Action" },
+  { "id": 783, "englishWord": "Good", "kannadaWord": "좋다", "explanation": "ಉತ್ತಮ, ಒಳ್ಳೆಯದು", "subject": "Quality" },
+  { "id": 784, "englishWord": "Bad", "kannadaWord": "ಕೆಟ್ಟ", "explanation": "ಹೆಚ್ಚು ಒಳ್ಳೆಯಲ್ಲದದ್ದು", "subject": "Quality" },
+  { "id": 785, "englishWord": "Hot", "kannadaWord": "ಬಿಸಿ", "explanation": "ಅಂಧಕಾರ ಹೊಂದಿರುವ", "subject": "Temperature" },
+  { "id": 786, "englishWord": "Cold", "kannadaWord": "ಚಳಿ", "explanation": "ಬೆಚ್ಚಗಿನದು", "subject": "Temperature" },
+  { "id": 787, "englishWord": "New", "kannadaWord": "ಹೊಸ", "explanation": "ಹೊಸದಾಗಿ ಬಂದದ್ದು", "subject": "Time" },
+  { "id": 788, "englishWord": "Old", "kannadaWord": "ಹಳೆ", "explanation": "ಹಿಂದಿನದು", "subject": "Time" },
+  { "id": 789, "englishWord": "Day", "kannadaWord": "ದಿನ", "explanation": "ಸೂರ್ಯೋದಯದಿಂದ ಸೂರ್ಯಾಸ್ತದವರೆಗಿನ ಸಮಯ", "subject": "Time" },
+  { "id": 790, "englishWord": "Night", "kannadaWord": "ರಾತ್ರಿ", "explanation": "ಅಂಧಕಾರ ಸಮಯ", "subject": "Time" },
+  { "id": 791, "englishWord": "Morning", "kannadaWord": "ಬೆಳಗ್ಗೆ", "explanation": "ಸೂರ್ಯೋದಯ ಸಮಯ", "subject": "Time" },
+  { "id": 792, "englishWord": "Evening", "kannadaWord": "ಸಂಜೆ", "explanation": "ಸೂರ್ಯಾಸ್ತ ಸಮಯ", "subject": "Time" },
+  { "id": 793, "englishWord": "Yes", "kannadaWord": "ಹೌದು", "explanation": "ಒಪ್ಪುದ್ದು", "subject": "Agreement" },
+  { "id": 794, "englishWord": "No", "kannadaWord": "ಇಲ್ಲ", "explanation": "ಒಪ್ಪದಿರುವುದು", "subject": "Agreement" },
+  { "id": 795, "englishWord": "Thank", "kannadaWord": "ಧನ್ಯವಾದಗಳು", "explanation": "ಸಹಾಯಕ್ಕೆ ಕೃತಜ್ಞತೆ ತಿಳಿಸುವುದು", "subject": "Politeness" },
+  { "id": 796, "englishWord": "Please", "kannadaWord": "ದಯವಿಟ್ಟು", "explanation": "ಕೇಳಿಕೊಳ್ಳುವಾಗ ಬಳಸುವ ಪದ", "subject": "Politeness" },
+  { "id": 797, "englishWord": "Hello", "kannadaWord": "ನಮಸ್ಕಾರ", "explanation": "ಭೇಟಿಯಾಗುವಾಗ ಹೇಳುವ ಪದ", "subject": "Greeting" },
+  { "id": 798, "englishWord": "Goodbye", "kannadaWord": "ವಿದಾಯ", "explanation": "ಬೇರ್ಪಡುವಾಗ ಹೇಳುವ ಪದ", "subject": "Greeting" },
+  { "id": 799, "englishWord": "Name", "kannadaWord": "ಹೆಸರು", "explanation": "ಗುರುತಿಸಲು ಬಳಸುವ ಪದ", "subject": "Identity" },
+  { "id": 800, "englishWord": "Friend", "kannadaWord": "ಸ್ನೇಹಿತ", "explanation": "ಒಟ್ಟಿಗೆ ಆಟ ಆಡುವವರು", "subject": "Relationship" },
+  { "id": 801, "englishWord": "Doctor", "kannadaWord": "ಡಾಕ್ಟರ್", "explanation": "ಅನಾರೋಗ್ಯಕ್ಕೆ ಔಷಧಿ ನೀಡುವವರು", "subject": "Profession" },
+  { "id": 802, "englishWord": "Hospital", "kannadaWord": "ಆಸ್ಪತ್ರೆ", "explanation": "ಅನಾರೋಗ್ಯ ಚಿಕಿತ್ಸೆಗೆ ಹೋಗುವ ಸ್ಥಳ", "subject": "Building" },
+  { "id": 803, "englishWord": "Money", "kannadaWord": "ಹಣ", "explanation": "ಪರ್ಚುರೆ ಮಾಡಲು ಬಳಸುವ ಕಾಗದ ಅಥವಾ ನಾಣ್ಯ", "subject": "Economy" },
+  { "id": 804, "englishWord": "Shop", "kannadaWord": "ಕடೆ", "explanation": "ವಸ್ತುಗಳನ್ನು ಖರೀದಿಸುವ ಸ್ಥಳ", "subject": "Business" },
+  { "id": 805, "englishWord": "Road", "kannadaWord": "ರಸ್ತೆ", "explanation": "ಯಾನಗಳು ಓಡುವ ಮಾರ್ಗ", "subject": "Infrastructure" },
+  { "id": 806, "englishWord": "City", "kannadaWord": "ನಗರ", "explanation": "ಬಹು ಜನಸಂಖ್ಯೆಯ ಸ್ಥಳ", "subject": "Place" },
+  { "id": 807, "englishWord": "Village", "kannadaWord": "ಗ್ರಾಮ", "explanation": "ಕಡಿಮೆ ಜನಸಂಖ್ಯೆಯ ಸ್ಥಳ", "subject": "Place" },
+  { "id": 808, "englishWord": "Park", "kannadaWord": "ಪಾರ್ಕ್", "explanation": "ಮರಗಳು ಮತ್ತು ಆಟದ ಸ್ಥಳ", "subject": "Place" },
+  { "id": 809, "englishWord": "Table", "kannadaWord": "ಗುಡ್ಡೆ", "explanation": "ಊಟ ಮಾಡಲು ಬಳಸುವ ಚತುರ್ಭುಜ", "subject": "Furniture" },
+  { "id": 810, "englishWord": "Chair", "kannadaWord": "ಕುರ್ಚಿ", "explanation": "ಕುಳಿತುಕೊಳ್ಳಲು ಬಳಸುವ", "subject": "Furniture" },
+  { "id": 811, "englishWord": "Bed", "kannadaWord": "ಹಾಸು", "explanation": "ಬೆಳಕುವುದಕ್ಕೆ ಬಳಸುವ", "subject": "Furniture" },
+  { "id": 812, "englishWord": "Door", "kannadaWord": "ಕತ್ತಲು", "explanation": "ಮನೆಗೆ ಪ್ರವೇಶ ಮಾಡಲು ಬಳಸುವ", "subject": "Building" },
+  { "id": 813, "englishWord": "Window", "kannadaWord": "ಜೋಡಣೆ", "explanation": "ಬೆಳಕು ಮತ್ತು ಗಾಳಿ ಬರುವ ಸ್ಥಳ", "subject": "Building" },
+  { "id": 814, "englishWord": "Light", "kannadaWord": "ಬೆಳಕು", "explanation": "ಅಂಧಕಾರ ದೂರ ಮಾಡುವುದು", "subject": "Utility" },
+  { "id": 815, "englishWord": "Fan", "kannadaWord": "ಅಂಗಡಿ", "explanation": "ಗಾಳಿ ತುಂಬುವ ಯಂತ್ರ", "subject": "Appliance" },
+  { "id": 816, "englishWord": "TV", "kannadaWord": "ಟಿವಿ", "explanation": "ತಿಲಿವಿಷನ್ - ಚಿತ್ರ ಮತ್ತು ಧ್ವನಿ ತೋರಿಸುವ ಯಂತ್ರ", "subject": "Entertainment" },
+  { "id": 817, "englishWord": "Phone", "kannadaWord": "ಫೋನ್", "explanation": "ಸಂನಾದಿಸಲು ಬಳಸುವ ಯಂತ್ರ", "subject": "Communication" },
+  { "id": 818, "englishWord": "Computer", "kannadaWord": "ಕಂಪ್ಯೂಟರ್", "explanation": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಗಣನೀಯ ಯಂತ್ರ", "subject": "Technology" },
+  { "id": 819, "englishWord": "Pen", "kannadaWord": "ಪೆನ್", "explanation": "ಸಾಲುವುದಕ್ಕೆ ಬಳಸುವ", "subject": "Stationery" },
+  { "id": 820, "englishWord": "Pencil", "kannadaWord": "ಪೆನ್ಸಿಲ್", "explanation": "ಒತ್ತು ಮಾಡಿ ಬರೆಯುವ ಉಪಕರಣ", "subject": "Stationery" },
+  {
+    "id": 821,
+    "englishWord": "Cell",
+    "kannadaWord": "ಜೀವಕೋಶ",
+    "explanation": "ಜೀವಿಗಳ ರಚನೆ ಮತ್ತು ಕಾರ್ಯದ ಮೂಲಭೂತ ಘಟಕ",
+    "subject": "Science"
+  },
+  {
+    "id": 822,
+    "englishWord": "Tissue",
+    "kannadaWord": "ಅಂಗಾಂಶ",
+    "explanation": "ಒಂದೇ ರೀತಿಯ ಕಾರ್ಯವನ್ನು ನಿರ್ವಹಿಸುವ ಜೀವಕೋಶಗಳ ಗುಂಪು",
+    "subject": "Science"
+  },
+  {
+    "id": 823,
+    "englishWord": "Organ",
+    "kannadaWord": "ಅಂಗ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಕಾರ್ಯವನ್ನು ಮಾಡುವ ಅಂಗಾಂಶಗಳ ಸಮೂಹ (ಉದಾಹರಣೆಗೆ: ಹೃದಯ)",
+    "subject": "Science"
+  },
+  {
+    "id": 824,
+    "englishWord": "Blood",
+    "kannadaWord": "ರಕ್ತ",
+    "explanation": "ದೇಹದಾದ್ಯಂತ ಆಮ್ಲಜನಕ ಮತ್ತು ಪೋಷಕಾಂಶಗಳನ್ನು ಸಾಗಿಸುವ ಕೆಂಪು ದ್ರವ",
+    "subject": "Science"
+  },
+  {
+    "id": 825,
+    "englishWord": "Heart",
+    "kannadaWord": "ಹೃದಯ",
+    "explanation": "ದೇಹದಾದ್ಯಂತ ರಕ್ತವನ್ನು ಪಂಪ್ ಮಾಡುವ ಪ್ರಮುಖ ಅಂಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 826,
+    "englishWord": "Brain",
+    "kannadaWord": "ಮೆದುಳು",
+    "explanation": "ಆಲೋಚನೆ ಮತ್ತು ದೇಹದ ಕಾರ್ಯಗಳನ್ನು ನಿಯಂತ್ರಿಸುವ ತಲೆಯೊಳಗಿನ ಅಂಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 827,
+    "englishWord": "Lung",
+    "kannadaWord": "ಶ್ವಾಸಕೋಶ",
+    "explanation": "ಉಸಿರಾಡಲು ಸಹಾಯ ಮಾಡುವ ಎದೆಯೊಳಗಿನ ಅಂಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 828,
+    "englishWord": "Stomach",
+    "kannadaWord": "ಜಠರ",
+    "explanation": "ತಿಂದ ಆಹಾರವನ್ನು ಜೀರ್ಣಿಸಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುವ ಅಂಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 829,
+    "englishWord": "Skin",
+    "kannadaWord": "ಚರ್ಮ",
+    "explanation": "ದೇಹದ ಹೊರಭಾಗವನ್ನು ಆವರಿಸಿರುವ ಮತ್ತು ರಕ್ಷಿಸುವ ಹೊದಿಕೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 830,
+    "englishWord": "Bone",
+    "kannadaWord": "ಮೂಳೆ",
+    "explanation": "ದೇಹಕ್ಕೆ ಆಕಾರ ನೀಡುವ ಅಸ್ಥಿಪಂಜರದ ಗಟ್ಟಿಯಾದ ಭಾಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 831,
+    "englishWord": "Half",
+    "kannadaWord": "ಅರ್ಧ",
+    "explanation": "ಒಂದು ವಸ್ತುವನ್ನು ಎರಡು ಸಮಾನ ಭಾಗಗಳಾಗಿ ಮಾಡಿದಾಗ ಸಿಗುವ ಒಂದು ಭಾಗ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 832,
+    "englishWord": "Quarter",
+    "kannadaWord": "ಕಾಲು ಭಾಗ",
+    "explanation": "ಒಂದು ವಸ್ತುವನ್ನು ನಾಲ್ಕು ಸಮಾನ ಭಾಗಗಳಾಗಿ ಮಾಡಿದಾಗ ಸಿಗುವ ಒಂದು ಭಾಗ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 833,
+    "englishWord": "Pair",
+    "kannadaWord": "ಜೋಡಿ",
+    "explanation": "ಒಂದೇ ರೀತಿಯ ಎರಡು ವಸ್ತುಗಳ ಗುಂಪು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 834,
+    "englishWord": "Dozen",
+    "kannadaWord": "ಡಜನ್",
+    "explanation": "ಹನ್ನೆರಡು ವಸ್ತುಗಳ ಒಂದು ಗುಂಪು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 835,
+    "englishWord": "Zero",
+    "kannadaWord": "ಸೊನ್ನೆ",
+    "explanation": "ಯಾವುದೇ ಮೌಲ್ಯವಿಲ್ಲದ ಅಥವಾ ಏನೂ ಇಲ್ಲದಿರುವುದನ್ನು ಸೂಚಿಸುವ ಸಂಖ್ಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 836,
+    "englishWord": "Equal",
+    "kannadaWord": "ಸಮಾನ",
+    "explanation": "ಮೌಲ್ಯ ಅಥವಾ ಪ್ರಮಾಣದಲ್ಲಿ ಒಂದೇ ಆಗಿರುವುದು",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 837,
+    "englishWord": "Plus",
+    "kannadaWord": "ಕೂಡಿಸು",
+    "explanation": "ಎರಡು ಸಂಖ್ಯೆಗಳನ್ನು ಒಟ್ಟುಗೂಡಿಸುವ ಕ್ರಿಯೆಯ ಚಿಹ್ನೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 838,
+    "englishWord": "Minus",
+    "kannadaWord": "ಕಳೆ",
+    "explanation": "ಒಂದು ಸಂಖ್ಯೆಯಿಂದ ಮತ್ತೊಂದನ್ನು ತೆಗೆಯುವ ಕ್ರಿಯೆಯ ಚಿಹ್ನೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 839,
+    "englishWord": "Angle",
+    "kannadaWord": "ಕೋನ",
+    "explanation": "ಎರಡು ರೇಖೆಗಳು ಒಂದು ಬಿಂದುವಿನಲ್ಲಿ ಸಂಧಿಸಿದಾಗ ಉಂಟಾಗುವ ಅಂತರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 840,
+    "englishWord": "Center",
+    "kannadaWord": "ಕೇಂದ್ರ",
+    "explanation": "ವೃತ್ತ ಅಥವಾ ಯಾವುದೇ ಆಕೃತಿಯ ಸರಿಯಾದ ಮಧ್ಯಭಾಗ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 841,
+    "englishWord": "Gold",
+    "kannadaWord": "ಚಿನ್ನ",
+    "explanation": "ಆಭರಣಗಳು ಮತ್ತು ನಾಣ್ಯಗಳನ್ನು ಮಾಡಲು ಬಳಸುವ ಬೆಲೆಬಾಳುವ ಹಳದಿ ಲೋಹ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 842,
+    "englishWord": "Silver",
+    "kannadaWord": "ಬೆಳ್ಳಿ",
+    "explanation": "ಆಭರಣಗಳು ಮತ್ತು ಪಾತ್ರೆಗಳನ್ನು ಮಾಡಲು ಬಳಸುವ ಬಿಳಿ ಬಣ್ಣದ ಬೆಲೆಬಾಳುವ ಲೋಹ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 843,
+    "englishWord": "Tax",
+    "kannadaWord": "ತೆರಿಗೆ",
+    "explanation": "ಸಾರ್ವಜನಿಕ ಸೇವೆಗಳಿಗಾಗಿ ಸರ್ಕಾರಕ್ಕೆ ನಾಗರಿಕರು ಕಡ್ಡಾಯವಾಗಿ ಪಾವತಿಸುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 844,
+    "englishWord": "Trade",
+    "kannadaWord": "ವ್ಯಾಪಾರ",
+    "explanation": "ಸರಕು ಮತ್ತು ಸೇವೆಗಳನ್ನು ಕೊಳ್ಳುವ ಮತ್ತು ಮಾರುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 845,
+    "englishWord": "Shopkeeper",
+    "kannadaWord": "ಅಂಗಡಿಯವನು",
+    "explanation": "ಅಂಗಡಿಯನ್ನು ನಡೆಸುವ ಮತ್ತು ವಸ್ತುಗಳನ್ನು ಮಾರಾಟ ಮಾಡುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 846,
+    "englishWord": "Customer",
+    "kannadaWord": "ಗ್ರಾಹಕ",
+    "explanation": "ಅಂಗಡಿ ಅಥವಾ ವ್ಯವಹಾರದಿಂದ ವಸ್ತುಗಳನ್ನು ಖರೀದಿಸುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 847,
+    "englishWord": "Price Tag",
+    "kannadaWord": "ಬೆಲೆ ಚೀಟಿ",
+    "explanation": "ವಸ್ತುವಿನ ಮೇಲೆ ಅದರ ಬೆಲೆಯನ್ನು ಬರೆದು ಅಂಟಿಸಿದ ಸಣ್ಣ ಚೀಟಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 848,
+    "englishWord": "Discount",
+    "kannadaWord": "ರಿಯಾಯಿತಿ",
+    "explanation": "ವಸ್ತುವಿನ ಮೂಲ ಬೆಲೆಯಲ್ಲಿ ನೀಡಲಾಗುವ ಕಡಿತ ಅಥವಾ ಸಡಿಲಿಕೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 849,
+    "englishWord": "Receipt",
+    "kannadaWord": "ರಸೀದಿ",
+    "explanation": "ಹಣ ಪಾವತಿಸಿರುವುದಕ್ಕೆ ಅಥವಾ ವಸ್ತು ಖರೀದಿಸಿರುವುದಕ್ಕೆ ನೀಡುವ ಪುರಾವೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 850,
+    "englishWord": "Wallet",
+    "kannadaWord": "ಹಣದ ಚೀಲ",
+    "explanation": "ನಗದು ಮತ್ತು ಕಾರ್ಡ್‌ಗಳನ್ನು ಇಟ್ಟುಕೊಳ್ಳಲು ಬಳಸುವ ಸಣ್ಣ ಚೀಲ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 851,
+    "englishWord": "Game",
+    "kannadaWord": "ಆಟ",
+    "explanation": "ಮನರಂಜನೆಗಾಗಿ ಕಂಪ್ಯೂಟರ್ ಅಥವಾ ಮೊಬೈಲ್‌ನಲ್ಲಿ ಆಡುವ ತಂತ್ರಾಂಶ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 852,
+    "englishWord": "Play",
+    "kannadaWord": "ಪ್ಲೇ",
+    "explanation": "ವೀಡಿಯೊ ಅಥವಾ ಆಡಿಯೊವನ್ನು ಪ್ರಾರಂಭಿಸಲು ಬಳಸುವ ಗುಂಡಿ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 853,
+    "englishWord": "Stop",
+    "kannadaWord": "ನಿಲ್ಲಿಸು",
+    "explanation": "ನಡೆಯುತ್ತಿರುವ ಪ್ರಕ್ರಿಯೆ ಅಥವಾ ವೀಡಿಯೊವನ್ನು ನಿಲ್ಲಿಸುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 854,
+    "englishWord": "Save",
+    "kannadaWord": "ಉಳಿಸು",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಮಾಹಿತಿಯನ್ನು ಭವಿಷ್ಯದ ಬಳಕೆಗಾಗಿ ಭದ್ರಪಡಿಸಿಡುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 855,
+    "englishWord": "Delete",
+    "kannadaWord": "ಅಳಿಸು",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ನಿಂದ ಬೇಡವಾದ ಫೈಲ್ ಅಥವಾ ಮಾಹಿತಿಯನ್ನು ತೆಗೆದುಹಾಕುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 856,
+    "englishWord": "Copy",
+    "kannadaWord": "ನಕಲಿಸು",
+    "explanation": "ಫೈಲ್ ಅಥವಾ ಪಠ್ಯದ ಇನ್ನೊಂದು ಪ್ರತಿಯನ್ನು ಮಾಡುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 857,
+    "englishWord": "Paste",
+    "kannadaWord": "ಅಂಟಿಸು",
+    "explanation": "ನಕಲಿಸಿದ ಪಠ್ಯ ಅಥವಾ ಫೈಲ್ ಅನ್ನು ಇನ್ನೊಂದು ಸ್ಥಳದಲ್ಲಿ ಹಾಕುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 858,
+    "englishWord": "Print",
+    "kannadaWord": "ಮುದ್ರಿಸು",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿರುವ ಮಾಹಿತಿಯನ್ನು ಕಾಗದದ ಮೇಲೆ ತರುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 859,
+    "englishWord": "Search",
+    "kannadaWord": "ಹುಡುಕು",
+    "explanation": "ಇಂಟರ್ನೆಟ್ ಅಥವಾ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಮಾಹಿತಿಗಾಗಿ ಹುಡುಕಾಟ ಮಾಡುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 860,
+    "englishWord": "App",
+    "kannadaWord": "ಆ್ಯಪ್",
+    "explanation": "ಮೊಬೈಲ್ ಅಥವಾ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಕೆಲಸ ಮಾಡಲು ಬಳಸುವ ಸಣ್ಣ ತಂತ್ರಾಂಶ",
+    "subject": "Computer Science"
+  },
+  { "id": 861, "englishWord": "A11y", "kannadaWord": "ಎ11ಯ್", "explanation": "ಅಕ್ಸೆಸಿಬಿಲಿಟಿ - ಅಂಗವಿಕಲರಿಗೆ ವೆಬ್‌ಸೈಟ್ ಸುಲಭವಾಗಿ ಬಳಸಲು", "subject": "Accessibility" },
+  { "id": 862, "englishWord": "ARIA", "kannadaWord": "ಏರಿಯಾ", "explanation": "ಅಕ್ಸೆಸಿಬಲ್ ರಿಚ್ ಇಂಟರ್ನೆಟ್ ಅಪ್ಲಿಕೇಶನ್ಸ್ - ಸ್ಕ್ರೀನ್ ರೀಡರ್‌ಗಳಿಗೆ", "subject": "Accessibility" },
+  { "id": 863, "englishWord": "Atomic Design", "kannadaWord": "ಆಟಾಮಿಕ್ ಡಿಸೈನ್", "explanation": "UI ಕಾಂಪೋನೆಂಟ್‌ಗಳನ್ನು ಅಣು, ಮೊಲೆಕ್ಯೂಲ್, ಆರ್ಗನಿಸಂ ಆಧಾರದಲ್ಲಿ ರಚಿಸುವುದು", "subject": "Design System" },
+  { "id": 864, "englishWord": "Bazel", "kannadaWord": "ಬೇಝೆಲ್", "explanation": "ಗೂಗಲ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಫಾಸ್ಟ್ ಮತ್ತು ಸ್ಕೇಲಬಲ್ ಬಿಲ್ಡ್ ಸಿಸ್ಟಮ್", "subject": "Build Tools" },
+  { "id": 865, "englishWord": "Cloudflare", "kannadaWord": "ಕ್ಲೌಡ್‌ಫ್ಲೇರ್", "explanation": "CDN, DDoS ಪ್ರೊಟೆಕ್ಷನ್ ಮತ್ತು ವೆಬ್ ಪರ್ಫಾರ್ಮೆನ್ಸ್ ಸರ್ವೀಸ್", "subject": "CDN" },
+  { "id": 866, "englishWord": "Deno", "kannadaWord": "ಡೆನೋ", "explanation": "ನೋಡ್.ಜೆಎಸ್ ಕ್ರिएಟರ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಸುರಕ್ಷಿತ ರನ್‌ಟೈಮ್", "subject": "Runtime" },
+  { "id": 867, "englishWord": "Esbuild", "kannadaWord": "ಇಸ್‌ಬಿಲ್ಡ್", "explanation": "ಅತ್ಯಂತ ತ್ವರಿತ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಬಂಡಲರ್ Go ಭಾಷೆಯಲ್ಲಿ", "subject": "Build Tools" },
+  { "id": 868, "englishWord": "Framer Motion", "kannadaWord": "ಫ್ರೇಮರ್ ಮೋಶನ್", "explanation": "ರಿಯಾಕ್ಟ್‌ಗಾಗಿ ಪವರ್‌ಫುಲ್ ಅನಿಮೇಶನ್ ಲೈಬ್ರರಿ", "subject": "Animation" },
+  { "id": 869, "englishWord": "GitHub Actions", "kannadaWord": "ಗಿಟ್‌ಹಬ್ ಆಕ್ಷನ್ಸ್", "explanation": "ಗಿಟ್‌ಹಬ್‌ನಲ್ಲಿ CI/CD ವರ್ಕ್‌ಫ್ಲೋ ಆಟೋಮೇಶನ್", "subject": "CI/CD" },
+  { "id": 870, "englishWord": "Headless CMS", "kannadaWord": "ಹೆಡ್‌ಲೆಸ್ ಸಿಎಮ್‌ಎಸ್", "explanation": "ಕಂಟೆಂಟ್ API ಮೂಲಕ ಡೆಲಿವರ್ ಮಾಡುವ CMS", "subject": "CMS" },
+  { "id": 871, "englishWord": "Immutable Data", "kannadaWord": "ಅಚಲ ಡೇಟಾ", "explanation": "ಬದಲಾಯಿಸಲಾಗದ ಡೇಟಾ ರಚನೆಗಳು", "subject": "Programming" },
+  { "id": 872, "englishWord": "JAMstack", "kannadaWord": "ಜ್ಯಾಮ್‌ಸ್ಟ್ಯಾಕ್", "explanation": "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್, API, ಮಾರ್ಕ್‌ಡೌನ್ - ಸ್ಟ್ಯಾಟಿಕ್ ಸೈಟ್ ಆರ್ಕಿಟೆಕ್ಚರ್", "subject": "Architecture" },
+  { "id": 873, "englishWord": "K8s", "kannadaWord": "ಕುಬೆರ್ನೆಟೀಸ್", "explanation": "ಕುಬೆರ್ನೆಟೀಸ್ - ಕಂಟೇನರ್ ಆರ್ಕೆಸ್ಟ್ರೇಶನ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್", "subject": "DevOps" },
+  { "id": 874, "englishWord": "LangChain", "kannadaWord": "ಲ್ಯಾಂಗ್‌ಚೈನ್", "explanation": "LLM ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಬಿಲ್ಡ್ ಮಾಡಲು ಫ್ರೇಮ್‌ವರ್ಕ್", "subject": "AI" },
+  { "id": 875, "englishWord": "Micro Frontend", "kannadaWord": "ಮೈಕ್ರೋ ಫ್ರಂಟ್‌ಎಂಡ್", "explanation": "ಮೈಕ್ರೋಸರ್ವೀಸಸ್ ಲೈಕ್ ಫ್ರಂಟ್‌ಎಂಡ್ ಆರ್ಕಿಟೆಕ್ಚರ್", "subject": "Architecture" },
+  { "id": 876, "englishWord": "NextAuth", "kannadaWord": "ನೆಕ್ಸ್ಟ್‌ಆಥ್", "explanation": "ನೆಕ್ಸ್ಟ್.ಜೆಎಸ್‌ಗಾಗಿ ಆಥೆಂಟಿಕೇಶನ್ ಲೈಬ್ರರಿ", "subject": "Authentication" },
+  { "id": 877, "englishWord": "OpenTelemetry", "kannadaWord": "ಓಪನ್‌ಟೆಲೆಮೆಟ್ರಿ", "explanation": "ಡಿಸ್ಟ್ರಿಬ್ಯೂಟೆಡ್ ಟ್ರೇಸಿಂಗ್, ಮೆಟ್ರಿಕ್ಸ್ ಮತ್ತು ಲಾಗಿಂಗ್ ಸ್ಟ್ಯಾಂಡರ್ಡ್", "subject": "Observability" },
+  { "id": 878, "englishWord": "Playwright", "kannadaWord": "ಪ್ಲೇರೈಟ್", "explanation": "ಬ್ರೌಸರ್ ಆಟೋಮೇಶನ್ ಮತ್ತು E2E ಟೆಸ್ಟಿಂಗ್ ಟೂಲ್", "subject": "Testing" },
+  { "id": 879, "englishWord": "Qwik", "kannadaWord": "ಕ್ವಿಕ್", "explanation": "ರೆಸ್ಯೂಮಬಿಲಿಟಿ ಆಧಾರಿತ ಫ್ರಂಟ್‌ಎಂಡ್ ಫ್ರೇಮ್‌ವರ್ಕ್", "subject": "Framework" },
+  { "id": 880, "englishWord": "Remix", "kannadaWord": "ರಿಮಿಕ್ಸ್", "explanation": "ರಿಯಾಕ್ಟ್ ಆಧಾರಿತ ಫುಲ್‌ಸ್ಟ್ಯಾಕ್ ವೆಬ್ ಫ್ರೇಮ್‌ವರ್ಕ್", "subject": "Framework" },
+  { "id": 881, "englishWord": "SvelteKit", "kannadaWord": "ಸ್ವೆಲ್ಟ್‌ಕಿಟ್", "explanation": "ಸ್ವೆಲ್ಟ್‌ಗಾಗಿ ಫುಲ್‌ಸ್ಟ್ಯಾಕ್ ಆಪ್ ಫ್ರೇಮ್‌ವರ್ಕ್", "subject": "Framework" },
+  { "id": 882, "englishWord": "Turbopack", "kannadaWord": "ಟರ್ಬೋಪ್ಯಾಕ್", "explanation": "ನೆಕ್ಸ್ಟ್.ಜೆಎಸ್‌ಗಾಗಿ ರಸ್ಟ್ ಆಧಾರಿತ ಇನ್‌ಕ್ರೆಡಿಬಲಿ ಫಾಸ್ಟ್ ಬಂಡಲರ್", "subject": "Build Tools" },
+  { "id": 883, "englishWord": "URQL", "kannadaWord": "ಯುಆರ್‌ಕ್ವೆಎಲ್", "explanation": "ಗ್ರಾಫ್‌ಕ್ವೆಎಲ್ ಕ್ಲೈಂಟ್ ಫಾರ್ ರಿಯಾಕ್ಟ್, ವ್ಯೂ, ಸ್ವೆಲ್ಟ್", "subject": "GraphQL" },
+  { "id": 884, "englishWord": "VitePress", "kannadaWord": "ವೈಟ್‌ಪ್ರೆಸ್", "explanation": "ವೈಟ್ ಆಧಾರಿತ ಸ್ಟ್ಯಾಟಿಕ್ ಸೈಟ್ ಜನರೇಟರ್", "subject": "Documentation" },
+  { "id": 885, "englishWord": "WebGPU", "kannadaWord": "ವೆಬ್‌ಜಿಪಿಯು", "explanation": "ಬ್ರೌಸರ್‌ನಲ್ಲಿ GPU ಆಕ್ಸೆಸ್ ಮಾಡಲು ನ್ಯೂ ಏಪಿಐ", "subject": "Graphics" },
+  { "id": 886, "englishWord": "XSS Sanitizer", "kannadaWord": "ಎಕ್ಸ್‌ಎಸ್‌ಎಸ್ ಸ್ಯಾನಿಟೈಜರ್", "explanation": "ಯೂಸರ್ ಇನ್‌ಪುಟ್‌ನಿಂದ ಖತರ್ನಾಕ್ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳನ್ನು ತೆಗೆಯುವುದು", "subject": "Security" },
+  { "id": 887, "englishWord": "Yarn Berry", "kannadaWord": "ಯಾರ್ನ್ ಬೆರಿ", "explanation": "ಯಾರ್ನ್ 2+ - ಪ್ಲಗ್ ಅಂಡ್ ಪ್ಲೇ ಆರ್ಕಿಟೆಕ್ಚರ್ ಜೊತೆಗೆ", "subject": "Package Manager" },
+  { "id": 888, "englishWord": "Zustand", "kannadaWord": "ಝುಸ್ಟ್ಯಾಂಡ್", "explanation": "ಮಿನಿಮಲಿಸ್ಟ್ ರಿಯಾಕ್ಟ್ ಸ್ಟೇಟ್ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್", "subject": "State Management" },
+  { "id": 889, "englishWord": "API Rate Limiting", "kannadaWord": "ಎಪಿಐ ರೇಟ್ ಲಿಮಿಟಿಂಗ್", "explanation": "API ಎಂದ್‌ಪಾಯಿಂಟ್‌ಗಳಿಗೆ ಕರೆಗಳ ಸಂಖ್ಯೆಯನ್ನು ನಿಯಂತ್ರಿಸುವುದು", "subject": "API" },
+  { "id": 890, "englishWord": "Blue-Green Deployment", "kannadaWord": "ಬ್ಲೂ-ಗ್ರೀನ್ ಡೆಪ್ಲಾಯ್‌ಮೆಂಟ್", "explanation": "ಎರಡು ಗುಪ್ತ ಸರ್ವರ್‌ಗಳೊಂದಿಗೆ ಜೀರೋ ಡೌನ್‌ಟೈಮ್ ಡೆಪ್ಲಾಯ್", "subject": "DevOps" },
+  { "id": 891, "englishWord": "Canary Deployment", "kannadaWord": "ಕ್ಯಾನರಿ ಡೆಪ್ಲಾಯ್‌ಮೆಂಟ್", "explanation": "ಹೊಸ ವರ್ಷನ್ ಅನ್ನು ಕೆಲವು ಬಳಕೆದಾರರಿಗೆ ಮಾತ್ರ ಬಿಡುಗಡೆ", "subject": "DevOps" },
+  { "id": 892, "englishWord": "Dark Pool", "kannadaWord": "ಡಾರ್ಕ್ ಪೂಲ್", "explanation": "ಸುರಕ್ಷಿತ ಡೇಟಾ ಸ್ಟೋರೇಜ್ ಫಾರ್ ಸೆನ್ಸಿಟಿವ್ ಇನ್‌ಫರ್ಮೇಶನ್", "subject": "Security" },
+  { "id": 893, "englishWord": "Edge Side Include", "kannadaWord": "ಎಡ್ಜ್ ಸೈಡ್ ಇನ್‌ಕ್ಲೂಡ್", "explanation": "CDN ಎಡ್ಜ್‌ನಲ್ಲಿ ಡೈನಾಮಿಕ್ ಕಂಟೆಂಟ್ ಇನ್‌ಕ್ಲೂಡ್ ಮಾಡುವುದು", "subject": "Performance" },
+  { "id": 894, "englishWord": "Feature Flags", "kannadaWord": "ಫೀಚರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳು", "explanation": "ರಿಮೋಟ್‌ನಿಂದ ಫೀಚರ್ ಆನ್/ಆಫ್ ಮಾಡುವ ಕಂಟ್ರೋಲ್", "subject": "Deployment" },
+  { "id": 895, "englishWord": "GraphQL Federation", "kannadaWord": "ಗ್ರಾಫ್‌ಕ್ವೆಎಲ್ ಫೆಡರೇಶನ್", "explanation": "ಬಹು ಗ್ರಾಫ್‌ಕ್ವೆಎಲ್ ಸರ್ವೀಸ್‌ಗಳನ್ನು ಒಂದು ಗ್ರಾಫ್ ಮಾಡುವುದು", "subject": "GraphQL" },
+  { "id": 896, "englishWord": "HTTP/3", "kannadaWord": "ಎಚ್‌ಟಿಟಿಪಿ/3", "explanation": "QUIC ಪ್ರೊಟೋಕಾಲ್ ಆಧಾರಿತ ನ್ಯೂ HTTP ವರ್ಷನ್", "subject": "Networking" },
+  { "id": 897, "englishWord": "Image WebP", "kannadaWord": "ವೆಬ್‌ಪಿ", "explanation": "ಗೂಗಲ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ನ್ಯೂ ಇಮೇಜ್ ಫಾರ್ಮ್ಯಾಟ್", "subject": "Image" },
+  { "id": 898, "englishWord": "JSON Schema", "kannadaWord": "ಜೆಸನ್ ಸ್ಕೀಮಾ", "explanation": "JSON ಡೇಟಾ ವ್ಯಾಲಿಡೇಟ್ ಮಾಡಲು ಡೆಫಿನಿಷನ್", "subject": "Validation" },
+  { "id": 899, "englishWord": "Kubernetes Operator", "kannadaWord": "ಕುಬೆರ್ನೆಟೀಸ್ ಆಪರೇಟರ್", "explanation": "ಕುಬೆರ್ನೆಟೀಸ್‌ನಲ್ಲಿ ಅಪ್ಲಿಕೇಶನ್ ಲೈಫ್‌ಸೈಕಲ್ ಆಟೋಮೇಟ್ ಮಾಡುವುದು", "subject": "DevOps" },
+  { "id": 900, "englishWord": "Lighthouse CI", "kannadaWord": "ಲೈಟ್‌ಹೌಸ್ ಸಿಐ", "explanation": "ಗೂಗಲ್ ಲೈಟ್‌ಹೌಸ್ ಅನ್ನು CI ಪೈಪ್‌ಲೈನ್‌ನಲ್ಲಿ ರನ್ ಮಾಡುವುದು", "subject": "Performance" },
+  { "id": 901, "englishWord": "Machine Learning Ops", "kannadaWord": "ಎಂಎಲ್ ಒಪ್ಸ್", "explanation": "ML ಮಾಡೆಲ್‌ಗಳ ಡೆಪ್ಲಾಯ್‌ಮೆಂಟ್, ಮಾನಿಟರಿಂಗ್ ಮತ್ತು ಮেইಂಟನೆನ್ಸ್", "subject": "MLOps" },
+  { "id": 902, "englishWord": "Next.js App Router", "kannadaWord": "ನೆಕ್ಸ್ಟ್.ಜೆಎಸ್ ಅಪ್ ರೌಟರ್", "explanation": "ನೆಕ್ಸ್ಟ್.ಜೆಎಸ್ 13+ ರ ನ್ಯೂ ಫೈಲ್-ಆಧಾರಿತ ರೌಟಿಂಗ್", "subject": "Next.js" },
+  { "id": 903, "englishWord": "Observability", "kannadaWord": "ಆಬ್ಜರ್ವಬಿಲಿಟಿ", "explanation": "ಲಾಗ್ಸ್, ಮೆಟ್ರಿಕ್ಸ್, ಟ್ರೇಸ್‌ಗಳ ಮೂಲಕ ಸಿಸ್ಟಮ್ ಗಮನಿಸುವುದು", "subject": "Monitoring" },
+  { "id": 904, "englishWord": "Progressive Enhancement", "kannadaWord": "ಪ್ರೊಗ್ರೆಸಿವ್ ಎನ್‌ಹಾನ್ಸ್‌ಮೆಂಟ್", "explanation": "ಬೇಸಿಕ್ HTML ಮೇಲೆ ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಸೇರಿಸುವ ವಿಧಾನ", "subject": "Web Standards" },
+  { "id": 905, "englishWord": "QUIC", "kannadaWord": "ಕ್ವಿಕ್", "explanation": "ಕ್ವಿಕ್ UDP ಇಂಟರ್ನೆಟ್ ಕನೆಕ್ಷನ್ಸ್ - HTTP/3 ಟ್ರಾನ್ಸ್‌ಪೋರ್ಟ್", "subject": "Networking" },
+  { "id": 906, "englishWord": "React Server Components", "kannadaWord": "ರಿಯಾಕ್ಟ್ ಸರ್ವರ್ ಕಾಂಪೋನೆಂಟ್‌ಗಳು", "explanation": "ರಿಯಾಕ್ಟ್ 18+ ನ್ಯೂ ಫೀಚರ್ - ಸರ್ವರ್‌ನಲ್ಲಿ ರೆಂಡರ್ ಆಗುವ ಕಾಂಪೋನೆಂಟ್‌ಗಳು", "subject": "React" },
+  { "id": 907, "englishWord": "Service Worker", "kannadaWord": "ಸರ್ವೀಸ್ ವರ್ಕರ್", "explanation": "ಬ್ಯಾಕ್‌ಗ್ರೌಂಡ್‌ನಲ್ಲಿ ರನ್ ಆಗುವ ಸ್ಕ್ರಿಪ್ಟ್ PWA ಫಾರ್", "subject": "PWA" },
+  { "id": 908, "englishWord": "TRPC", "kannadaWord": "ಟಿಆರ್‌ಪಿಸಿ", "explanation": "ಟೈಪ್‌ಸೇಫ್ APIs ರಿಯಾಕ್ಟ್ ಆಪ್‌ಗಳಿಗೆ", "subject": "API" },
+  { "id": 909, "englishWord": "Vector Database", "kannadaWord": "ವೆಕ್ಟರ್ ಡೇಟಾಬೇಸ್", "explanation": "AI ಎಂಬೆಡ್ಡಿಂಗ್‌ಗಳನ್ನು ಸಂಗ್ರಹಿಸುವ ಡೇಟಾಬೇಸ್", "subject": "AI" },
+  { "id": 910, "englishWord": "WebAssembly Module", "kannadaWord": "ವೆಬ್‌ಅಸೆಂಬ್ಲಿ ಮಾಡ್ಯೂಲ್", "explanation": "WASM ಫೈಲ್ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ರನ್ ಆಗುವ ಬೈನರಿ ಕೋಡ್", "subject": "Performance" },
+  { "id": 911, "englishWord": "XSS CSP", "kannadaWord": "ಎಕ್ಸ್‌ಎಸ್‌ಎಸ್ ಸಿಎಸ್‌ಪಿ", "explanation": "ಕಂಟೆಂಟ್ ಸೆಕ್ಯುರಿಟಿ ಪಾಲಿಸಿ - XSS ತಡೆಯುವ ಹೆಡರ್", "subject": "Security" },
+  { "id": 912, "englishWord": "Yarn PnP", "kannadaWord": "ಯಾರ್ನ್ ಪಿಎನ್‌ಪಿ", "explanation": "ಪ್ಲಗ್ ಅಂಡ್ ಪ್ಲೇ - ಫೈಲ್ ಸಿಸ್ಟಮ್ ನೋಡ್‌ಗಳಿಲ್ಲದೆ ಪ್ಯಾಕೇಜ್ ರೆಸಲ್ವ್", "subject": "Package Manager" },
+  { "id": 913, "englishWord": "Zero Trust Architecture", "kannadaWord": "ಜೀರೋ ಟ್ರಸ್ಟ್ ಆರ್ಕಿಟೆಕ್ಚರ್", "explanation": "ಎಲ್ಲಾ ಪ್ರವೇಶಗಳನ್ನು ಪರಿಶೀಲಿಸುವ ಸುರಕ್ಷತಾ ಮಾಡೆಲ್", "subject": "Security" },
+  {
+    "id": 914,
+    "englishWord": "Ocean",
+    "kannadaWord": "ಸಾಗರ",
+    "explanation": "ಭೂಮಿಯ ಬಹುಪಾಲು ಪ್ರದೇಶವನ್ನು ಆವರಿಸಿರುವ ಉಪ್ಪುನೀರಿನ ಬೃಹತ್ ಜಲರಾಶಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 915,
+    "englishWord": "River",
+    "kannadaWord": "ನದಿ",
+    "explanation": "ಪರ್ವತ ಅಥವಾ ಬೆಟ್ಟಗಳಲ್ಲಿ ಹುಟ್ಟಿ ಸಮುದ್ರ ಅಥವಾ ಸರೋವರವನ್ನು ಸೇರುವ ನೈಸರ್ಗಿಕ ನೀರಿನ ಹರಿವು",
+    "subject": "Science"
+  },
+  {
+    "id": 916,
+    "englishWord": "Mountain",
+    "kannadaWord": "ಪರ್ವತ",
+    "explanation": "ಸುತ್ತಲಿನ ಪ್ರದೇಶಕ್ಕಿಂತ ಎತ್ತರವಾಗಿರುವ ಭೂಮಿಯ ಬೃಹತ್ ನೈಸರ್ಗಿಕ ಎತ್ತರದ ಭಾಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 917,
+    "englishWord": "Forest",
+    "kannadaWord": "ಕಾಡು",
+    "explanation": "ಅಸಂಖ್ಯಾತ ಮರಗಳು, ಸಸ್ಯಗಳು ಮತ್ತು ಪ್ರಾಣಿಗಳಿಂದ ಕೂಡಿದ ವಿಶಾಲವಾದ ಭೂಪ್ರದೇಶ",
+    "subject": "Science"
+  },
+  {
+    "id": 918,
+    "englishWord": "Desert",
+    "kannadaWord": "ಮರುಭೂಮಿ",
+    "explanation": "ಮಳೆ ತೀರಾ ಕಡಿಮೆಯಿರುವ ಮತ್ತು ಮರಳಿನಿಂದ ಕೂಡಿದ ಒಣ ಪ್ರದೇಶ",
+    "subject": "Science"
+  },
+  {
+    "id": 919,
+    "englishWord": "Bird",
+    "kannadaWord": "ಪಕ್ಷಿ",
+    "explanation": "ರೆಕ್ಕೆಗಳು, ಪುಕ್ಕಗಳು ಮತ್ತು ಕೊಕ್ಕನ್ನು ಹೊಂದಿರುವ ಹಾಗೂ ಮೊಟ್ಟೆ ಇಡುವ ಜೀವಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 920,
+    "englishWord": "Fish",
+    "kannadaWord": "ಮೀನು",
+    "explanation": "ನೀರಿನಲ್ಲಿ ವಾಸಿಸುವ, ಕಿವಿರುಗಳ ಮೂಲಕ ಉಸಿರಾಡುವ ಮತ್ತು ಈಜುರೆಕ್ಕೆಗಳಿರುವ ಜೀವಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 921,
+    "englishWord": "Insect",
+    "kannadaWord": "ಕೀಟ",
+    "explanation": "ಆರು ಕಾಲುಗಳು ಮತ್ತು ಸಾಮಾನ್ಯವಾಗಿ ರೆಕ್ಕೆಗಳನ್ನು ಹೊಂದಿರುವ ಸಣ್ಣ ಪ್ರಾಣಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 922,
+    "englishWord": "Flower",
+    "kannadaWord": "ಹೂವು",
+    "explanation": "ಬೀಜಗಳನ್ನು ಉತ್ಪಾದಿಸುವ ಸಸ್ಯದ ಸುಂದರವಾದ ಮತ್ತು ಬಣ್ಣಬಣ್ಣದ ಭಾಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 923,
+    "englishWord": "Fruit",
+    "kannadaWord": "ಹಣ್ಣು",
+    "explanation": "ಹೂವಿನಿಂದ ಬೆಳೆಯುವ ಮತ್ತು ಬೀಜಗಳನ್ನು ಹೊಂದಿರುವ ಸಸ್ಯದ ಸಿಹಿಯಾದ ಭಾಗ",
+    "subject": "Science"
+  },
+  {
+    "id": 924,
+    "englishWord": "Fraction",
+    "kannadaWord": "ಭಿನ್ನರಾಶಿ",
+    "explanation": "ಪೂರ್ಣ ಸಂಖ್ಯೆಯಲ್ಲದ, ಒಂದು ವಸ್ತುವಿನ ಭಾಗವನ್ನು ಸೂಚಿಸುವ ಗಣಿತದ ಮೌಲ್ಯ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 925,
+    "englishWord": "Decimal",
+    "kannadaWord": "ದಶಮಾಂಶ",
+    "explanation": "ಹತ್ತರ ಆಧಾರದ ಮೇಲೆ ಸಂಖ್ಯೆಗಳನ್ನು ಮತ್ತು ಲೆಕ್ಕಾಚಾರಗಳನ್ನು ಸೂಚಿಸುವ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 926,
+    "englishWord": "Percentage",
+    "kannadaWord": "ಶೇಕಡಾವಾರು",
+    "explanation": "ನೂರಕ್ಕೆ ಎಷ್ಟು ಎಂದು ಲೆಕ್ಕಾಚಾರ ಮಾಡುವ ಪ್ರಮಾಣ ಅಥವಾ ದರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 927,
+    "englishWord": "Graph",
+    "kannadaWord": "ನಕ್ಷೆ",
+    "explanation": "ದತ್ತಾಂಶಗಳ ನಡುವಿನ ಸಂಬಂಧವನ್ನು ರೇಖೆಗಳು ಅಥವಾ ಚುಕ್ಕೆಗಳ ಮೂಲಕ ತೋರಿಸುವ ಚಿತ್ರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 928,
+    "englishWord": "Chart",
+    "kannadaWord": "ಚಾರ್ಟ್",
+    "explanation": "ಮಾಹಿತಿಯನ್ನು ಸುಲಭವಾಗಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಪಟ್ಟಿ ಅಥವಾ ನಕ್ಷೆಯ ರೂಪದಲ್ಲಿ ತೋರಿಸುವ ಚಿತ್ರ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 929,
+    "englishWord": "Scale",
+    "kannadaWord": "ಅಳತೆಪಟ್ಟಿ",
+    "explanation": "ಉದ್ದ, ತೂಕ ಅಥವಾ ಪ್ರಮಾಣವನ್ನು ಅಳೆಯಲು ಬಳಸುವ ಸಾಧನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 930,
+    "englishWord": "Measure",
+    "kannadaWord": "ಅಳತೆ",
+    "explanation": "ವಸ್ತುವಿನ ಗಾತ್ರ, ಉದ್ದ ಅಥವಾ ತೂಕವನ್ನು ಕಂಡುಹಿಡಿಯುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 931,
+    "englishWord": "Distance",
+    "kannadaWord": "ದೂರ",
+    "explanation": "ಎರಡು ಬಿಂದುಗಳು ಅಥವಾ ಸ್ಥಳಗಳ ನಡುವಿನ ಅಂತರದ ಅಳತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 932,
+    "englishWord": "Area",
+    "kannadaWord": "ವಿಸ್ತೀರ್ಣ",
+    "explanation": "ಯಾವುದೇ ಆಕೃತಿ ಅಥವಾ ಮೇಲ್ಮೈ ಆಕ್ರಮಿಸಿರುವ ಜಾಗದ ಅಳತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 933,
+    "englishWord": "Volume",
+    "kannadaWord": "ಘನಫಲ",
+    "explanation": "ಯಾವುದೇ ವಸ್ತು ಅಥವಾ ಪದಾರ್ಥವು ಆಕ್ರಮಿಸಿಕೊಳ್ಳುವ ಸ್ಥಳದ ಪ್ರಮಾಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 934,
+    "englishWord": "Job",
+    "kannadaWord": "ಉದ್ಯೋಗ",
+    "explanation": "ಜೀವನ ನಿರ್ವಹಣೆಗಾಗಿ ಹಣ ಗಳಿಸಲು ಮಾಡುವ ನಿಗದಿತ ಕೆಲಸ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 935,
+    "englishWord": "Salary",
+    "kannadaWord": "ವೇತನ",
+    "explanation": "ಉದ್ಯೋಗಿ ಮಾಡಿದ ಕೆಲಸಕ್ಕಾಗಿ ಮಾಲೀಕರು ನೀಡುವ ನಿಗದಿತ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 936,
+    "englishWord": "Office",
+    "kannadaWord": "ಕಚೇರಿ",
+    "explanation": "ವ್ಯಾಪಾರ ಅಥವಾ ವೃತ್ತಿಪರ ಕೆಲಸಗಳನ್ನು ನಿರ್ವಹಿಸುವ ಸ್ಥಳ ಅಥವಾ ಕೊಠಡಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 937,
+    "englishWord": "Manager",
+    "kannadaWord": "ವ್ಯವಸ್ಥಾಪಕ",
+    "explanation": "ಸಂಸ್ಥೆಯಲ್ಲಿ ಕೆಲಸಗಾರರನ್ನು ಮತ್ತು ಚಟುವಟಿಕೆಗಳನ್ನು ನಿಯಂತ್ರಿಸುವ ಮತ್ತು ನಿರ್ವಹಿಸುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 938,
+    "englishWord": "Worker",
+    "kannadaWord": "ಕಾರ್ಮಿಕ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಕೆಲಸವನ್ನು ಮಾಡುವ ಅಥವಾ ಕಾರ್ಖಾನೆಯಲ್ಲಿ ದುಡಿಯುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 939,
+    "englishWord": "Factory",
+    "kannadaWord": "ಕಾರ್ಖಾನೆ",
+    "explanation": "ಯಂತ್ರಗಳನ್ನು ಬಳಸಿ ದೊಡ್ಡ ಪ್ರಮಾಣದಲ್ಲಿ ವಸ್ತುಗಳನ್ನು ತಯಾರಿಸುವ ಕಟ್ಟಡ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 940,
+    "englishWord": "Company",
+    "kannadaWord": "ಕಂಪನಿ",
+    "explanation": "ವ್ಯಾಪಾರ ಅಥವಾ ವ್ಯವಹಾರ ನಡೆಸಲು ಕಾನೂನುಬದ್ಧವಾಗಿ ರಚನೆಯಾದ ಸಂಸ್ಥೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 941,
+    "englishWord": "Partner",
+    "kannadaWord": "ಪಾಲುದಾರ",
+    "explanation": "ವ್ಯಾಪಾರದಲ್ಲಿ ಲಾಭ ಮತ್ತು ನಷ್ಟವನ್ನು ಹಂಚಿಕೊಳ್ಳುವ ಜೊತೆಗಾರ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 942,
+    "englishWord": "Client",
+    "kannadaWord": "ಕಕ್ಷಿದಾರ",
+    "explanation": "ವೃತ್ತಿಪರರ ಅಥವಾ ಸಂಸ್ಥೆಯ ಸೇವೆಗಳನ್ನು ಬಳಸಿಕೊಳ್ಳುವ ಮತ್ತು ಅದಕ್ಕೆ ಹಣ ಪಾವತಿಸುವ ವ್ಯಕ್ತಿ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 943,
+    "englishWord": "Meeting",
+    "kannadaWord": "ಸಭೆ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ವಿಷಯದ ಬಗ್ಗೆ ಚರ್ಚಿಸಲು ಮತ್ತು ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳಲು ಸೇರುವ ಜನರ ಗುಂಪು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 944,
+    "englishWord": "Network",
+    "kannadaWord": "ಜಾಲಬಂಧ",
+    "explanation": "ಮಾಹಿತಿ ಹಂಚಿಕೊಳ್ಳಲು ಪರಸ್ಪರ ಸಂಪರ್ಕಗೊಂಡಿರುವ ಕಂಪ್ಯೂಟರ್‌ಗಳ ಅಥವಾ ಸಾಧನಗಳ ಗುಂಪು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 945,
+    "englishWord": "Website",
+    "kannadaWord": "ಜಾಲತಾಣ",
+    "explanation": "ಅಂತರ್ಜಾಲದಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ವಿಳಾಸವನ್ನು ಹೊಂದಿರುವ ಮತ್ತು ಮಾಹಿತಿಯನ್ನು ಒದಗಿಸುವ ಪುಟಗಳ ಸಮೂಹ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 946,
+    "englishWord": "Browser",
+    "kannadaWord": "ಬ್ರೌಸರ್",
+    "explanation": "ವೆಬ್‌ಸೈಟ್‌ಗಳನ್ನು ಹುಡುಕಲು ಮತ್ತು ನೋಡಲು ಬಳಸುವ ಕಂಪ್ಯೂಟರ್ ತಂತ್ರಾಂಶ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 947,
+    "englishWord": "Download",
+    "kannadaWord": "ಡೌನ್‌ಲೋಡ್",
+    "explanation": "ಅಂತರ್ಜಾಲದಿಂದ ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್ ಅಥವಾ ಮೊಬೈಲ್‌ಗೆ ಫೈಲ್ ಅಥವಾ ಮಾಹಿತಿಯನ್ನು ನಕಲಿಸುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 948,
+    "englishWord": "Upload",
+    "kannadaWord": "ಅಪ್‌ಲೋಡ್",
+    "explanation": "ನಿಮ್ಮ ಸಾಧನದಿಂದ ಅಂತರ್ಜಾಲಕ್ಕೆ ಅಥವಾ ಬೇರೆ ಸಾಧನಕ್ಕೆ ಫೈಲ್ ಅನ್ನು ಕಳುಹಿಸುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 949,
+    "englishWord": "Message",
+    "kannadaWord": "ಸಂದೇಶ",
+    "explanation": "ಬೇರೆಯವರಿಗೆ ಓದಲು, ಕೇಳಲು ಅಥವಾ ನೋಡಲು ಕಳುಹಿಸುವ ಮಾಹಿತಿ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 950,
+    "englishWord": "Email",
+    "kannadaWord": "ಮಿಂಚಂಚೆ",
+    "explanation": "ಅಂತರ್ಜಾಲದ ಮೂಲಕ ಒಂದು ಕಂಪ್ಯೂಟರ್‌ನಿಂದ ಮತ್ತೊಂದಕ್ಕೆ ಕಳುಹಿಸುವ ಡಿಜಿಟಲ್ ಪತ್ರ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 951,
+    "englishWord": "Virus",
+    "kannadaWord": "ವೈರಸ್",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ನುಗ್ಗಿ ಅದರ ಕಾರ್ಯವನ್ನು ಹಾಳುಮಾಡುವ ದುರುದ್ದೇಶಪೂರಿತ ಪ್ರೋಗ್ರಾಂ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 952,
+    "englishWord": "Update",
+    "kannadaWord": "ನವೀಕರಣ",
+    "explanation": "ತಂತ್ರಾಂಶ ಅಥವಾ ಅಪ್ಲಿಕೇಶನ್‌ಗೆ ಹೊಸ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಸೇರಿಸಿ ದೋಷಗಳನ್ನು ಸರಿಪಡಿಸುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 953,
+    "englishWord": "Code",
+    "kannadaWord": "ಕೋಡ್",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ನಿರ್ದಿಷ್ಟ ಕೆಲಸವನ್ನು ಮಾಡಲು ಸೂಚನೆ ನೀಡುವ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯ ಸಾಲುಗಳು",
+    "subject": "Computer Science"
+  },
+  { "id": 954, "englishWord": "Adventure", "kannadaWord": "ಸಾಹಸ", "explanation": "ಅಪಾಯಕಾರಿ ಆತ್ಮವಿಶ್ವಾಸ ಹೊಂದಿರುವ ಪ್ರಯಾಣ", "subject": "Experience" },
+  { "id": 955, "englishWord": "Brave", "kannadaWord": "ಧೈರ್ಯಶಾಲಿ", "explanation": "ಭಯಪಡದೆ ಎದುರಿಸುವವರು", "subject": "Quality" },
+  { "id": 956, "englishWord": "Celebrate", "kannadaWord": "ಆಚರಿಸು", "explanation": "ಖುಷಿಯಾಗಿ ಉತ್ಸವ ಮಾಡುವುದು", "subject": "Action" },
+  { "id": 957, "englishWord": "Discover", "kannadaWord": "ಕಂಡುಹಿಡಿಯು", "explanation": "ಹೊಸದನ್ನು ಹುಡುಕಿ ಪಡೆಯುವುದು", "subject": "Action" },
+  { "id": 958, "englishWord": "Enormous", "kannadaWord": "ಭಾರೀ", "explanation": "ಅತ್ಯಂತ ದೊಡ್ಡದು", "subject": "Size" },
+  { "id": 959, "englishWord": "Fantastic", "kannadaWord": "ಅದ್ಭುತ", "explanation": "ಅತ್ಯಂತ ಒಳ್ಳೆಯದು", "subject": "Quality" },
+  { "id": 960, "englishWord": "Generous", "kannadaWord": "ದಾನಶೀಲ", "explanation": "ಇತರರಿಗೆ ಹಂಚಿಕೊಡುವವರು", "subject": "Quality" },
+  { "id": 961, "englishWord": "Honest", "kannadaWord": "ನಿಜವಾದಿ", "explanation": "ಸತ್ಯ ಹೇಳುವವರು", "subject": "Quality" },
+  { "id": 962, "englishWord": "Imagine", "kannadaWord": "ಕಲ್ಪಿಸು", "explanation": "ಮನಸ್ಸಿನಲ್ಲಿ ಚಿತ್ರ ರೂಪಿಸುವುದು", "subject": "Action" },
+  { "id": 963, "englishWord": "Journey", "kannadaWord": "ಪ್ರಯಾಣ", "explanation": "ಒಂದು ಸ್ಥಳದಿಂದ ಮತ್ತೊಂದು ಸ್ಥಳಕ್ಕೆ ಹೋಗುವುದು", "subject": "Travel" },
+  { "id": 964, "englishWord": "Knowledge", "kannadaWord": "ಜ್ಞಾನ", "explanation": "ಅಧ್ಯಯನ ಮಾಡಿ ಪಡೆದ ಮಾಹಿತಿ", "subject": "Learning" },
+  { "id": 965, "englishWord": "Laughter", "kannadaWord": "ನಗು", "explanation": "ಖುಷಿಯಿಂದ ಹೊರಬರುವ ಧ್ವನಿ", "subject": "Emotion" },
+  { "id": 966, "englishWord": "Mysterious", "kannadaWord": "ರಹಸ್ಯಮಯ", "explanation": "ಗೊತ್ತಿರದ, ಅರ್ಥವಾಗದ ಸಂಗತಿ", "subject": "Quality" },
+  { "id": 967, "englishWord": "Nature", "kannadaWord": "ಸೃಷ್ಟಿ", "explanation": "ಪ್ರಕೃತಿ, ಮರಗಳು, ಪಶುಗಳು", "subject": "Environment" },
+  { "id": 968, "englishWord": "Ocean", "kannadaWord": "ಸಮುದ್ರ", "explanation": "ಅತ್ಯಂತ ದೊಡ್ಡ ನೀರು ತುಂಡು", "subject": "Geography" },
+  { "id": 969, "englishWord": "Patient", "kannadaWord": "ಧೈರ್ಯಶಾಲಿ", "explanation": "ಕಾಯುವ ಗುಣ ಹೊಂದಿರುವವರು", "subject": "Quality" },
+  { "id": 970, "englishWord": "Question", "kannadaWord": "ಪ್ರಶ್ನೆ", "explanation": "ಉತ್ತರ ಕೇಳುವ ಪದಗಳು", "subject": "Communication" },
+  { "id": 971, "englishWord": "Rainbow", "kannadaWord": "ಕಮನು", "explanation": "ಮಳೆಯ ನಂತರ ಆಕಾಶದಲ್ಲಿ ರಂಗುಗಳ ತಂಡ", "subject": "Nature" },
+  { "id": 972, "englishWord": "Secret", "kannadaWord": "ರಹಸ್ಯ", "explanation": "ಇತರರಿಗೆ ಹೇಳದ ಸಂಗತಿ", "subject": "Information" },
+  { "id": 973, "englishWord": "Treasure", "kannadaWord": "ರತ್ನ", "explanation": "ಮೌಲ್ಯವಂತ ವಸ್ತುಗಳ ಸಂಗ್ರಹ", "subject": "Value" },
+  { "id": 974, "englishWord": "Unique", "kannadaWord": "ಅನನ್ಯ", "explanation": "ಒಂದೇ ಇರುವ, ಇನ್ನೊಬ್ಬರಿಗೆ ಸಮಾನವಲ್ಲದ", "subject": "Quality" },
+  { "id": 975, "englishWord": "Victory", "kannadaWord": "ವಿಜಯ", "explanation": "ಆಟ ಅಥವಾ ಸ್ಪರ್ಧೆಯಲ್ಲಿ ಗೆಲುವು", "subject": "Achievement" },
+  { "id": 976, "englishWord": "Wonderful", "kannadaWord": "ಅದ್ಭುತ", "explanation": "ಅತ್ಯಂತ ಸಂತೋಷಕರ", "subject": "Quality" },
+  { "id": 977, "englishWord": "Xenial", "kannadaWord": "ಅತಿಥಿಪರಾಯಣ", "explanation": "ಅತಿಥಿಗಳನ್ನು ಸ್ವಾಗತಿಸುವವರು", "subject": "Quality" },
+  { "id": 978, "englishWord": "Yearn", "kannadaWord": "ಕರೆ", "explanation": "ಬಹಳ ಬಯಸುವುದು", "subject": "Emotion" },
+  { "id": 979, "englishWord": "Zealous", "kannadaWord": "ಉತ್ಸಾಹಿ", "explanation": "ಅತ್ಯಂತ ಉತ್ಸಾಹ ಹೊಂದಿರುವವರು", "subject": "Quality" },
+  { "id": 980, "englishWord": "Amaze", "kannadaWord": "ಆಶ್ಚರ್ಯಪಡಿಸು", "explanation": "ಅದ್ಭುತವೆಂದು ಮನಸ್ಸನ್ನು ತಳ್ಳುವುದು", "subject": "Action" },
+  { "id": 981, "englishWord": "Blossom", "kannadaWord": "ಪೂವು", "explanation": "ಹೂವು ಬಿಟ್ಟು ಬೆಳೆಯುವುದು", "subject": "Nature" },
+  { "id": 982, "englishWord": "Curious", "kannadaWord": "ಆಸಕ್ತಿಯುಳ್ಳ", "explanation": "ಹೊಸದನ್ನು ತಿಳಿಯಲು ಬಯಸುವವರು", "subject": "Quality" },
+  { "id": 983, "englishWord": "Delight", "kannadaWord": "आनंद", "explanation": "ಅತ್ಯಂತ ಸಂತೋಷ", "subject": "Emotion" },
+  { "id": 984, "englishWord": "Elegant", "kannadaWord": "ಶೋಭಾವತಿ", "explanation": "ಸೌಂದರ್ಯವುಳ್ಳ, ಸರಳ", "subject": "Quality" },
+  { "id": 985, "englishWord": "Fascinate", "kannadaWord": "ಮಹೆಮಾನಸ್", "explanation": "ಅತ್ಯಂತ ಆಕರ್ಷಿಸುವುದು", "subject": "Action" },
+  { "id": 986, "englishWord": "Glimpse", "kannadaWord": "ಒರೆಗೆ", "explanation": "ಕ್ಷಣಿಕ ದೃಶ್ಯ", "subject": "Sight" },
+  { "id": 987, "englishWord": "Harmony", "kannadaWord": "ಸಾಮರಸ್ಯ", "explanation": "ಒಗ್ಗಟ್ಟು, ಸೌಮ್ಯತೆ", "subject": "Relationship" },
+  { "id": 988, "englishWord": "Inspire", "kannadaWord": "ಪ್ರೇರೇಪಿಸು", "explanation": "ಇತರರಲ್ಲಿ ಉತ್ಸಾಹ ಉಂಟುಮಾಡುವುದು", "subject": "Action" },
+  { "id": 989, "englishWord": "Jubilant", "kannadaWord": "ಹರ್ಷೋಲ್ಲಾಸ", "explanation": "ಅತ್ಯಂತ ಸಂತೋಷದಿಂದ ಕುಣಿಯುವವರು", "subject": "Emotion" },
+  { "id": 990, "englishWord": "Kindness", "kannadaWord": "ದಯೆ", "explanation": "ಇತರರಿಗೆ ಸಹಾಯ ಮಾಡುವ ಗುಣ", "subject": "Quality" },
+  { "id": 991, "englishWord": "Luminous", "kannadaWord": "ಪ್ರಕಾಶಮಾನ", "explanation": "ಬೆಳಕು ಹೊಂದಿರುವ", "subject": "Quality" },
+  { "id": 992, "englishWord": "Majestic", "kannadaWord": "ರಾಜಸಿ", "explanation": "ರಾಜವಂಶೀಯ, ಗರ್ವಿಷ್ಠ", "subject": "Quality" },
+  { "id": 993, "englishWord": "Nurture", "kannadaWord": "ಪೋಷಿಸು", "explanation": "ಹೆಚ್ಚು ಬೆಳೆಯಲು ಸಹಾಯ ಮಾಡುವುದು", "subject": "Action" },
+  { "id": 994, "englishWord": "Optimistic", "kannadaWord": "ಆಶಾವಾದಿ", "explanation": "ಒಳ್ಳೆಯ ಭವಿಷ್ಯದ ನಂಬಿಕೆ ಹೊಂದಿರುವವರು", "subject": "Quality" },
+  { "id": 995, "englishWord": "Peaceful", "kannadaWord": "ಶಾಂತ", "explanation": "ನಿಶ್ಚಲ, ಶಾಂತಿಯುಳ್ಳ", "subject": "Quality" },
+  { "id": 996, "englishWord": "Quest", "kannadaWord": "ಅನ್ವೇಷಣೆ", "explanation": "ಗುರಿ ಹೊಂದಿರುವ ಪ್ರಯಾಣ", "subject": "Journey" },
+  { "id": 997, "englishWord": "Radiant", "kannadaWord": "ತೇಜಸ್ವಿ", "explanation": "ಬೆಳಕು ಹೊಂದಿರುವ, ತಂಪು", "subject": "Quality" },
+  { "id": 998, "englishWord": "Serene", "kannadaWord": "ವಿಶಾಂತ", "explanation": "ಶಾಂತವಾದ, ನಿಶ್ಚಲ", "subject": "Quality" },
+  { "id": 999, "englishWord": "Thrill", "kannadaWord": "ರೋಮಾಂಚ", "explanation": "ಉತ್ತೇಜನೆ, ಆನಂದ", "subject": "Emotion" },
+  { "id": 1000, "englishWord": "Ultimate", "kannadaWord": "ಅಂತಿಮ", "explanation": "ಅತ್ಯಂತ ಉತ್ತಮ, ಕೊನೆಯ", "subject": "Quality" },
+  { "id": 1001, "englishWord": "Vibrant", "kannadaWord": "ಜೀವಂತ", "explanation": "ಬಣ್ಣಶಾಲಿ, ಉತ್ಸಾಹಪೂರ್ಣ", "subject": "Quality" },
+  { "id": 1002, "englishWord": "Whisper", "kannadaWord": "ರಹಸ್ಯ", "explanation": "ಮುಳುಗಡೆಯಲ್ಲಿ ಮಾತನಾಡುವುದು", "subject": "Action" },
+  { "id": 1003, "englishWord": "Xenophobia", "kannadaWord": "ಬೇನೆಯ ಭಯ", "explanation": "ವಿದೇಶಿಗಳ ಬಗ್ಗೆ ಭಯ ಅಥವಾ ದ್ವೇಷ", "subject": "Emotion" },
+  { "id": 1004, "englishWord": "Yearning", "kannadaWord": "ಕಾತರೆ", "explanation": "ಬಹಳ ಬಯಸುವ ಭಾವನೆ", "subject": "Emotion" },
+  { "id": 1005, "englishWord": "Zest", "kannadaWord": "ಉತ್ಸಾಹ", "explanation": "ಜೀವಂತ ಉತ್ಸಾಹ", "subject": "Quality" },
+  { "id": 1006, "englishWord": "Aspire", "kannadaWord": "ಆಕಾಂಕ್ಷೆ", "explanation": "ಉನ್ನತ ಗುರಿ ಹೊಂದುವುದು", "subject": "Action" },
+  { "id": 1007, "englishWord": "Benevolent", "kannadaWord": "ದಯಾಳು", "explanation": "ಇತರರ ಕಲ್ಯಾಣಕ್ಕೆ ಬಯಸುವವರು", "subject": "Quality" },
+  { "id": 1008, "englishWord": "Captivate", "kannadaWord": "ಮುಲಾಯಮಗೊಳಿಸು", "explanation": "ಹೃದಯವನ್ನು ಗೆಲ್ಲುವುದು", "subject": "Action" },
+  { "id": 1009, "englishWord": "Dazzle", "kannadaWord": "ಮುರಳು", "explanation": "ಬೆಳಕಿನಂತೆ ಆಕರ್ಷಿಸುವುದು", "subject": "Action" },
+  { "id": 1010, "englishWord": "Enchant", "kannadaWord": "ಮೋಹಿಸು", "explanation": "ಜಾದೂ ಮಾಡಿದಂತೆ ಆಕರ್ಷಿಸುವುದು", "subject": "Action" },
+  { "id": 1011, "englishWord": "Flourish", "kannadaWord": "ಫಲಿಸು", "explanation": "ಬೆಳೆಬೆಳೆಯುವುದು, ಸಮೃದ್ಧಿ", "subject": "Growth" },
+  { "id": 1012, "englishWord": "Gallant", "kannadaWord": "ವೀರ", "explanation": "ಧೈರ್ಯಶಾಲಿ, ಶಿಸ್ತುಬದ್ಧ", "subject": "Quality" },
+  { "id": 1013, "englishWord": "Haven", "kannadaWord": "ಆಶ್ರಯ", "explanation": "ಸುರಕ್ಷಿತ ಸ್ಥಳ", "subject": "Place" },
+  {
+    "id": 1014,
+    "englishWord": "Rock",
+    "kannadaWord": "ಬಂಡೆ",
+    "explanation": "ಭೂಮಿಯ ಮೇಲ್ಮೈಯಲ್ಲಿರುವ ಗಟ್ಟಿಯಾದ ನೈಸರ್ಗಿಕ ವಸ್ತು",
+    "subject": "Science"
+  },
+  {
+    "id": 1015,
+    "englishWord": "Sand",
+    "kannadaWord": "ಮರಳು",
+    "explanation": "ಕಲ್ಲಿನ ಸಣ್ಣ ಕಣಗಳಿಂದಾದ ವಸ್ತು, ಸಾಮಾನ್ಯವಾಗಿ ಸಮುದ್ರ ತೀರ ಅಥವಾ ಮರುಭೂಮಿಯಲ್ಲಿ ಕಂಡುಬರುತ್ತದೆ",
+    "subject": "Science"
+  },
+  {
+    "id": 1016,
+    "englishWord": "Soil",
+    "kannadaWord": "ಮಣ್ಣು",
+    "explanation": "ಸಸ್ಯಗಳು ಬೆಳೆಯಲು ಸಹಾಯ ಮಾಡುವ ಭೂಮಿಯ ಮೇಲಿನ ಪದರ",
+    "subject": "Science"
+  },
+  {
+    "id": 1017,
+    "englishWord": "Metal",
+    "kannadaWord": "ಲೋಹ",
+    "explanation": "ಶಾಖ ಮತ್ತು ವಿದ್ಯುತ್ ಅನ್ನು ಹರಿಯಲು ಬಿಡುವ ಗಟ್ಟಿಯಾದ ಮತ್ತು ಹೊಳೆಯುವ ವಸ್ತು",
+    "subject": "Science"
+  },
+  {
+    "id": 1018,
+    "englishWord": "Plastic",
+    "kannadaWord": "ಪ್ಲಾಸ್ಟಿಕ್",
+    "explanation": "ರಾಸಾಯನಿಕಗಳಿಂದ ತಯಾರಿಸಿದ ಮತ್ತು ಸುಲಭವಾಗಿ ಆಕಾರ ನೀಡಬಹುದಾದ ಕೃತಕ ವಸ್ತು",
+    "subject": "Science"
+  },
+  {
+    "id": 1019,
+    "englishWord": "Gas",
+    "kannadaWord": "ಅನಿಲ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಆಕಾರ ಅಥವಾ ಗಾತ್ರವಿಲ್ಲದ, ಗಾಳಿಯಂತೆ ಎಲ್ಲೆಡೆ ಹರಡುವ ವಸ್ತುವಿನ ಸ್ಥಿತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 1020,
+    "englishWord": "Liquid",
+    "kannadaWord": "ದ್ರವ",
+    "explanation": "ಹರಿಯುವ ಗುಣವಿರುವ ಮತ್ತು ತಾವಿರುವ ಪಾತ್ರೆಯ ಆಕಾರವನ್ನು ಪಡೆಯುವ ವಸ್ತುವಿನ ಸ್ಥಿತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 1021,
+    "englishWord": "Solid",
+    "kannadaWord": "ಘನ",
+    "explanation": "ನಿರ್ದಿಷ್ಟ ಆಕಾರ ಮತ್ತು ಗಾತ್ರವನ್ನು ಹೊಂದಿರುವ ಗಟ್ಟಿಯಾದ ವಸ್ತು",
+    "subject": "Science"
+  },
+  {
+    "id": 1022,
+    "englishWord": "Gravity",
+    "kannadaWord": "ಗುರುತ್ವಾಕರ್ಷಣೆ",
+    "explanation": "ಭೂಮಿ ಅಥವಾ ಇತರ ಗ್ರಹಗಳು ವಸ್ತುಗಳನ್ನು ತಮ್ಮತ್ತ ಸೆಳೆಯುವ ನೈಸರ್ಗಿಕ ಶಕ್ತಿ",
+    "subject": "Science"
+  },
+  {
+    "id": 1023,
+    "englishWord": "Space",
+    "kannadaWord": "ಬಾಹ್ಯಾಕಾಶ",
+    "explanation": "ಭೂಮಿಯ ವಾತಾವರಣದಾಚೆಗಿನ ಗ್ರಹಗಳು ಮತ್ತು ನಕ್ಷತ್ರಗಳನ್ನು ಒಳಗೊಂಡಿರುವ ಅನಂತ ಪ್ರದೇಶ",
+    "subject": "Science"
+  },
+  {
+    "id": 1024,
+    "englishWord": "Speed",
+    "kannadaWord": "ವೇಗ",
+    "explanation": "ಒಂದು ವಸ್ತು ಎಷ್ಟು ವೇಗವಾಗಿ ಚಲಿಸುತ್ತಿದೆ ಎಂಬುದನ್ನು ಸೂಚಿಸುವ ಅಳತೆ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 1025,
+    "englishWord": "Pattern",
+    "kannadaWord": "ವಿನ್ಯಾಸ",
+    "explanation": "ಪುನರಾವರ್ತನೆಯಾಗುವ ಆಕಾರ, ಸಂಖ್ಯೆ ಅಥವಾ ಬಣ್ಣಗಳ ನಿರಂತರ ಸರಣಿ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 1026,
+    "englishWord": "Ratio",
+    "kannadaWord": "ಅನುಪಾತ",
+    "explanation": "ಎರಡು ಪ್ರಮಾಣಗಳ ನಡುವಿನ ಸಂಬಂಧವನ್ನು ತೋರಿಸುವ ಗಣಿತದ ವಿಧಾನ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 1027,
+    "englishWord": "Even",
+    "kannadaWord": "ಸಮ ಸಂಖ್ಯೆ",
+    "explanation": "ಎರಡರಿಂದ ಸಂಪೂರ್ಣವಾಗಿ ಭಾಗಿಸಲ್ಪಡುವ ಸಂಖ್ಯೆ (ಉದಾಹರಣೆಗೆ: 2, 4, 6)",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 1028,
+    "englishWord": "Odd",
+    "kannadaWord": "ಬೆಸ ಸಂಖ್ಯೆ",
+    "explanation": "ಎರಡರಿಂದ ಸಂಪೂರ್ಣವಾಗಿ ಭಾಗಿಸಲ್ಪಡದ ಸಂಖ್ಯೆ (ಉದಾಹರಣೆಗೆ: 1, 3, 5)",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 1029,
+    "englishWord": "Prime",
+    "kannadaWord": "ಅವಿಭಾಜ್ಯ ಸಂಖ್ಯೆ",
+    "explanation": "ಕೇವಲ 1 ಮತ್ತು ಅದೇ ಸಂಖ್ಯೆಯಿಂದ ಮಾತ್ರ ಭಾಗಿಸಲ್ಪಡುವ ಸಂಖ್ಯೆ (ಉದಾಹರಣೆಗೆ: 2, 3, 5, 7)",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 1030,
+    "englishWord": "Formula",
+    "kannadaWord": "ಸೂತ್ರ",
+    "explanation": "ಗಣಿತದ ಸಮಸ್ಯೆಗಳನ್ನು ಬಿಡಿಸಲು ಬಳಸುವ ನಿಯಮ ಅಥವಾ ಸಮೀಕರಣ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 1031,
+    "englishWord": "Total",
+    "kannadaWord": "ಒಟ್ಟು",
+    "explanation": "ಎಲ್ಲಾ ಸಂಖ್ಯೆಗಳನ್ನು ಅಥವಾ ವಸ್ತುಗಳನ್ನು ಸೇರಿಸಿದಾಗ ಸಿಗುವ ಅಂತಿಮ ಮೌಲ್ಯ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 1032,
+    "englishWord": "Average",
+    "kannadaWord": "ಸರಾಸರಿ",
+    "explanation": "ಗುಂಪಿನ ಒಟ್ಟು ಮೊತ್ತವನ್ನು ಅದರ ಸಂಖ್ಯೆಗಳಿಂದ ಭಾಗಿಸಿದಾಗ ಸಿಗುವ ಮೌಲ್ಯ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 1033,
+    "englishWord": "Value",
+    "kannadaWord": "ಮೌಲ್ಯ",
+    "explanation": "ಒಂದು ಸಂಖ್ಯೆ ಅಥವಾ ವಸ್ತುವಿನ ಗಣಿತದ ಬೆಲೆ ಅಥವಾ ಮಹತ್ವ",
+    "subject": "Mathematics"
+  },
+  {
+    "id": 1034,
+    "englishWord": "Budget",
+    "kannadaWord": "ಮುಂಗಡಪತ್ರ",
+    "explanation": "ಮುಂದಿನ ದಿನಗಳಿಗಾಗಿ ಆದಾಯ ಮತ್ತು ಖರ್ಚುಗಳನ್ನು ಯೋಜಿಸುವ ಲೆಕ್ಕಪತ್ರ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 1035,
+    "englishWord": "Income",
+    "kannadaWord": "ಆದಾಯ",
+    "explanation": "ಕೆಲಸ, ವ್ಯಾಪಾರ ಅಥವಾ ಹೂಡಿಕೆಯಿಂದ ನಿಯಮಿತವಾಗಿ ಗಳಿಸುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 1036,
+    "englishWord": "Expense",
+    "kannadaWord": "ಖರ್ಚು",
+    "explanation": "ವಸ್ತುಗಳನ್ನು ಕೊಳ್ಳಲು ಅಥವಾ ಸೇವೆಗಳನ್ನು ಪಡೆಯಲು ಬಳಸುವ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 1037,
+    "englishWord": "Invoice",
+    "kannadaWord": "ಸರಕುಪಟ್ಟಿ",
+    "explanation": "ಖರೀದಿಸಿದ ವಸ್ತುಗಳ ವಿವರ ಮತ್ತು ಪಾವತಿಸಬೇಕಾದ ಹಣವನ್ನು ತೋರಿಸುವ ಅಧಿಕೃತ ದಾಖಲೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 1038,
+    "englishWord": "Import",
+    "kannadaWord": "ಆಮದು",
+    "explanation": "ಬೇರೆ ದೇಶದಿಂದ ನಮ್ಮ ದೇಶಕ್ಕೆ ವಸ್ತುಗಳನ್ನು ತರಿಸಿಕೊಳ್ಳುವ ಪ್ರಕ್ರಿಯೆ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 1039,
+    "englishWord": "Export",
+    "kannadaWord": "ರಫ್ತು",
+    "explanation": "ನಮ್ಮ ದೇಶದಲ್ಲಿ ತಯಾರಾದ ವಸ್ತುಗಳನ್ನು ಬೇರೆ ದೇಶಕ್ಕೆ ಮಾರಾಟ ಮಾಡುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 1040,
+    "englishWord": "Loan",
+    "kannadaWord": "ಸಾಲ",
+    "explanation": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಬೇರೆಯವರಿಂದ ಪಡೆದ ಮತ್ತು ಬಡ್ಡಿಯೊಂದಿಗೆ ಹಿಂದಿರುಗಿಸಬೇಕಾದ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 1041,
+    "englishWord": "Savings",
+    "kannadaWord": "ಉಳಿತಾಯ",
+    "explanation": "ಭವಿಷ್ಯದ ಬಳಕೆಗಾಗಿ ಖರ್ಚು ಮಾಡದೆ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಕೂಡಿಟ್ಟ ಹಣ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 1042,
+    "englishWord": "Fund",
+    "kannadaWord": "ನಿಧಿ",
+    "explanation": "ಯಾವುದೇ ನಿರ್ದಿಷ್ಟ ಉದ್ದೇಶಕ್ಕಾಗಿ ಸಂಗ್ರಹಿಸಿದ ಹಣದ ಮೊತ್ತ",
+    "subject": "Commerce"
+  },
+  {
+    "id": 1043,
+    "englishWord": "Invest",
+    "kannadaWord": "ಹೂಡಿಕೆ",
+    "explanation": "ಭವಿಷ್ಯದಲ್ಲಿ ಲಾಭ ಪಡೆಯುವ ಉದ್ದೇಶದಿಂದ ಹಣವನ್ನು ವ್ಯವಹಾರ ಅಥವಾ ಆಸ್ತಿಯಲ್ಲಿ ತೊಡಗಿಸುವುದು",
+    "subject": "Commerce"
+  },
+  {
+    "id": 1044,
+    "englishWord": "Hardware",
+    "kannadaWord": "ಯಂತ್ರಾಂಶ (ಹಾರ್ಡ್‌ವೇರ್)",
+    "explanation": "ನಾವು ಮುಟ್ಟಿ ನೋಡಬಹುದಾದ ಕಂಪ್ಯೂಟರ್‌ನ ಭೌತಿಕ ಭಾಗಗಳು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 1045,
+    "englishWord": "Software",
+    "kannadaWord": "ತಂತ್ರಾಂಶ (ಸಾಫ್ಟ್‌ವೇರ್)",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ಏನು ಮಾಡಬೇಕೆಂದು ಸೂಚನೆ ನೀಡುವ ಪ್ರೋಗ್ರಾಂಗಳ ಗುಂಪು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 1046,
+    "englishWord": "Error",
+    "kannadaWord": "ದೋಷ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಪ್ರೋಗ್ರಾಂ ಅಥವಾ ಲೆಕ್ಕಾಚಾರದಲ್ಲಿ ಆಗುವ ತಪ್ಪು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 1047,
+    "englishWord": "Input",
+    "kannadaWord": "ಇನ್‌ಪುಟ್",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ಗೆ ನಾವು ನೀಡುವ ದತ್ತಾಂಶ ಅಥವಾ ಸೂಚನೆಗಳು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 1048,
+    "englishWord": "Output",
+    "kannadaWord": "ಔಟ್‌ಪುಟ್",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಿದ ನಂತರ ನಮಗೆ ನೀಡುವ ಫಲಿತಾಂಶ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 1049,
+    "englishWord": "Memory",
+    "kannadaWord": "ಮೆಮೊರಿ",
+    "explanation": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಮಾಹಿತಿಯನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ಅಥವಾ ಶಾಶ್ವತವಾಗಿ ಉಳಿಸಿಡುವ ಜಾಗ",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 1050,
+    "englishWord": "Server",
+    "kannadaWord": "ಸರ್ವರ್",
+    "explanation": "ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿರುವ ಇತರ ಕಂಪ್ಯೂಟರ್‌ಗಳಿಗೆ ದತ್ತಾಂಶ ಮತ್ತು ಸೇವೆಗಳನ್ನು ಒದಗಿಸುವ ಮುಖ್ಯ ಕಂಪ್ಯೂಟರ್",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 1051,
+    "englishWord": "Login",
+    "kannadaWord": "ಲಾಗಿನ್",
+    "explanation": "ಗುಪ್ತಪದ ಬಳಸಿ ಕಂಪ್ಯೂಟರ್ ಅಥವಾ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಅಧಿಕೃತವಾಗಿ ಪ್ರವೇಶಿಸುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 1052,
+    "englishWord": "Logout",
+    "kannadaWord": "ಲಾಗ್‌ಔಟ್",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಅಥವಾ ವೆಬ್‌ಸೈಟ್ ಖಾತೆಯಿಂದ ಸುರಕ್ಷಿತವಾಗಿ ಹೊರಬರುವುದು",
+    "subject": "Computer Science"
+  },
+  {
+    "id": 1053,
+    "englishWord": "Font",
+    "kannadaWord": "ಫಾಂಟ್",
+    "explanation": "ಕಂಪ್ಯೂಟರ್ ಪರದೆಯ ಮೇಲೆ ಕಾಣುವ ಅಕ್ಷರಗಳ ಶೈಲಿ ಮತ್ತು ವಿನ್ಯಾಸ",
+    "subject": "Computer Science"
+  },
+  { "id": 1054, "englishWord": "Illustrious", "kannadaWord": "ಪ್ರಸಿದ್ಧ", "explanation": "ಅತ್ಯಂತ ಖ್ಯಾತಿ ಹೊಂದಿರುವವರು", "subject": "Quality" },
+  { "id": 1055, "englishWord": "Jovial", "kannadaWord": "ಹಾಸ್ಯಮಯ", "explanation": "ಹಂಚಿಕೊಳ್ಳುವ, ಸಂತೋಷಕರ", "subject": "Quality" },
+  { "id": 1056, "englishWord": "Kaleidoscope", "kannadaWord": "ಕಲೈಡೋಸ್ಕೋಪ್", "explanation": "ಬಣ್ಣಗಳ ತಿರುಗುವ ಚಿತ್ರ ಉಪಕರಣ", "subject": "Toy" },
+  { "id": 1057, "englishWord": "Labyrinth", "kannadaWord": "ಗುಹೆ", "explanation": "ಸಂಕೀರ್ಣ ಮಾರ್ಗಗಳುಳ್ಳ ಗುಡ್ಡೆ", "subject": "Place" },
+  { "id": 1058, "englishWord": "Magnificent", "kannadaWord": "ಅದ್ಭುತ", "explanation": "ಅತ್ಯಂತ ಶೋಭಾವತಿ", "subject": "Quality" },
+  { "id": 1059, "englishWord": "Noble", "kannadaWord": "ಉದಾರ", "explanation": "ಗౌರವಯುಕ್ತ, ಉನ್ನತ ಮನಸ್ಕ", "subject": "Quality" },
+  { "id": 1060, "englishWord": "Ornate", "kannadaWord": "ಶ್ರೀಮಂತ", "explanation": "ಅಲಂಕಾರಗಳೊಂದಿಗೆ ಅಲಂಕೃತ", "subject": "Quality" },
+  { "id": 1061, "englishWord": "Pinnacle", "kannadaWord": "ಶಿಖರ", "explanation": "ಅತ್ಯುನ್ನತ ಸ್ಥಳ ಅಥವಾ ಸಾಧನೆ", "subject": "Achievement" },
+  { "id": 1062, "englishWord": "Quaint", "kannadaWord": "ಪುರಾತನ", "explanation": "ಹಳೆಯ ಶೈಲಿಯ ಸುಂದರ", "subject": "Quality" },
+  { "id": 1063, "englishWord": "Resilient", "kannadaWord": "ಸ್ಥಿರ", "explanation": "ಅಡೆತಡೆಗಳನ್ನು ಎದುರಿಸಿ ಮುಂದುವರಿಯುವವರು", "subject": "Quality" },
+  { "id": 1064, "englishWord": "Splendid", "kannadaWord": "ಶ್ರೀಮಂತ", "explanation": "ಅತ್ಯಂತ ಉತ್ತಮ, ಶೋಭಾವತಿ", "subject": "Quality" },
+  { "id": 1065, "englishWord": "Triumph", "kannadaWord": "ವಿಜಯ", "explanation": "ಅತ್ಯಂತ ಗೆಲುವು", "subject": "Achievement" },
+  { "id": 1066, "englishWord": "Unparalleled", "kannadaWord": "ಅಪೂರ್ವ", "explanation": "ಹೋಲಿಕೆ ಇಲ್ಲದ, ಅನನ್ಯ", "subject": "Quality" },
+  { "id": 1067, "englishWord": "Vivid", "kannadaWord": "ಸ್ಪಷ್ಟ", "explanation": "ಬಣ್ಣಶಾಲಿ, ಸ್ಪಷ್ಟ ಚಿತ್ರ", "subject": "Quality" },
+  { "id": 1068, "englishWord": "Wistful", "kannadaWord": "ಕಣ್ಣೀರು", "explanation": "ದೂರದ ಯಾದೃಚ್ಛಿಕತೆ ಬಯಸುವ ಭಾವನೆ", "subject": "Emotion" },
+  { "id": 1069, "englishWord": "Exuberant", "kannadaWord": "ಉತ್ಸಾಹಮಯ", "explanation": "ಅತ್ಯಂತ ಉತ್ಸಾಹಪೂರ್ಣ", "subject": "Quality" },
+  { "id": 1070, "englishWord": "Fervent", "kannadaWord": "ಭಾವುಕ", "explanation": "ಅತ್ಯಂತ ಉತ್ಸಾಹ ಹೊಂದಿರುವ", "subject": "Quality" },
+  { "id": 1071, "englishWord": "Gargantuan", "kannadaWord": "ಗಿಗ್ಯಾಂಟಿಕ್", "explanation": "ಅತ್ಯಂತ ದೊಡ್ಡದು", "subject": "Size" },
+  { "id": 1072, "englishWord": "Halcyon", "kannadaWord": "ಶಾಂತ", "explanation": "ಶಾಂತ, ಸುಖಕರ ಸಮಯ", "subject": "Time" },
+  { "id": 1073, "englishWord": "Incandescent", "kannadaWord": "ತೇಜಸ್ವಿ", "explanation": "ಬೆಳಕು ಹೊಂದಿರುವ, ಉಷ್ಣ", "subject": "Quality" },
+  { "id": 1074, "englishWord": "Jubilee", "kannadaWord": "ಜೂಬಿಲಿ", "explanation": "ವಿಶೇಷ ಉತ್ಸವ ಅಥವಾ ಸಮಾರೋಪಣ", "subject": "Celebration" },
+  { "id": 1075, "englishWord": "Kismet", "kannadaWord": "ಭಾಗ್ಯ", "explanation": "ನಿಯತಿ, ಭಾಗ್ಯ", "subject": "Fate" },
+  { "id": 1076, "englishWord": "Lullaby", "kannadaWord": "ಹಾಸಲು", "explanation": "ಬಾಲಕನನ್ನು ನಿದ್ರೆಗೆ ತರುವ ಹಾಡು", "subject": "Music" },
+  { "id": 1077, "englishWord": "Mellifluous", "kannadaWord": "ಮಧುರ", "explanation": "ಮಧುರ ಧ್ವನಿ ಹೊಂದಿರುವ", "subject": "Quality" },
+  { "id": 1078, "englishWord": "Nostalgia", "kannadaWord": "ಹಿಂದಿನ ಜ್ಞಾಪಕ", "explanation": "ಹಿಂದಿನ ದಿನಗಳ ಬಗ್ಗೆ ನೆನಪು", "subject": "Emotion" },
+  { "id": 1079, "englishWord": "Opulent", "kannadaWord": "ಭೋಗ್ಯ", "explanation": "ಅತ್ಯಂತ ಐಶ್ವರ್ಯಸಮ್ಪನ್ನ", "subject": "Quality" },
+  { "id": 1080, "englishWord": "Panorama", "kannadaWord": "ಪ್ಯಾನರಾಮಾ", "explanation": "ಅಗಾಧ ದೃಶ್ಯ ಚಿತ್ರ", "subject": "Sight" },
+  { "id": 1081, "englishWord": "Quintessential", "kannadaWord": "ಮೂಲ", "explanation": "ಸಂಪೂರ್ಣ ಉದಾಹರಣೆ", "subject": "Quality" },
+  { "id": 1082, "englishWord": "Rhapsody", "kannadaWord": "ರ್ಯಾಪ್ಸಡಿ", "explanation": "ಭಾವಪೂರ್ಣ ಸಂಗೀತ ರಚನೆ", "subject": "Music" },
+  { "id": 1083, "englishWord": "Serenade", "kannadaWord": "ಸೆರೆನೇಡ್", "explanation": "ಪ್ರೀತಿಯಿಂದ ಹಾಡುವುದು", "subject": "Music" },
+  { "id": 1084, "englishWord": "Tempest", "kannadaWord": "ಚಂಡಮಾರುತ", "explanation": "ಭಯಂಕರ ಗಾಳಿ ಮಳೆ", "subject": "Weather" },
+  { "id": 1085, "englishWord": "Utopia", "kannadaWord": "ಪರಲೋಕ", "explanation": "ಪೂರ್ಣ ಸಂತೋಷದ ಊರು", "subject": "Place" },
+  { "id": 1086, "englishWord": "Verdant", "kannadaWord": "ಹಸಿರು", "explanation": "ಹಸಿರು ತುಳಸಿಯಂತೆ ಹಸಿರು", "subject": "Color" },
+  { "id": 1087, "englishWord": "Whimsical", "kannadaWord": "ಚಿತ್ರಮಯ", "explanation": "ಕಲ್ಪನೆಯ ಚಿತ್ರಗಳಂತೆ", "subject": "Quality" },
+  { "id": 1088, "englishWord": "Xenith", "kannadaWord": "ಶಿಖರ", "explanation": "ಅತ್ಯುನ್ನತ ಸ್ಥಳ", "subject": "Place" },
+  { "id": 1089, "englishWord": "Yearn", "kannadaWord": "ಕರೆ", "explanation": "ಬಹಳ ಬಯಸುವುದು", "subject": "Emotion" },
+  { "id": 1090, "englishWord": "Zephyr", "kannadaWord": "ಗಾಳಿ", "explanation": "ಹಳೆಯ, ಸೌಮ್ಯ ಗಾಳಿ", "subject": "Weather" },
+  { "id": 1091, "englishWord": "Astonish", "kannadaWord": "ಆಶ್ಚರ್ಯಪಡಿಸು", "explanation": "ಅದ್ಭುತವೆಂದು ಮನಸ್ಸನ್ನು ತಳ್ಳುವುದು", "subject": "Action" },
+  { "id": 1092, "englishWord": "Bewilder", "kannadaWord": "ಗೊಂದಲ", "explanation": "ಮನಸ್ಸನ್ನು ಗೊಂದಲ ಪಡಿಸುವುದು", "subject": "Action" },
+  { "id": 1093, "englishWord": "Captivating", "kannadaWord": "ಮುಲಾಯಮಗೊಳಿಸುವ", "explanation": "ಹೃದಯವನ್ನು ಗೆಲ್ಲುವ", "subject": "Quality" },
+  { "id": 1094, "englishWord": "Dazzling", "kannadaWord": "ಮುರಳುವ", "explanation": "ಬೆಳಕಿನಂತೆ ಆಕರ್ಷಿಸುವ", "subject": "Quality" },
+  { "id": 1095, "englishWord": "Effervescent", "kannadaWord": "ಫಿಜ್", "explanation": "ಬುಲ್ಬುಲ್ ಗ್ಯಾಸ್ ಹೊಂದಿರುವ", "subject": "Quality" },
+  { "id": 1096, "englishWord": "Filigree", "kannadaWord": "ಫಿಲಿಗ್ರಿ", "explanation": "ಸೂಕ್ಷ್ಮ ಲೋಹದ ಕಲಾಕೃತಿ", "subject": "Art" },
+  { "id": 1097, "englishWord": "Gleaming", "kannadaWord": "ತಿಳಿಯುವ", "explanation": "ಬೆಳಕು ಹೊಂದಿರುವ", "subject": "Quality" },
+  { "id": 1098, "englishWord": "Hallowed", "kannadaWord": "ಪವಿತ್ರ", "explanation": "ಪೂಜ್ಯ, ಪವಿತ್ರ", "subject": "Quality" },
+  { "id": 1099, "englishWord": "Iridescent", "kannadaWord": "ರಂಗೀಭ", "explanation": "ಇಂದ್ರಧನುಸ್ಸಿನಂತೆ ಬಣ್ಣ ಬದಲಾವಣೆ", "subject": "Quality" },
+  { "id": 1100, "englishWord": "Jewel", "kannadaWord": "ರತ್ನ", "explanation": "ಮೌಲ್ಯವಂತ ರತ್ನ ಕಲ್ಲು", "subject": "Object" },
+  { "id": 1101, "englishWord": "Kinetic", "kannadaWord": "ಗತಿ", "explanation": "ಚಲನೆ ಹೊಂದಿರುವ", "subject": "Quality" },
+  { "id": 1102, "englishWord": "Lyrical", "kannadaWord": "ಸಂಗೀತಮಯ", "explanation": "ಗೀತೆಯಂತೆ ಸೌಂದರ್ಯವುಳ್ಳ", "subject": "Quality" },
+  { "id": 1103, "englishWord": "Miracle", "kannadaWord": "ಅದ್ಭುತ", "explanation": "ಅಸಾಧ್ಯವೆಂದು ತೋರುವ ಅದ್ಭುತ ಘಟನೆ", "subject": "Event" }
+]
